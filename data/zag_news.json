@@ -1,8 +1,15 @@
 {
  "source": "https://www.zag.si/",
- "updated": "2026-12-01T13:57:54.812Z",
+ "updated": "2026-12-01T14:19:37.262Z",
  "items": {
   "sl": [
+   {
+    "title": "Vabilo na delavnico \"4th Workshop on Advanced X-Ray Characterization Technologies in Earth Sciences\"",
+    "url": "https://www.zag.si/vabilo-na-delavnico-4th-workshop-on-advanced-x-ray-characterization-technologies-in-earth-sciences/",
+    "date": "2026-12-01T14:09:06.000Z",
+    "summary": "Vabimo na delavnico \"4th Workshop on Advanced X-Ray Characterization Technologies in Earth Sciences\", ki bo potekala v Pisi (Italija) od 22. do 24. aprila 2027. Dogodek je del serije delavnic, ki so doslej potekale na sinhrotronu Elettra (Trst, Italija,",
+    "category": "Aktualno"
+   },
    {
     "title": "Nova ERA raziskovanja požarov: zaključna slovesnost FRISSBE projekta",
     "url": "https://www.zag.si/nova-era-raziskovanja-pozarov-zakljucna-slovesnost-frissbe-projekta/",
@@ -71,18 +78,11 @@
     "date": "2026-10-30T10:08:18.000Z",
     "summary": "Azbest je rakotvorni material, ki ogroža zdravje ljudi. Čeprav je njegova uporaba v Evropski uniji prepovedana od leta 2005, je še vedno prisoten v številnih starejših objektih. Zato sta prepoznavanje azbestnih materialov in njihovo varno odstranjevanje",
     "category": "Aktualno"
-   },
-   {
-    "title": "Metrologija v praksi: od nacionalnega etalona za silo do preskušanja baterijskih sistemov",
-    "url": "https://www.zag.si/metrologija-v-praksi-od-nacionalnega-etalona-za-silo-do-preskusanja-baterijskih-sistemov/",
-    "date": "2026-10-28T11:56:38.000Z",
-    "summary": "ZAG-ov Laboratorij za metrologijo, 17. novembra 2026, organizira strokovni seminar Metrologija v praksi, namenjen predstavitvi novosti na področju meroslovja, sodobnih preskusnih metod in novih tehnoloških rešitev. Seminar ZAG organizira v sodelovanju s",
-    "category": "Aktualno"
    }
   ],
   "en": [
    {
-    "title": "4th Workshop on Advanced X-Ray Characterization Technologies in Earth Sciences",
+    "title": "Invitation to 4th Workshop on Advanced X-Ray Characterization Technologies in Earth Sciences",
     "url": "https://www.zag.si/en/4th-workshop-on-advanced-x-ray-characterization-technologies-in-earth-sciences/",
     "date": "2026-12-01T13:51:40.000Z",
     "summary": "We are pleased to announce the 4th Workshop on Advanced X-Ray Characterization Technologies in Earth Sciences, to be held in Pisa (Italy) from 22 to 24 April 2027. This event is part of a series of workshops previously held at the Elettra synchrotron",
@@ -154,7 +154,7 @@
   ],
   "latest": [
    {
-    "title": "4th Workshop on Advanced X-Ray Characterization Technologies in Earth Sciences",
+    "title": "Invitation to 4th Workshop on Advanced X-Ray Characterization Technologies in Earth Sciences",
     "url": "https://www.zag.si/en/4th-workshop-on-advanced-x-ray-characterization-technologies-in-earth-sciences/",
     "date": "2026-12-01T13:51:40.000Z",
     "summary": "We are pleased to announce the 4th Workshop on Advanced X-Ray Characterization Technologies in Earth Sciences, to be held in Pisa (Italy) from 22 to 24 April 2027. This event is part of a series of workshops previously held at the Elettra synchrotron",
