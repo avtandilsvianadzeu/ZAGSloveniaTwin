@@ -1,6 +1,6 @@
 {
  "source": "https://www.zag.si/",
- "updated": "2026-12-01T09:48:16.520Z",
+ "updated": "2026-12-01T13:57:54.812Z",
  "items": {
   "sl": [
    {
@@ -82,6 +82,13 @@
   ],
   "en": [
    {
+    "title": "4th Workshop on Advanced X-Ray Characterization Technologies in Earth Sciences",
+    "url": "https://www.zag.si/en/4th-workshop-on-advanced-x-ray-characterization-technologies-in-earth-sciences/",
+    "date": "2026-12-01T13:51:40.000Z",
+    "summary": "We are pleased to announce the 4th Workshop on Advanced X-Ray Characterization Technologies in Earth Sciences, to be held in Pisa (Italy) from 22 to 24 April 2027. This event is part of a series of workshops previously held at the Elettra synchrotron",
+    "category": "Latest news"
+   },
+   {
     "title": "Egyptian delegation visits ZAG",
     "url": "https://www.zag.si/en/egyptian-delegation-visits-zag/",
     "date": "2026-11-25T14:11:52.000Z",
@@ -143,16 +150,17 @@
     "date": "2026-08-04T15:40:41.000Z",
     "summary": "We are pleased to announce that the scientific article entitled \"Evolution of macrocell and microcell corrosion in concrete subjected to simulated tiding\", co-authored by Miha Hren, Tadeja Kosec, and Andraž Legat, has been selected for the prestigious »2026",
     "category": "Latest news"
-   },
-   {
-    "title": "Invitation to a guest lecture prof. Sandrine ROSIN-PAUMIER",
-    "url": "https://www.zag.si/en/vabilo-na-predavanje-prof-sandrine-rosin-paumier/",
-    "date": "2026-07-30T12:21:56.000Z",
-    "summary": "On Wednesday, 5 August 2026, at 12:00, you are cordially invited to a guest lecture by Prof. Sandrine ROSIN-PAUMIER entitled \"Heating, Cooling… What if the Ground Could Help? Insights into Energy Geostructures\". The lecture will be held at ZAG in the hall on",
-    "category": "Latest news"
    }
   ],
   "latest": [
+   {
+    "title": "4th Workshop on Advanced X-Ray Characterization Technologies in Earth Sciences",
+    "url": "https://www.zag.si/en/4th-workshop-on-advanced-x-ray-characterization-technologies-in-earth-sciences/",
+    "date": "2026-12-01T13:51:40.000Z",
+    "summary": "We are pleased to announce the 4th Workshop on Advanced X-Ray Characterization Technologies in Earth Sciences, to be held in Pisa (Italy) from 22 to 24 April 2027. This event is part of a series of workshops previously held at the Elettra synchrotron",
+    "category": "Latest news",
+    "lang": "en"
+   },
    {
     "title": "Nova ERA raziskovanja požarov: zaključna slovesnost FRISSBE projekta",
     "url": "https://www.zag.si/nova-era-raziskovanja-pozarov-zakljucna-slovesnost-frissbe-projekta/",
@@ -228,14 +236,6 @@
     "url": "https://www.zag.si/vabilo-na-2-delavnico-od-projektne-ideje-do-projektnega-predloga/",
     "date": "2026-11-06T12:15:14.000Z",
     "summary": "Imate dobro projektno idejo na področju okolja, podnebja ali prehoda na čisto energijo, a ne veste, kako jo spremeniti v dober projektni predlog? Pridružite se nam na 2. strokovni delavnici »Od projektne ideje do projektnega predloga«! Delavnica je namenjena",
-    "category": "Aktualno",
-    "lang": "sl"
-   },
-   {
-    "title": "Azbest v Sloveniji: nevarnost za zdravje ljudi ostaja tudi desetletja po prepovedi",
-    "url": "https://www.zag.si/azbest-v-sloveniji-nevarnost-za-zdravje-ljudi-ostaja-tudi-desetletja-po-prepovedi/",
-    "date": "2026-10-30T10:08:18.000Z",
-    "summary": "Azbest je rakotvorni material, ki ogroža zdravje ljudi. Čeprav je njegova uporaba v Evropski uniji prepovedana od leta 2005, je še vedno prisoten v številnih starejših objektih. Zato sta prepoznavanje azbestnih materialov in njihovo varno odstranjevanje",
     "category": "Aktualno",
     "lang": "sl"
    }
