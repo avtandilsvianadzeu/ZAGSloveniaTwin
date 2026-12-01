@@ -1,8 +1,15 @@
 {
  "source": "https://www.zag.si/",
- "updated": "2026-12-01T06:22:24.468Z",
+ "updated": "2026-12-01T09:48:16.520Z",
  "items": {
   "sl": [
+   {
+    "title": "Nova ERA raziskovanja požarov: zaključna slovesnost FRISSBE projekta",
+    "url": "https://www.zag.si/nova-era-raziskovanja-pozarov-zakljucna-slovesnost-frissbe-projekta/",
+    "date": "2026-12-01T09:43:57.000Z",
+    "summary": "Zavod za gradbeništvo Slovenije (ZAG) in Slovensko gospodarsko in raziskovalno združenje (SBRA) sta 24. in 25. novembra 2026 organizirala dogodek Grajenje evropske odličnosti v požarni varnosti: Nova ERA raziskovanja požarov. S tem je ZAG obeležil zaključek",
+    "category": "Aktualno"
+   },
    {
     "title": "Delegacija iz Egipta obiskala ZAG",
     "url": "https://www.zag.si/delegacija-iz-egipta-obiskala-zag/",
@@ -71,16 +78,6 @@
     "date": "2026-10-28T11:56:38.000Z",
     "summary": "ZAG-ov Laboratorij za metrologijo, 17. novembra 2026, organizira strokovni seminar Metrologija v praksi, namenjen predstavitvi novosti na področju meroslovja, sodobnih preskusnih metod in novih tehnoloških rešitev. Seminar ZAG organizira v sodelovanju s",
     "category": "Aktualno"
-   },
-   {
-    "title": "Naši raziskovalci znova med »TOP 2% SCIENTISTS«",
-    "url": "https://www.zag.si/zag-raziskovalci-najboljsi-znanstveniki-na-svetu/",
-    "date": "2026-10-27T12:29:55.000Z",
-    "summary": "Raziskovalci Zavoda za gradbeništvo Slovenije (ZAG) so bili letos ponovno v naboru najboljših 2 odstotkov znanstvenikov na svetu po seznamu Top 2% Scientists. Gre za prestižni mednarodni seznam in pomeni veliko priznanje vsem, ki so nanj uvrščeni, zato smo",
-    "category": "Aktualno",
-    "records": [
-     "velikaplanina"
-    ]
    }
   ],
   "en": [
@@ -157,6 +154,14 @@
   ],
   "latest": [
    {
+    "title": "Nova ERA raziskovanja požarov: zaključna slovesnost FRISSBE projekta",
+    "url": "https://www.zag.si/nova-era-raziskovanja-pozarov-zakljucna-slovesnost-frissbe-projekta/",
+    "date": "2026-12-01T09:43:57.000Z",
+    "summary": "Zavod za gradbeništvo Slovenije (ZAG) in Slovensko gospodarsko in raziskovalno združenje (SBRA) sta 24. in 25. novembra 2026 organizirala dogodek Grajenje evropske odličnosti v požarni varnosti: Nova ERA raziskovanja požarov. S tem je ZAG obeležil zaključek",
+    "category": "Aktualno",
+    "lang": "sl"
+   },
+   {
     "title": "Egyptian delegation visits ZAG",
     "url": "https://www.zag.si/en/egyptian-delegation-visits-zag/",
     "date": "2026-11-25T14:11:52.000Z",
@@ -231,14 +236,6 @@
     "url": "https://www.zag.si/azbest-v-sloveniji-nevarnost-za-zdravje-ljudi-ostaja-tudi-desetletja-po-prepovedi/",
     "date": "2026-10-30T10:08:18.000Z",
     "summary": "Azbest je rakotvorni material, ki ogroža zdravje ljudi. Čeprav je njegova uporaba v Evropski uniji prepovedana od leta 2005, je še vedno prisoten v številnih starejših objektih. Zato sta prepoznavanje azbestnih materialov in njihovo varno odstranjevanje",
-    "category": "Aktualno",
-    "lang": "sl"
-   },
-   {
-    "title": "Metrologija v praksi: od nacionalnega etalona za silo do preskušanja baterijskih sistemov",
-    "url": "https://www.zag.si/metrologija-v-praksi-od-nacionalnega-etalona-za-silo-do-preskusanja-baterijskih-sistemov/",
-    "date": "2026-10-28T11:56:38.000Z",
-    "summary": "ZAG-ov Laboratorij za metrologijo, 17. novembra 2026, organizira strokovni seminar Metrologija v praksi, namenjen predstavitvi novosti na področju meroslovja, sodobnih preskusnih metod in novih tehnoloških rešitev. Seminar ZAG organizira v sodelovanju s",
     "category": "Aktualno",
     "lang": "sl"
    }
