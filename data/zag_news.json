@@ -1,8 +1,19 @@
 {
  "source": "https://www.zag.si/",
- "updated": "2026-12-01T14:19:37.262Z",
+ "updated": "2026-12-01T14:39:44.359Z",
  "items": {
   "sl": [
+   {
+    "title": "Podjetjem na voljo brezplačna strokovna podpora ZAG-a pri razvoju krožnih rešitev v gradbeništvu",
+    "url": "https://www.zag.si/podjetjem-na-voljo-brezplacna-strokovna-podpora-zag-a-pri-razvoju-kroznih-resitev-v-gradbenistvu/",
+    "date": "2026-12-01T14:35:57.000Z",
+    "summary": "Mikro, mala in srednje velika podjetja (MSP) lahko v okviru Slovenskega centra za krožno gospodarstvo pridobijo individualno strokovno podporo Zavoda za gradbeništvo Slovenije (ZAG) pri razvoju, izboljševanju in uvajanju novih ter krožnih rešitev v",
+    "category": "Aktualno",
+    "records": [
+     "velikaplanina",
+     "maribor_pilots"
+    ]
+   },
    {
     "title": "Vabilo na delavnico \"4th Workshop on Advanced X-Ray Characterization Technologies in Earth Sciences\"",
     "url": "https://www.zag.si/vabilo-na-delavnico-4th-workshop-on-advanced-x-ray-characterization-technologies-in-earth-sciences/",
@@ -70,13 +81,6 @@
     "url": "https://www.zag.si/vabilo-na-2-delavnico-od-projektne-ideje-do-projektnega-predloga/",
     "date": "2026-11-06T12:15:14.000Z",
     "summary": "Imate dobro projektno idejo na področju okolja, podnebja ali prehoda na čisto energijo, a ne veste, kako jo spremeniti v dober projektni predlog? Pridružite se nam na 2. strokovni delavnici »Od projektne ideje do projektnega predloga«! Delavnica je namenjena",
-    "category": "Aktualno"
-   },
-   {
-    "title": "Azbest v Sloveniji: nevarnost za zdravje ljudi ostaja tudi desetletja po prepovedi",
-    "url": "https://www.zag.si/azbest-v-sloveniji-nevarnost-za-zdravje-ljudi-ostaja-tudi-desetletja-po-prepovedi/",
-    "date": "2026-10-30T10:08:18.000Z",
-    "summary": "Azbest je rakotvorni material, ki ogroža zdravje ljudi. Čeprav je njegova uporaba v Evropski uniji prepovedana od leta 2005, je še vedno prisoten v številnih starejših objektih. Zato sta prepoznavanje azbestnih materialov in njihovo varno odstranjevanje",
     "category": "Aktualno"
    }
   ],
@@ -154,6 +158,18 @@
   ],
   "latest": [
    {
+    "title": "Podjetjem na voljo brezplačna strokovna podpora ZAG-a pri razvoju krožnih rešitev v gradbeništvu",
+    "url": "https://www.zag.si/podjetjem-na-voljo-brezplacna-strokovna-podpora-zag-a-pri-razvoju-kroznih-resitev-v-gradbenistvu/",
+    "date": "2026-12-01T14:35:57.000Z",
+    "summary": "Mikro, mala in srednje velika podjetja (MSP) lahko v okviru Slovenskega centra za krožno gospodarstvo pridobijo individualno strokovno podporo Zavoda za gradbeništvo Slovenije (ZAG) pri razvoju, izboljševanju in uvajanju novih ter krožnih rešitev v",
+    "category": "Aktualno",
+    "lang": "sl",
+    "records": [
+     "velikaplanina",
+     "maribor_pilots"
+    ]
+   },
+   {
     "title": "Invitation to 4th Workshop on Advanced X-Ray Characterization Technologies in Earth Sciences",
     "url": "https://www.zag.si/en/4th-workshop-on-advanced-x-ray-characterization-technologies-in-earth-sciences/",
     "date": "2026-12-01T13:51:40.000Z",
@@ -228,14 +244,6 @@
     "url": "https://www.zag.si/znanost-za-druzbo-kolokvij-zag-2026/",
     "date": "2026-11-11T07:34:43.000Z",
     "summary": "ZAG-ove raziskave v gradbeništvu prispevajo k varnejši, odpornejši in bolj trajnostni Sloveniji. Od razvoja trajnostne infrastrukture in večje potresne ter požarne varnosti do bolj zdravega bivalnega okolja in učinkovitejšega izkoriščanja sekundarnih surovin,",
-    "category": "Aktualno",
-    "lang": "sl"
-   },
-   {
-    "title": "Vabilo na 2. delavnico »Od projektne ideje do projektnega predloga«",
-    "url": "https://www.zag.si/vabilo-na-2-delavnico-od-projektne-ideje-do-projektnega-predloga/",
-    "date": "2026-11-06T12:15:14.000Z",
-    "summary": "Imate dobro projektno idejo na področju okolja, podnebja ali prehoda na čisto energijo, a ne veste, kako jo spremeniti v dober projektni predlog? Pridružite se nam na 2. strokovni delavnici »Od projektne ideje do projektnega predloga«! Delavnica je namenjena",
     "category": "Aktualno",
     "lang": "sl"
    }
