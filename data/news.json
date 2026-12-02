@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T07:41:28.079Z",
+ "updated": "2026-12-02T08:43:32.255Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -138,19 +138,11 @@
     "match": "headline names \"karavank\""
    },
    {
-    "title": "Predor Karavanke bo to noč zaprt v obe smeri",
-    "source": "Gorenjskainfo.com",
-    "date": "2026-12-01T03:02:20.000Z",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbUc0d2R1bnJVUmUzSS1CME9IamllOW5jXzVUd0o1X0tTRFhGQkdUVUNoYzd5Vnd0NUVTWnZGeDgwVHJfdzZHNV82UlBIakgtS3V0OEVFdklsbUhrcWtUZV85VWZucnVZZGgwOE5BeEdndlZ2ZzE3R3ljU1JtTG9MVFM4Ni1jWG5pVDgxYVdoMWZjUW02QkE?oc=5",
-    "outlets": 4,
-    "match": "headline names \"karavank\""
-   },
-   {
-    "title": "Zaradi varnosti zapirajo predor Karavanke",
-    "source": "Siol.net",
+    "title": "Predor Karavanke ponovno odprt",
+    "source": "24ur.com",
     "date": "2026-09-12T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWnd1STZaSnpOd2ljYlJhS0dqOEdvdmRNQkh5alo1V0ljZEJPM2hUZ0wyaE1OVlV6WjdkTmRQVnBGdFEwc3NGSXY3NEE3MmpXMzdnTHNaZ2FJUlNINjctZXZrNkhVRzA4RUtmMDQ4aEtCN0l5SzJRQlVDN0VZLWdqSE1CR1BacUs2?oc=5",
-    "outlets": 4,
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZWlENnQxSTh2aDdlYUUyVzRIOENka3I0Z2tVclVJSjEwZjE1MmpRRGdDWVRVVXNlMVBfTlFBX3Q5T0F5dGRnREpERmw2dWlnSmRIT2gwdFpJbXFSWEIxRHlRUEtRQjg1eTgzemFieXZ1WDhHMU5BT3FMS2RqWmVqSmU2dU5kZkU?oc=5",
+    "outlets": 1,
     "match": "headline names \"karavank\""
    },
    {
@@ -158,15 +150,7 @@
     "source": "Delo.si",
     "date": "2026-08-15T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdURWdFlIRXZfMGlZSFM1cjVMWmZUVjR4WklsXzVScG04ZzN0N1FCaktWLVBrckNkSFRwajAxVm1KNkEzMllDeXRkT3QyRl85eHpXN1hnY2wtOHcyUmV2YklxT3dVbGZDTTZ0S0h2YmJyLTlZWjBkTlV5cm9CRmZoOEFxTQ?oc=5",
-    "outlets": 2,
-    "match": "headline names \"karavank\""
-   },
-   {
-    "title": "Predor Karavanke spet odprt, goreče vozilo zaprlo štajersko avtocesto",
-    "source": "Siol.net",
-    "date": "2026-08-10T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMEJoMjduLWZZYkd6MnJhVllYNWV0NFNfd0pMWG9sRUM4eVA4bTlQMDVwcTZLVGo0QkVwRGJ3c0IwUDgyY0ExRzIxTWpmU0hTelQ3R0NadEVEaGtSemlMdGdqUF85eTZLUk9RWWJ1c1NHbUxpYWppNVJvOURIbmEwM2ZMN01sWlVKT0JoeDVBMnRiMWs?oc=5",
-    "outlets": 2,
+    "outlets": 1,
     "match": "headline names \"karavank\""
    },
    {
@@ -178,20 +162,36 @@
     "match": "headline names \"karavank\""
    },
    {
-    "title": "Predor Karavanke z novim elektroenergetskim sistemom",
-    "source": "nas-stik.si",
-    "date": "2026-07-27T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeXVqNWpBQmluWHVaWmJqUUxXUFVlOGhCRkVHM2lOWkJ2Ym5YR0ZycXlMMUQ5MTNVemprd2ZXNEZCT0JaVlJKYzktYjFqUzI0RG1wdEhod3BGUUNibTliMEdTQ1ZFdkpUclVXTlRwZ2t3ckQ3bXFfNW5pdnQ5RlBzLXpPOUVQaUVGbUJwNFI0LUxGN0dqWmNtbGZTanpfUEJVWWtmMQ?oc=5",
+    "title": "Predor Karavanke spet prevozen",
+    "source": "Delo.si",
+    "date": "2026-07-12T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQXNMa3VYQlFkdzlQdGx2ZmpEM0xMNTFXa2toY3BoU3RKYjhIN2stTHQ1VkMzU0d6cjZodE1sbGsxYzRBMVo3aGFnQ29nNTRvUVhxX1Bud2pXMzVoT0g0UzkzVm5GVmpXdlo5Ql9fN3VjS1AxNnAyVGttMU1iUW9MV0xXRFJDaG1BNU1V?oc=5",
     "outlets": 1,
     "match": "headline names \"karavank\""
    },
    {
-    "title": "Primorska avtocesta zaprta med počivališčem Ravbarkomanda in Postojno v obe smeri, predor Karavanke ponovno odprt",
-    "source": "Lokalec.si",
-    "date": "2026-07-11T11:29:01.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNaW1iTWdmLXJESnlObmF6UjM3Q1V1Sl84WkUySnpveHdPdlAxZ1NXMXhuOVBIMFdnRDM0aVRpMUw0dDFVYVpGYW9tVVp3eDc0d2R2ZHM0WFFkYmpjc0tOZU1oYklFczhnd3EyazlKa2QtZE5NWWRGNGFlQnlwZzZ5Mjg2S0szNXBlYk5vY3ZBWVZHa0c2d1loMk1jdDVQMG5EUklaUFoyN3A1NGtuZjFvM3pNdG1aa09wN1pScUhqTUFySUhVam9neHBaRExYWUZEaHc?oc=5",
-    "outlets": 3,
+    "title": "Odprtje nove cevi predora Karavanke",
+    "source": "PROMET.SI",
+    "date": "2026-03-28T17:19:50.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9lTGoxLU9zX2gyV2VrSWNadDBsbmowVEZOYThYLWVFeHdqOVJJM3RJMllwQkdvWDFiUGVPVkFhSjF5ZVdXRVdoQ0VGVUhRSU9aOXZiUnhyRmMzNmlweEVpUFo2WDdIbUk?oc=5",
+    "outlets": 2,
     "match": "headline names \"karavank\""
+   },
+   {
+    "title": "Odprta nova cev predora Karavanke, ministrica Bratušek o \"letu predorov\"",
+    "source": "Forbes Slovenija",
+    "date": "2026-03-18T14:04:48.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYlZpUGd1em5tSEFPdkI0RjRuRnFJVmZTcTlhbWlPU0h1YTNnMloxOC1Oa1lJLUx0QnhpZHJ0bGVQZUk1MmZUY0owdkZVeVpZZmc4ZVRvZHpfdFlDa0x2N1B4RGh6bFExcTVHSlMwaVA1anVNU3FYM3ZMVGxrSDNHWkIxZWhwZlZJaGlvVVBmU05NaXFTTUp5d1RxeC1ZVWc5LVlj?oc=5",
+    "outlets": 6,
+    "match": "headline names \"karavank\""
+   },
+   {
+    "title": "(VIDEO) Zapeljali smo se skozi novi karavanški predor",
+    "source": "Dnevnik",
+    "date": "2026-03-18T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVFpoZF9Sa0J0dUV6TUFCVDN0YmlQcWdtTFJKVG9NajJleTF2YkxXMENBUi1GTmtabzlhMkNLQnByZTRMMWE3QlEyMWlsS1E1Z1F5enRyb290TUpzdlByMUlzaTI1ZjN3d2ZPclBlZEdvNjJOZjJiTVNHVW5JUzNNbjBrdWtEODBFbDN3ZDFJVkM3MEUyOHVmYm0zdVVSaHN6TlE?oc=5",
+    "outlets": 1,
+    "match": "headline names \"karavansk\""
    }
   ],
   "golovec": [
@@ -320,7 +320,7 @@
     "source": "OBALAplus",
     "date": "2026-10-22T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUnFDdVVkNUZZX0p0aEktSW1vdWN0MmV0bE5LR1cwVEhJQm0zMEZFemxrdnZFa0NxcWFDOHJCbEs2a0lGWTZGRDliMGdDMTItVDVFdHVsUURwT3JKTFpwVVJJOVhBS01CVW1teXYyWlhlSU5oaUJhR25GQkdmbjYxdDRR?oc=5",
-    "outlets": 2,
+    "outlets": 3,
     "match": "headline names \"markovec\""
    },
    {
@@ -362,7 +362,15 @@
     "source": "Novice.si",
     "date": "2026-11-09T13:24:12.000Z",
     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1lbHpPU19KN2pDai05V0l3NW9TNF9CSlFxalRpTG1mZ3Jfa2hOZkNNVFVRYUZqS0k2OWZUYkdsel9tdHlMX3N0dTZuODlBUXRKNGFrLVVfOU5ERS1XdGt3RHY2VGVHMzB5ZjVwTnB4WUt5Skd3?oc=5",
-    "outlets": 7,
+    "outlets": 6,
+    "match": "headline names \"pletovarj\""
+   },
+   {
+    "title": "Zato je bil predor Pletovarje na štajerski avtocesti ponoči kar pet ur zaprt",
+    "source": "Večer",
+    "date": "2026-11-08T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOaU5EMmI0bGZ0b1NYNFF1cFU0bFBuVlQtX0QxNmttZkV6Mk9RTWo5TnZYVW5rWnB5ZlpnUm15NEZQaFV3eGVvb25nOEx1Qm5lUUtGUFZ1SmFuTU5jX19LdURBU2s3OGNac29rcjYwNVhWQTVYOWxKQi1WSnQyOVBhcklYaFpXdzA2RWZJZ0QtNA?oc=5",
+    "outlets": 1,
     "match": "headline names \"pletovarj\""
    },
    {
@@ -384,16 +392,6 @@
     "match": "headline names \"blanca\""
    }
   ],
-  "he_krsko": [
-   {
-    "title": "Od Drave do Soče: ribje steze ob slovenskih hidroelektrarnah",
-    "source": "nas-stik.si",
-    "date": "2025-12-31T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaTlRYjRUbTJzQVQwYmR0anFfZ293VVpDRzRTOXhxVGV4XzVLMVpteEQ0Tmp5R3h0VzlPVE0wLTFyWmxJTzVVRUc2aGU2U2o2enpIRWY0ZFo0YWFqenprRS1ET2JNTEJoeHh4T09vd19URnN5SG15WGx0ajc1NUliMGpuR3lPblp3azFvcjgzVFZMdDk1eUF5UzJQUXNpTlZMUlBRa3JoMkJVZEU2Wnc?oc=5",
-    "outlets": 1,
-    "match": "headline names \"hidroelektrarn\""
-   }
-  ],
   "che_avce": [
    {
     "title": "Posebnost ČHE Avče",
@@ -412,38 +410,12 @@
     "match": "headline names \"avce\""
    }
   ],
-  "krvavec": [
-   {
-    "title": "Garažna hiša Krvavec: Edina rešitev za nered?",
-    "source": "Dnevnik",
-    "date": "2026-06-23T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPYVVwYkNhM1lQT1BmY3JGUGNmNjZVZ3huS1RXNUJHVmNhVEhYTjBkODF6b1E5dHYtQWdZbWJSNmJFLUFCTmxUMHgxdGlwNEtaUE9XcmNEOF96UVhmTXNZTlNaaUhUbFprTWxZWkhRbzVfcEJGY3Fvd3JWUVppUTJkNF8yYjRQeklDMU5iUXlBcEpDMWdZ?oc=5",
-    "outlets": 1,
-    "match": "headline names \"krvavec\""
-   },
-   {
-    "title": "Obvestilo - POPOLNA ZAPORA ceste od planine Jezerca (parkirišče) do zgornje postaje žičnice Krvavec, od 20.4.2026 do 14.11.2026",
-    "source": "MojaObčina.si",
-    "date": "2026-03-06T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNcE8zd3EzNDVOMjRqVk9Bcl9pMTkycEs1dVpGc2xXYVJyTDE4NGw4ZDc4a21LalpYSFlObGkwRVFLQy1YOS1RTFdSSFZ4c0NhTHNuMm1LT3pJVWFxUWx5OXljS1RlaDZQVWZLalZDRl9DM1pWa0F0bU5mdXFaYk43VXRrTFZOOUNpYlRUeHJwYlBsLXBJTnBkemtRLWFRbW50UUJpalAya1VfbTZiSDhvVUIzXzhDcEFOTFluUkJwcTRvdVdOMzdlLXJaejNud3VkWmsxdWVsQlpNRmJpY3ZJa0FuMm5oODY2NFZSaGo2THdrVmhpaEJhaXc1TXhXQ2xTLXJERFBVdnUwcVN6TW9F?oc=5",
-    "outlets": 1,
-    "match": "headline names \"krvavec\""
-   }
-  ],
   "velikaplanina": [
    {
     "title": "Nihalka na Veliko planino bo zaradi remonta zaprta mesec dni",
     "source": "Dnevnik",
     "date": "2026-09-30T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQmtMdUJ1b0pIbnlaaF9URzlQaTdLeWhGa3RiSmoxSlMtRE5TbVNQbG5RZDExY3kxb1c0SUZ6SVllSEd1cXNhLXYyWXB6OHAzWEJrR2tNY1ZSeXp0bWx6ZWZoVDFNMU16SURwNVE1TEZWNXdSRng3S2lBNi1rUnpDUkhCa1R6VVdaU0lFTUhjM3NFcXN0VHZjYkpaSFo4X2c5TV93eVZHSzdxTms?oc=5",
-    "outlets": 1,
-    "match": "headline names \"velik\""
-   },
-   {
-    "title": "Nihalka na Veliko planino popravljena, ponovno bi lahko začela obratovati že v petek",
-    "source": "N1 Slovenija",
-    "date": "2025-12-02T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQa0l1WTdQN0prZEpXTEpQc0VVQXE4a3gwU0t6Q2QtbDNUdFpfNUM1emdpX0pURW81b3hCbnZCQV92Q2t3SFZLUGxGdjVPU1pCUWxYM2FkVXNnOHBIanpsWnhwQU1UU1dpbjlsN0Q2TGxmMDBQNUR0b3ZWa1k5SE1NZlVkclYyRDBKX2MtcFJPR05qSnpySjNUTEJ6cTZoamRCaWx0ektwb3c2NjFVUzc4R1NZZnFiVi13OExv?oc=5",
     "outlets": 1,
     "match": "headline names \"velik\""
    }
@@ -570,22 +542,6 @@
     "match": "headline names \"kanin\""
    },
    {
-    "title": "Kanin kupujejo Američani? Vail prihaja v Bovec? Priložnost je tu",
-    "source": "Svet24",
-    "date": "2026-06-17T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBMbU5lMl9HZ1pXSFZadjg4eWlfZmtKcDkxSjRocjhON1cyMzMxYmx0aTRKMWlPSjNaVHNQc2VaTnI5UUNHSkE1enV1LURQXzZyMVlEMk9NMDNSM1d6LUZFcllmc0cxUlUxZzA1MXRObERfcWhYQ1dqRzVtWDZTQQ?oc=5",
-    "outlets": 2,
-    "match": "headline names \"kanin\""
-   },
-   {
-    "title": "Na Kaninu kmalu nove žičnice",
-    "source": "24ur.com",
-    "date": "2026-04-23T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE95eUZUbGx1VmppdTRPZ2tpOE1oX0d3enJ2dWMwZnl0MURMcFROclpxd0ZCQmxRb1o5SWU0TWJOX25ETWhXUFBsTDh5Nm10QW9SczZNWDZmbXk1QVdvRnBLcVoyUlZUWXFSb0ZYYjJoOHVMUkhxcnMyVFFMTQ?oc=5",
-    "outlets": 1,
-    "match": "headline names \"kanin\""
-   },
-   {
     "title": "Na mizi nove rešitve za smučišče Kanin",
     "source": "OBALAplus",
     "date": "2026-02-26T08:00:00.000Z",
@@ -624,77 +580,45 @@
   ],
   "bovec_quake": [
    {
-    "title": "Zatreslo se je pri Šentjerneju. Ste tudi vi čutili jutranji potres?",
-    "source": "Svet24",
-    "date": "2026-11-27T05:25:27.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOc19ZVGtWYTNoTDNFbkczYXN3TFctMkQxMTBieDg1N2FxS2FRQXlPdnJKekhnNDY1cklVOW5QU3ZpU3IwRjZCRDVEaDFMaWtYR1dzckhvbHVISmc2TFBTYnRiMnpZUWt0RFBHc0otcGo1SDlOSGdoUHAwcTQ4UENvaFFraWhEZlMz?oc=5",
-    "outlets": 2,
-    "match": "headline names \"potres\""
-   },
-   {
-    "title": "Še en potres pri nas? Tole je lokacija, ki jo je objavil ARSO",
-    "source": "NaDlani.si",
-    "date": "2026-09-23T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQM205YmFhX3NMQ1NGVFBNMEpuTlJpZGk3Z0JwWFRsY3dHZ29fUnQ2N3ktdFlJdEtoYjJZYl9YTWxyZUF6TFYtc2tFOWt5NFlPaTZDRklid2c1QXFuaTN0Y3h2WENCSGVDQUlhUS1qcXgzTU9COENuWTVKWHdya0YxaGFjT0U2Z1pROHpoRGh2REJwcC1G?oc=5",
-    "outlets": 1,
-    "match": "headline names \"potres\""
-   },
-   {
-    "title": "Goriško streslo še drugič: tokrat precej močneje, potres čutili tudi v Tolminu in Bovcu",
-    "source": "NaDlani.si",
+    "title": "Pri Kobaridu so se stresla tla, potres čutili tudi v Tolminu",
+    "source": "Žurnal24",
     "date": "2026-08-21T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdVFVZG1QZ1hxWTJVdndneTlNQWF1RnJWVXptYWJkS3BvdGtCS3BWd3NhbE5VNWxYM01mQXZrN1pHN085SF95ZTV2ekNtWEZxSDdkbFNRbUI5T0VWRGJQRzVnYnBCQTg5cExCanFVblBXSmpPTlo4SnFteUxIdE11ektJQTNncGlubjRUVHhIRGVBX0R6WEdPWi05QlhhZW84QW1RcWkzY1lZNlNsTktnN0hfRWlZcFk?oc=5",
-    "outlets": 3,
-    "match": "headline names \"potres\""
-   },
-   {
-    "title": "Nočni potres pri Reki zazibal tudi del Slovenije",
-    "source": "Svet24",
-    "date": "2026-08-07T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBVamhLdUktNnBhdkVyOFhpd2FJbEcyQXp5WTFsRndRYVdGMlhiRnpXcVppbGZjNGFJcFU0UWlLVDJaM19VWTAwMDNwZ0k5V013X2xOOHRJRUJ1UVRNaXN1UzFuNUJ2U2ZHdmdOblF3QzNDTWhWSUhRNA?oc=5",
-    "outlets": 1,
-    "match": "headline names \"potres\""
-   },
-   {
-    "title": "Močan potres v Avstriji so čutili vse do Maribora: Tresle so se hiše",
-    "source": "Svet24",
-    "date": "2026-07-24T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdnFIMEpJSFJpUjY0Si1yV3hBbjIwTVBmdmJNTTFVNUlUV0pHS2dmdDBUWm5GNmNpVVBjLW0tWjlqX3poNmtkdTBjV0hWYTJFUFUtUlI3Y0t1N1dPeDhGYUUtb2FZS3RybHVpeTRIc1RrQ3lnZzg3cnZqWDlxUVZwUjNPNE02UQ?oc=5",
-    "outlets": 1,
-    "match": "headline names \"potres\""
-   },
-   {
-    "title": "Šibek potresni sunek v bližini Kobarida",
-    "source": "24ur.com",
-    "date": "2026-07-15T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQlpETnI5ZVhvTm1qYVlta3Z5VDRac2JGNTZQTnhOUHQ2aTJFUEtxRVAzRU9uTkZrODIzVmlha1FPSUpNaEJiandxb2RXLWZTTk5TbXRYZmpNMUh4UVlkQklWMHYwRjlQOGZYd20talpGc2V1MTZGS2V0b0tqeF9QaDIwZWV6UUYzTlE?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZWNXczVnSldUTG1sc2xzZy1KWXhEcS1xMWNtcmdoaEZnTTQ1Q3V4SHE1WXNWS05hRFFSQkhkeDRmMDQ2UW5tTDVxMVRWejVuZ2RwWWdBeU5lcllZVjNyWkxBcFZDRk9OalQ4SWhRaE1zX3hnT2hHaWN1R3BzUlJ3a1Vjc1pZdndtUnZGbVZRTWdubi1IendtZnlQU2ZiR2vSAaQBQVVfeXFMTmpuV0J5OUZXaUw4QmowRVZsZEYxSG1NQmszdGl6MVNyU1NOLUVRWVAxWjZ2NHFudnE2SUpBMVozS013a1dfcDZON2xRS3pjRF9KY215VWYySDNBREZzQnMycWVtRmVndFVscm5iYjNTdFAtZHRVRVU0bjNNR3lmU3hrUjhyc3ZsV3FZbmVCa1c5cHBRUThYVjg2azc3eERYRFI0N0s?oc=5",
     "outlets": 2,
     "match": "headline names \"potres\""
    },
    {
-    "title": "Aniti Gošte niti potres in izgubljena lekarna nista pokvarila dopusta",
-    "source": "Svet24",
-    "date": "2026-07-10T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQa09HWlFNTFoxOWp5dXBYZWtOQ3ZlbllIQ1RSbVc5ZzdGaHUtN1J4d3FiVmFxbDYtUkE1Y0VubTNsenIxaTR1b0tjSXJOX0o0Z0RqRUpZcGxHemptaFQxOTVlS2hidUJrcGZHbnlRU1ByZ0FjanRselNKaXdNTDNiM0IwWmtoWnlXZi1jbnJmT1J0MmJ4bGlBc3U4cFY5Zw?oc=5",
-    "outlets": 1,
-    "match": "headline names \"potres\""
-   },
-   {
-    "title": "Močan potres prizadel Kubo, prebivalci bežali na ulice",
-    "source": "Svet24",
-    "date": "2026-06-08T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Ncm1lMWhKOWFGRTB6akFJWFlpeUV0TFVsbnJYME1HdFpGUkJZRnZsTE5uTnR5QXM1Nm1uY3dFTjlLUkt2N1NKY25iVGdkRUozMkl4dnlucDRhQlhsaGstXw?oc=5",
+    "title": "Šibek jutranji potres stresel Posočje",
+    "source": "Radio Robin",
+    "date": "2026-07-15T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBEVkYtUG5DVEFYYzFzNGxJdmROV3pEZFN3Ul9DY1lRYTZfeFFXZXdGM0U1QXR2aXd5ellVVXh2aWJjRU9GOUF3Z3JRWE14Tk9qWnZfS1JfSDl1eHNGRTBjRDdId3JJUjJlT1F5Y290R1hYcjJDZ2c?oc=5",
     "outlets": 1,
     "match": "headline names \"potres\""
    }
   ],
   "soca_quake": [
    {
-    "title": "Potres stresel Posočje, čutili so ga tudi prebivalci Gorenjske",
-    "source": "Gorenjskainfo.com",
+    "title": "Potres čutili v več slovenskih krajih",
+    "source": "Mariborinfo.com",
     "date": "2026-11-21T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNak9VSXFTRnEtZTdfLVZLdXBzVVR1MTVQaEhfZVNxUExwY3JPU25MTkx6amViU2pVWUFCWlB1LXZWa2V5RXpVc2IyR1ljOHNyeTRYQWNhV1g1WTNyVFJ6ZW5TbzBET1pfRWNLTEhWVmVWaUtVSllBS1d5VlY3ZmJtRHFlZkptLUR5UjlUU0NNYnd1YXlyVU11amJuOWw0eW4zRG80UnF0QTRoVEEzWVQ2cA?oc=5",
-    "outlets": 6,
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOU25GYVQ5ejRCWXp6eGV5bFJPQmdDZEp5MDhCblpGaWRzaFJsbkFLZXl1cmJqS0MtOFBvblJHcjI2S0o1bFpLX2pVQjBMcXgxLXBsd2tGVVBwQUgxbVVfazdKdWxlOGlacGF0Vm96c0JGVmZTYVFaU2MyeHNqNV9iVzNIVFBvN3RSTXJORkZn?oc=5",
+    "outlets": 3,
+    "match": "headline names \"potres\""
+   },
+   {
+    "title": "Potresni sunek presenetil prebivalce",
+    "source": "Dolenjskainfo.com",
+    "date": "2026-11-21T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRVdDcDZZMW80bzlJZHV6cktFVjJhSTRjY1RNMDVraERyVWEtdFRScVVtR2pzdGVvTE45dml6dW5GOWRwVmVldmFxQ014aUcwODY5ajIxeElVWEFXQ0F5a0JQTnJwMldsZm4ycENKQ1NrYlhKTUIxV0xLVERyd0MwRlNsRWZEMlZzejhJeHJkTEtsejU1RlduTy1KTXZ6Y1F0a0p0ZTVkc2oySnAwdGFlVw?oc=5",
+    "outlets": 1,
+    "match": "headline names \"potres\""
+   },
+   {
+    "title": "Okolico Tolmina stresel potres. Ste ga čutili?",
+    "source": "N1 Slovenija",
+    "date": "2026-10-03T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZTJfaXRoQUVqRld4TmJySFdmV3BGN2FseXdOTk81STVrbElmRXY1OWdNYlhYMFFzMDR4aFlHUTMwYkVfLVAwNkE2TGR0XzN6WkcydXBKLV9fcTk0aG9lVTZTNnJYdGliTGJaZWlMX2F0dlhxNEVuZkthMmFuX0Fjek1QQnhfWk0?oc=5",
+    "outlets": 1,
     "match": "headline names \"potres\""
    },
    {
@@ -706,26 +630,34 @@
     "match": "headline names \"potres\""
    },
    {
+    "title": "Močno tresenje v Breginjah: Potres odmeval po Zgornjem Posočju",
+    "source": "Telegraf",
+    "date": "2026-08-27T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSFVhZ2ZxbFdZLUFiOHlKWDF1OGwxdlZkXzhVbFZwN0lPUktCNVFwaDFNekFKWmlmdTFrRUZhN0RxV1ctMFFybm5HZmNSZTdjMlh6YVNQX3hkcDFiWkhleS12OERJOEIyaExKVnpqdFNuYzZqQ0FGclQwbGJmdjlQVG50b1hnWVVhc0E?oc=5",
+    "outlets": 1,
+    "match": "headline names \"potres\""
+   },
+   {
+    "title": "V Sloveniji zaznali potres: ste čutili tresenje tal?",
+    "source": "Slo24.si",
+    "date": "2026-08-21T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1YVnh4SVB4ZXF2WXI0VllpTng0Y21ZaEtwRnNpM1dDOW5aUzRRY28yWEJXaW1EWGw3elgxQ0lWZU1VWHZpMGh3c2RLVXVha0REdjBfVDNjWF9WRk5saVRBVUFha1B1NzloeDFCUFVIcHdPN1JZc3hN?oc=5",
+    "outlets": 1,
+    "match": "headline names \"potres\""
+   },
+   {
+    "title": "Šibek jutranji potres stresel Posočje",
+    "source": "Radio Robin",
+    "date": "2026-07-15T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBEVkYtUG5DVEFYYzFzNGxJdmROV3pEZFN3Ul9DY1lRYTZfeFFXZXdGM0U1QXR2aXd5ellVVXh2aWJjRU9GOUF3Z3JRWE14Tk9qWnZfS1JfSDl1eHNGRTBjRDdId3JJUjJlT1F5Y290R1hYcjJDZ2c?oc=5",
+    "outlets": 1,
+    "match": "headline names \"potres\""
+   },
+   {
     "title": "Strokovni posvet: 50 let po prvem potresu v Posočju – prehitimo naslednjega",
     "source": "Portal GOV.SI",
     "date": "2026-05-06T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNY1QzSGhWVVJZYkdIdDlxWDlGTmtkVXFzNlhRZ3RTSmgwT2ZHUHMyNENQOXFROThLN19EelZOdWNfTWFNQjRxczVQZ3ZNd1ZaRmRZcmN4YWtkM3pqWEQwQ0ZJbHhVb2NNbGl5RFdVNXpmUU5OSWlWY1BZTU1qekl4U2lsNGU0UXdFcXlnVENJR3ZNTkxiMEd3YnFCOVpQSHBvd0NQLUdFYV9VZklzdk1CeA?oc=5",
-    "outlets": 1,
-    "match": "headline names \"potres\""
-   },
-   {
-    "title": "50 let od rušilnega potresa: \"Strehe so se rušile, zemlja valovila, skale kotalile, živali norele\"",
-    "source": "RTV SLO",
-    "date": "2026-05-06T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQlQ3ME9STzU5OGQyOXdzSzFfVkFCLTh6OEdWU00tcDFhbGxDVEFjZU5ZM0d0Y1NhMFdmSk9DUEcyTmhJWW5MUnhvUXo1RHVYbWNWU1ZXbEFNT0dCMWFPeklqQmhNeWZFX194ZWZMUE1TZnpJRk9idGs4V1YwM3NlWDl0dE1nS0o3YXFzRXo3aEpDQ0hVN0RWSTVyZ3lHbDBodHZqNDRSV2dfTzVMbGJBMFljN1ZfTVBBZ2VmTzlXRFFIbU96Vk1v?oc=5",
-    "outlets": 1,
-    "match": "headline names \"potres\""
-   },
-   {
-    "title": "Prihaja potresna izkaznica: Kako varne so vaše stavbe?",
-    "source": "Svet24",
-    "date": "2026-05-06T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRjBxSFBONTZkdEoydEZxckVZMUxpRzlmTEQzb0ZGQkl3QkJjbDlSbWFrNzhsNmF6bHVsakdYamlYLXBHdEF6NGl4Qk41SVo4QkdMV213aGdtd0xwZlRQclQ5OHJFS1ZlcWJrbERaVlFSYXpFdlBtTXdEaHZjbW5uOGJPbzFlSkJwSm9Ydm85RFZEUkI0czNRZkpHQmt1bDhLUWlr?oc=5",
     "outlets": 1,
     "match": "headline names \"potres\""
    }
