@@ -1,6 +1,6 @@
 {
  "source": "https://www.zag.si/",
- "updated": "2026-12-02T16:19:59.630Z",
+ "updated": "2026-12-03T04:27:45.859Z",
  "items": {
   "sl": [
    {
@@ -163,11 +163,11 @@
     "date": "2026-12-01T14:35:57.000Z",
     "summary": "Mikro, mala in srednje velika podjetja (MSP) lahko v okviru Slovenskega centra za krožno gospodarstvo pridobijo individualno strokovno podporo Zavoda za gradbeništvo Slovenije (ZAG) pri razvoju, izboljševanju in uvajanju novih ter krožnih rešitev v",
     "category": "Aktualno",
-    "lang": "sl",
     "records": [
      "velikaplanina",
      "maribor_pilots"
-    ]
+    ],
+    "lang": "sl"
    },
    {
     "title": "Invitation to 4th Workshop on Advanced X-Ray Characterization Technologies in Earth Sciences",
@@ -199,10 +199,10 @@
     "date": "2026-11-25T14:03:54.000Z",
     "summary": "ZAG je v ponedeljek obiskala delegacija iz Egipta, ki je Slovenijo prišla v okviru mednarodnega projekta EUROMED4SB, ki pospešuje prehod gradbenega sektorja v evro-sredozemski regiji k trajnosti, krožnemu gospodarstvu in digitalizaciji. Obiskovalcem smo",
     "category": "Aktualno",
-    "lang": "sl",
     "records": [
      "maribor_pilots"
-    ]
+    ],
+    "lang": "sl"
    },
    {
     "title": "Gradbeništvo prihodnosti je digitalno in krožno , vabilo na delavnico",
@@ -210,10 +210,10 @@
     "date": "2026-11-23T08:58:03.000Z",
     "summary": "Vabljeni na strokovno delavnico „Gradbeništvo prihodnosti je digitalno in krožno” iz ciklusa Priložnosti za učinkovit in lažji prehod v krožno in trajnostno gradbeništvo, ki bo potekala v sredo, 2. 12. 2026, (11h-12h) prek spletne povezave MS Teams.",
     "category": "Aktualno",
-    "lang": "sl",
     "records": [
      "maribor_pilots"
-    ]
+    ],
+    "lang": "sl"
    },
    {
     "title": "Od projektne ideje do uspešnega projektnega predloga, delavnica projekta LIFE IP Restart",
