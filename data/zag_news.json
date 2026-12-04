@@ -1,8 +1,18 @@
 {
  "source": "https://www.zag.si/",
- "updated": "2026-12-03T10:12:20.395Z",
+ "updated": "2026-12-04T10:28:53.287Z",
  "items": {
   "sl": [
+   {
+    "title": "Naša sodelavca med prejemniki nagrad UL FGG in STEM50",
+    "url": "https://www.zag.si/nasa-sodelavca-med-prejemniki-nagrad-ul-fgg-in-stem50/",
+    "date": "2026-12-03T10:15:52.000Z",
+    "summary": "Na podelitvi nagrad in priznanj Univerze v Ljubljani, Fakultete za gradbeništvo in geodezijo (UL FGG) sta bila nagrajena tudi dva naša sodelavca. Dominik Štefan je prejel Prešernovo nagrado, Doron Hekič pa zlato nagrado STEM50 za najboljše doktorsko delo.",
+    "category": "Aktualno",
+    "records": [
+     "ulfgg"
+    ]
+   },
    {
     "title": "Podjetjem na voljo strokovna podpora ZAG-a pri razvoju krožnih rešitev v gradbeništvu",
     "url": "https://www.zag.si/podjetjem-na-voljo-brezplacna-strokovna-podpora-zag-a-pri-razvoju-kroznih-resitev-v-gradbenistvu/",
@@ -74,13 +84,6 @@
     "url": "https://www.zag.si/znanost-za-druzbo-kolokvij-zag-2026/",
     "date": "2026-11-11T07:34:43.000Z",
     "summary": "ZAG-ove raziskave v gradbeništvu prispevajo k varnejši, odpornejši in bolj trajnostni Sloveniji. Od razvoja trajnostne infrastrukture in večje potresne ter požarne varnosti do bolj zdravega bivalnega okolja in učinkovitejšega izkoriščanja sekundarnih surovin,",
-    "category": "Aktualno"
-   },
-   {
-    "title": "Vabilo na 2. delavnico »Od projektne ideje do projektnega predloga«",
-    "url": "https://www.zag.si/vabilo-na-2-delavnico-od-projektne-ideje-do-projektnega-predloga/",
-    "date": "2026-11-06T12:15:14.000Z",
-    "summary": "Imate dobro projektno idejo na področju okolja, podnebja ali prehoda na čisto energijo, a ne veste, kako jo spremeniti v dober projektni predlog? Pridružite se nam na 2. strokovni delavnici »Od projektne ideje do projektnega predloga«! Delavnica je namenjena",
     "category": "Aktualno"
    }
   ],
@@ -158,6 +161,17 @@
   ],
   "latest": [
    {
+    "title": "Naša sodelavca med prejemniki nagrad UL FGG in STEM50",
+    "url": "https://www.zag.si/nasa-sodelavca-med-prejemniki-nagrad-ul-fgg-in-stem50/",
+    "date": "2026-12-03T10:15:52.000Z",
+    "summary": "Na podelitvi nagrad in priznanj Univerze v Ljubljani, Fakultete za gradbeništvo in geodezijo (UL FGG) sta bila nagrajena tudi dva naša sodelavca. Dominik Štefan je prejel Prešernovo nagrado, Doron Hekič pa zlato nagrado STEM50 za najboljše doktorsko delo.",
+    "category": "Aktualno",
+    "lang": "sl",
+    "records": [
+     "ulfgg"
+    ]
+   },
+   {
     "title": "Podjetjem na voljo strokovna podpora ZAG-a pri razvoju krožnih rešitev v gradbeništvu",
     "url": "https://www.zag.si/podjetjem-na-voljo-brezplacna-strokovna-podpora-zag-a-pri-razvoju-kroznih-resitev-v-gradbenistvu/",
     "date": "2026-12-01T14:35:57.000Z",
@@ -238,14 +252,6 @@
     "summary": "The kick-off meeting for the Interreg CE ReConstruct4CE project is taking place at ZAG on November 11 and 12. The ReConstruct4CE project (full name : Recovery in Construction across borders: leveraging digital knowledge hubs, applied trainings, and material",
     "category": "Latest news",
     "lang": "en"
-   },
-   {
-    "title": "Znanost za družbo, Kolokvij ZAG 2026",
-    "url": "https://www.zag.si/znanost-za-druzbo-kolokvij-zag-2026/",
-    "date": "2026-11-11T07:34:43.000Z",
-    "summary": "ZAG-ove raziskave v gradbeništvu prispevajo k varnejši, odpornejši in bolj trajnostni Sloveniji. Od razvoja trajnostne infrastrukture in večje potresne ter požarne varnosti do bolj zdravega bivalnega okolja in učinkovitejšega izkoriščanja sekundarnih surovin,",
-    "category": "Aktualno",
-    "lang": "sl"
    }
   ],
   "media": [
