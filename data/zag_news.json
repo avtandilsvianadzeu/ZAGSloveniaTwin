@@ -1,6 +1,6 @@
 {
  "source": "https://www.zag.si/",
- "updated": "2026-12-04T12:12:53.416Z",
+ "updated": "2026-12-04T12:34:33.828Z",
  "items": {
   "sl": [
    {
@@ -267,6 +267,19 @@
     "records": []
    },
    {
+    "title": "Dan odprtih vrat ZAG: Požarni laboratorij - dogodki v občini Logatec",
+    "outlet": "MojaObčina.si",
+    "domain": "mojaobcina.si",
+    "kind": "news",
+    "reviewed": true,
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQaWZtTHUtQkdrejVDQmtLWnJFV3FvTExxUW9qdlptTlhjQmw4NUtjUnB2amMyQnpvSVJQNWRHcnlzNE54bm5nSG5jTndEaWdKUXRjeTBSWlNEYk5sZ3ZZNlJJS1VxR3RNNmhXMGt0SjVROU4zR0hhTTdRU0o2U3NuU01naUhhVUt5N19XeE1tUVU?oc=5",
+    "date": "2026-10-15T07:00:00.000Z",
+    "match": "headline names ZAG",
+    "records": [
+     "zag_logatec"
+    ]
+   },
+   {
     "title": "Zavod za gradbeništvo Slovenije odpira vrata laboratorijev: Kaj vse si boste lahko ogledali?",
     "outlet": "Večer",
     "domain": "vecer.com",
@@ -281,8 +294,8 @@
  },
  "media_check": {
   "queries": 5,
-  "kept": 2,
-  "reviewed": 2,
+  "kept": 3,
+  "reviewed": 3,
   "dropped": 0
  }
 }
