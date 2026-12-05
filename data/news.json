@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T02:46:28.183Z",
+ "updated": "2026-12-05T03:48:23.516Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -380,6 +380,16 @@
     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcHRnenlfNkxRUlNFcW1LMEFTOXNWX0RQUTZXc1BqTE5tR3VUTGx2aTE1MF9PbnZ6NXZRRWkwWG1Bck1oMVc1dUZ6V2phd2tXdC1Jc0RUdlZvc1JXWHdFRnZJcUpTZlBmSUJMMFVHUXhQaVd6N2l0cHFVdVFCNXB6dHFkYUtBbWlLa0IwVGUwekl6Q3FwSVBjY1A1cVg1SXBBY0plLXBWbTRjWDJ0V3QxRUNRX1V3dHNhMWc0UXFoOWZNZw?oc=5",
     "outlets": 1,
     "match": "headline names \"blanca\""
+   }
+  ],
+  "he_krsko": [
+   {
+    "title": "Nenavadna intervencija na Savi: pogrešan čoln obtičal na vodni barieri pri HE Krško",
+    "source": "ePosavje",
+    "date": "2026-11-22T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOd0sza3ZTalczVW8weXNMTUphanhWY1l6ZmNrcDlyZjRIbHRrYm9saEZJeDlobXhQSTk5TjhkdTk3eE9IWHhETFZvT2ZBVVFIOU1ZYkR5QWZYa1hodDJSVThpLW5LMkNuN0J0NExYQjRYMWFLaDRhbmN4NEtvNk9SLXJDZ1hfVmR4WjBkMlNZekxHeUFQX1FOTENuWGJTUnVfSEl5STZZemw2QW80X05Yag?oc=5",
+    "outlets": 1,
+    "match": "headline names \"he krsko\""
    }
   ],
   "che_avce": [
