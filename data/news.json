@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T05:47:35.911Z",
+ "updated": "2026-12-06T06:51:01.992Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -336,7 +336,7 @@
     "source": "Novice.si",
     "date": "2026-11-09T13:24:12.000Z",
     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1lbHpPU19KN2pDai05V0l3NW9TNF9CSlFxalRpTG1mZ3Jfa2hOZkNNVFVRYUZqS0k2OWZUYkdsel9tdHlMX3N0dTZuODlBUXRKNGFrLVVfOU5ERS1XdGt3RHY2VGVHMzB5ZjVwTnB4WUt5Skd3?oc=5",
-    "outlets": 6,
+    "outlets": 5,
     "match": "headline names \"pletovarj\""
    },
    {
@@ -344,7 +344,7 @@
     "source": "Večer",
     "date": "2026-11-08T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOaU5EMmI0bGZ0b1NYNFF1cFU0bFBuVlQtX0QxNmttZkV6Mk9RTWo5TnZYVW5rWnB5ZlpnUm15NEZQaFV3eGVvb25nOEx1Qm5lUUtGUFZ1SmFuTU5jX19LdURBU2s3OGNac29rcjYwNVhWQTVYOWxKQi1WSnQyOVBhcklYaFpXdzA2RWZJZ0QtNA?oc=5",
-    "outlets": 1,
+    "outlets": 2,
     "match": "headline names \"pletovarj\""
    },
    {
@@ -688,11 +688,11 @@
     "match": "headline names \"potres\""
    },
    {
-    "title": "Tolmin stresel zmeren potresni sunek",
-    "source": "24ur.com",
+    "title": "Potresni sunek presenetil prebivalce",
+    "source": "Dolenjskainfo.com",
     "date": "2026-11-21T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZHhZUjBxY2Z3VWE4bERPUHpCaklFYU9vcWVWWjRWU0FxN2UwM2dDNjA2X1ZhRmotNWowYWt0dkstcExZNUNRcGRaRU5XMm15TmFHT3RKR0RzWll6UEFZOFZSWGRDR0RqVzc5TlJMLWFIZE5YVmxxcnBZMzVfMDNwWTR1UExCdw?oc=5",
-    "outlets": 2,
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRVdDcDZZMW80bzlJZHV6cktFVjJhSTRjY1RNMDVraERyVWEtdFRScVVtR2pzdGVvTE45dml6dW5GOWRwVmVldmFxQ014aUcwODY5ajIxeElVWEFXQ0F5a0JQTnJwMldsZm4ycENKQ1NrYlhKTUIxV0xLVERyd0MwRlNsRWZEMlZzejhJeHJkTEtsejU1RlduTy1KTXZ6Y1F0a0p0ZTVkc2oySnAwdGFlVw?oc=5",
+    "outlets": 1,
     "match": "headline names \"potres\""
    },
    {
