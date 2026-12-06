@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T20:20:19.809Z",
+ "updated": "2026-12-06T21:22:18.818Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -630,6 +630,14 @@
   ],
   "bovec_quake": [
    {
+    "title": "Tla so se zatresla pri Tolminu: Potres magnitude 2,3",
+    "source": "Radio Robin",
+    "date": "2026-11-21T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeVkwZUtqajRZSHp5cmxCa3ZIMkdKV1ZZWUtRRy1FenVBQkVISVBDZ2xwWkU2Q3hPcDRPZGJTN0dsaFpFYl9yU0xfd213NWVzNjZmcHgydWh4TnNQZWlURkVFTjVfMHFCaTRsV2YtS01PT2VJSWFTTTFwUGRFMHNpcmZzdXFLS00?oc=5",
+    "outlets": 1,
+    "match": "headline names \"potres\""
+   },
+   {
     "title": "Območje Splita stresel potres",
     "source": "24ur.com",
     "date": "2026-08-23T07:00:00.000Z",
@@ -658,7 +666,7 @@
     "source": "24ur.com",
     "date": "2026-07-15T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQlpETnI5ZVhvTm1qYVlta3Z5VDRac2JGNTZQTnhOUHQ2aTJFUEtxRVAzRU9uTkZrODIzVmlha1FPSUpNaEJiandxb2RXLWZTTk5TbXRYZmpNMUh4UVlkQklWMHYwRjlQOGZYd20talpGc2V1MTZGS2V0b0tqeF9QaDIwZWV6UUYzTlE?oc=5",
-    "outlets": 2,
+    "outlets": 3,
     "match": "headline names \"potres\""
    },
    {
