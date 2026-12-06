@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T21:22:18.818Z",
+ "updated": "2026-12-06T21:24:20.710Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -630,14 +630,6 @@
   ],
   "bovec_quake": [
    {
-    "title": "Tla so se zatresla pri Tolminu: Potres magnitude 2,3",
-    "source": "Radio Robin",
-    "date": "2026-11-21T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeVkwZUtqajRZSHp5cmxCa3ZIMkdKV1ZZWUtRRy1FenVBQkVISVBDZ2xwWkU2Q3hPcDRPZGJTN0dsaFpFYl9yU0xfd213NWVzNjZmcHgydWh4TnNQZWlURkVFTjVfMHFCaTRsV2YtS01PT2VJSWFTTTFwUGRFMHNpcmZzdXFLS00?oc=5",
-    "outlets": 1,
-    "match": "headline names \"potres\""
-   },
-   {
     "title": "Območje Splita stresel potres",
     "source": "24ur.com",
     "date": "2026-08-23T07:00:00.000Z",
@@ -666,7 +658,7 @@
     "source": "24ur.com",
     "date": "2026-07-15T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQlpETnI5ZVhvTm1qYVlta3Z5VDRac2JGNTZQTnhOUHQ2aTJFUEtxRVAzRU9uTkZrODIzVmlha1FPSUpNaEJiandxb2RXLWZTTk5TbXRYZmpNMUh4UVlkQklWMHYwRjlQOGZYd20talpGc2V1MTZGS2V0b0tqeF9QaDIwZWV6UUYzTlE?oc=5",
-    "outlets": 3,
+    "outlets": 2,
     "match": "headline names \"potres\""
    },
    {
@@ -692,6 +684,14 @@
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdnh2VmpXd0RORGEzSmkxM3RTTF9vTF9tbWtiYms5NV9EUl82NlVLaUZQXzJac3RmVnBsczg5aWFYV0U0RXZkQzRUN3hUT0p5STk3VFpibzhuR3NGb2tqVS12UXRGSUpHWjF0R3NIay1zMWF6X0l6NDVqdF8tV05pd0R4UVZueDZnLWlKZDVRb3JhQlFKTXlXSmIycTVrTlly?oc=5",
     "outlets": 1,
     "match": "headline names \"potres\""
+   },
+   {
+    "title": "Potres v bližini Ravene je bilo čutiti tudi v Novi Gorici",
+    "source": "robin.si",
+    "date": "2026-01-13T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWGdWb0d3eFVOTEpsbnZxSHA5amRKeXVsRk1FSWJOWDRRRFhVUm1BQzBUUkNlVmg3VHgwdFVQNmtIUHpVVFBwaU1BRHY1MEp5Uk1MeHp6WTE4UEhkREc0ZUFOenBKajk0NFJEOWVmWXp3clQ5Q0F4c2RNbkxPdWtManEyZEIyeUlpVEk4SkN3bzJ1Ty14ODhqS3Fn?oc=5",
+    "outlets": 1,
+    "match": "headline names \"potres\""
    }
   ],
   "soca_quake": [
@@ -712,19 +712,19 @@
     "match": "headline names \"potres\""
    },
    {
-    "title": "Potres z magnitudo 2,9 pretresel Zgornje Posočje brez škode",
-    "source": "telegraf.si",
-    "date": "2026-08-27T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRTdpYUJIa1BESjhCSTZkOW1ySGZtUVQtc09HV043MnltNmI0emVUY0lnUTRoU2lqY29IaGpSVGJTQjVGUDN3aFd4QVF2Q0hvM1lLRHU1SHBBOW9EYy13VURBOWtUVmNyeDY1NWFabXZBQThnQWhGWUJEVWxkVlpfcUNfNVBUdw?oc=5",
-    "outlets": 1,
-    "match": "headline names \"potres\""
-   },
-   {
     "title": "Streslo je v Breginju, potres so čutili v Zgornjem Posočju",
     "source": "Svet24",
     "date": "2026-08-27T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1lcVExb2pndTlmTk1ieTNRMmE5REdsSWdhQXBRRmpTaWNzX2tRRnNzMU5IRHZBZFpwLTNQVFM3Wm5JaWZwVU9EZmhPd0FYXzFxVmtuNjN2NzlaSTI2WHVFeUQtWUFkdEwyaGhDVFhEUnhtNW1GNUlGd3hUVkQ?oc=5",
     "outlets": 2,
+    "match": "headline names \"potres\""
+   },
+   {
+    "title": "Potres z magnitudo 2,9 pretresel Zgornje Posočje brez škode",
+    "source": "telegraf.si",
+    "date": "2026-08-27T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRTdpYUJIa1BESjhCSTZkOW1ySGZtUVQtc09HV043MnltNmI0emVUY0lnUTRoU2lqY29IaGpSVGJTQjVGUDN3aFd4QVF2Q0hvM1lLRHU1SHBBOW9EYy13VURBOWtUVmNyeDY1NWFabXZBQThnQWhGWUJEVWxkVlpfcUNfNVBUdw?oc=5",
+    "outlets": 1,
     "match": "headline names \"potres\""
    },
    {
