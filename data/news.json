@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T23:28:11.235Z",
+ "updated": "2026-12-07T01:32:16.224Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -40,6 +40,14 @@
     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPa2JzbW5ZU3VXRzYyZGNyTDBZaFhKUEtoZnNnanVFSkZUMW1iSzVPQ2tfTjM1b2hOU3kzNF9iRlBESlczVVJ4SlljTW9aTFV1ZUxJYXJaMzVFM0l6MVljamc0dFdhRTFfOTZENURFM0o1TkFSU2tBTUp6UUhMS2pSdGc0Z2otaVZmOVRjTTBMZC1ORkp0YUo1TnhOUlgyM2tRWHdUY2tjSVoyWm9XRERDX1ZLSTZNY2lpSkRiN3NOVjdXUFFGZlBsdWpFYzdwOGZQWUpHREFFM1BPc3VwRjdjZFhLZVJoTjlCSWc?oc=5",
     "outlets": 1,
     "match": "headline names \"mesecev\""
+   },
+   {
+    "title": "Strunjanski klif: naravni biser, ki ga ogroža erozija",
+    "source": "Najdi.si novice",
+    "date": "2026-08-03T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUjZNT19kX0tlbExJc3p6YWx6RWxwcFJnSDlQcFJYUkJRdkRnbXlMU2NWWE5IWkl6ZlFQVUtGWEpzQTFtYWtNNEUxdHBDRmRSZlJvMnBoV2ZMNmZUOUJRblhsRGNOR1ZULUJFbF9weDg0SlVTbFFTTUpDWG15dzNRS1FGNFUtN2Vwak12NTczbmFiUTZSdVBXNXY4akdDMEFLQnpCYnhTdUVic0hET3M1dnpXSkpzRl9yN282dmFuN0M3bVZ0eWdscTI2b244U0stSUprdzhTcWFvdzg?oc=5",
+    "outlets": 1,
+    "match": "headline names \"klif\""
    }
   ],
   "sitarjevec": [
@@ -92,6 +100,14 @@
     "source": "Primorske novice",
     "date": "2026-08-06T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMVJxdUFqWEc0c2x4OExmcER6RkJUS0xIcHhFV2poOE5FaEFiQ0drazBCbUhvVTNtM3VaTmR4bXBVV0p0c2hVSFFUTWE4aU1INktKWm5xaEVrY1JhWnByR2Ntb0tQcC14cDNXWUlTNnJMdFJsc2ZNVTNpRVJOcHQ4VlFjTVJVZEVha2xMUld4S2JISi0wOF9EMjFzcEtzMFVNOHVISXlSWlpFdDBkY2J3QVNIYXFLaDBHc1l5T2Jpa1RxcGE4d1VUVXVUOFFQODByUFVHQQ?oc=5",
+    "outlets": 1,
+    "match": "headline names \"innorenew\""
+   },
+   {
+    "title": "InnoRenew CoE, UP IAM organizira konferenco IRIC2026",
+    "source": "Primorske novice",
+    "date": "2026-06-18T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNR1RuY0lOSHRiSnZxMlZEY2VyYmZ0RkExSDNFRnlSUzRtb1Q2el9PRGJoMXFaTlhJTlQ4RDk2eFMzYnFNYTRtbXdfQUVVM1FZN2pvVXkxUjc4dV9LWTBKam8wU2VGZFpzUzNUbmQ4dl9PYmNYR0l6ZnA2VHBwZFg1SDVTeFBvWTB0aE9SYnFJeGwyM1dpQzJJX3VSM3g?oc=5",
     "outlets": 1,
     "match": "headline names \"innorenew\""
    }
