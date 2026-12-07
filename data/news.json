@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T12:21:02.099Z",
+ "updated": "2026-12-07T13:28:51.268Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -40,14 +40,6 @@
     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPa2JzbW5ZU3VXRzYyZGNyTDBZaFhKUEtoZnNnanVFSkZUMW1iSzVPQ2tfTjM1b2hOU3kzNF9iRlBESlczVVJ4SlljTW9aTFV1ZUxJYXJaMzVFM0l6MVljamc0dFdhRTFfOTZENURFM0o1TkFSU2tBTUp6UUhMS2pSdGc0Z2otaVZmOVRjTTBMZC1ORkp0YUo1TnhOUlgyM2tRWHdUY2tjSVoyWm9XRERDX1ZLSTZNY2lpSkRiN3NOVjdXUFFGZlBsdWpFYzdwOGZQWUpHREFFM1BPc3VwRjdjZFhLZVJoTjlCSWc?oc=5",
     "outlets": 1,
     "match": "headline names \"mesecev\""
-   },
-   {
-    "title": "Strunjanski klif: naravni biser, ki ga ogroža erozija",
-    "source": "Najdi.si novice",
-    "date": "2026-08-03T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUjZNT19kX0tlbExJc3p6YWx6RWxwcFJnSDlQcFJYUkJRdkRnbXlMU2NWWE5IWkl6ZlFQVUtGWEpzQTFtYWtNNEUxdHBDRmRSZlJvMnBoV2ZMNmZUOUJRblhsRGNOR1ZULUJFbF9weDg0SlVTbFFTTUpDWG15dzNRS1FGNFUtN2Vwak12NTczbmFiUTZSdVBXNXY4akdDMEFLQnpCYnhTdUVic0hET3M1dnpXSkpzRl9yN282dmFuN0M3bVZ0eWdscTI2b244U0stSUprdzhTcWFvdzg?oc=5",
-    "outlets": 1,
-    "match": "headline names \"klif\""
    }
   ],
   "sitarjevec": [
@@ -250,19 +242,11 @@
     "match": "headline names \"kastelec\""
    },
    {
-    "title": "Zakaj ob burji predor Kastelec zaprejo samo proti Ljubljani?",
-    "source": "OBALAplus",
-    "date": "2026-12-01T10:43:55.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOGV1aXdVN0FqdkN6WmZ0Nm5FOUVWOXFGM1JSNVVnOEM4UkxSWk52cjRXclh6VUcxUEo0dVJJY0toSTROVGUzeDNkbkxoNThEM0VkUHBsSGtCSmo1Z1FXLUVpY2lxckl3WFFDRDBXcXBURXRwSFpETnk0elVWelZzemhyeEVvdlBB?oc=5",
-    "outlets": 2,
-    "match": "headline names \"kastelec\""
-   },
-   {
     "title": "Na jugozahodu težave zaradi burje, proti Ljubljani je zaprt predor Kastelec",
     "source": "RTV SLO",
     "date": "2026-11-03T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTGJVRzJLSTVTb1I3YVFxeFoxdUI2QnRDQkdxWVFfV3BxQlN1WWtCelNtZWYyZkYwSnRzNEN1dnB6WGcxLXBiMG5tTmR6cDI3aGNZbFAwYS1LS2F5Q2ZmcTE4UnVUY0lUcnJndUZrZUtVY2FsV2hFaTAyVHEzek9fRGFfbTJjODNTZjN4cHJHYjBaYldueE9XeFdhSTJWX2gtQmFUaGU4OVVKYno0am5z?oc=5",
-    "outlets": 6,
+    "outlets": 7,
     "match": "headline names \"kastelec\""
    },
    {
@@ -304,9 +288,25 @@
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbmRsdXpVZk9QMUNxZGRvOXg1RzdqUWhtX2twcTIxLXlTZ2ZqSV9Gc2NOOHN0M3ZqLThzM2F1Rm5sVV9pMXdhOWVnZEF5VXRXV05BYTctUVJLME1NWEtkWmNLTHpDcXZUNnpPdVMyWE9KWkFXYTR3VTFlSC0zRVhhbmU2eUE0RVA5ZHRuU0REdm5EU2R6RlN1Uk9nak91bFVm?oc=5",
     "outlets": 2,
     "match": "headline names \"kastelec\""
+   },
+   {
+    "title": "ZAPRT KASTELEC, PA ŠE REGIONALNA CESTA PRI KOZINI: Zaradi gorečega vozila obvoz čez Italijo",
+    "source": "Regional Obala",
+    "date": "2026-07-31T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaHVTbjhtWkpmVzE0RGEzaFBGWlZDTng1ek9WV25jbmlTdVdvRHd3Uk1KbHZfazQ1R1ZUcWM0bEJ2X0plOEtTUllORjdWTmZQMVh5T2dNclI2enNybEZ3LVFLdlpvMVFFTDF4d3FsZnhPSHhJZVd0QWdKeEMtVlI3YlJtU3k0Wl9wYWxCeThNMHpuTjdTTGVzbkNpVEtYaXc4QWh4VHNOcVhxdzFxVy1rQlJ1Q2lsM2RENmpqY1RTY3ZScHc?oc=5",
+    "outlets": 1,
+    "match": "headline names \"kastelec\""
    }
   ],
   "markovec": [
+   {
+    "title": "VOZNIKI, POZOR: Predor Markovec bo dve noči zaprt proti Izoli",
+    "source": "Regional Obala",
+    "date": "2026-12-07T06:51:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPc24yeXpkcTJiU2FNcEM2ZVFrbkJQMDhNWldBNWh6dnhMTTE4R3lYYUhBWG1pNjd6NzRXaFJzRjdLdmRhMnU5OWRPX2FXVms5cG5QOGVNQnFFbk5xeUhoWTNaUFc0S240Y3RHUDQ0U0pEVmgzMGtVX1VQYUV0QWlnWi02WC1kV0JGclVJaWVSTFNvUWotbzVocXFBSQ?oc=5",
+    "outlets": 1,
+    "match": "headline names \"markovec\""
+   },
    {
     "title": "Po predoru Markovec kar z električnim skirojem",
     "source": "Dnevnik",
