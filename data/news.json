@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T13:30:54.476Z",
+ "updated": "2026-12-07T14:33:21.392Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -40,14 +40,6 @@
     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPa2JzbW5ZU3VXRzYyZGNyTDBZaFhKUEtoZnNnanVFSkZUMW1iSzVPQ2tfTjM1b2hOU3kzNF9iRlBESlczVVJ4SlljTW9aTFV1ZUxJYXJaMzVFM0l6MVljamc0dFdhRTFfOTZENURFM0o1TkFSU2tBTUp6UUhMS2pSdGc0Z2otaVZmOVRjTTBMZC1ORkp0YUo1TnhOUlgyM2tRWHdUY2tjSVoyWm9XRERDX1ZLSTZNY2lpSkRiN3NOVjdXUFFGZlBsdWpFYzdwOGZQWUpHREFFM1BPc3VwRjdjZFhLZVJoTjlCSWc?oc=5",
     "outlets": 1,
     "match": "headline names \"mesecev\""
-   },
-   {
-    "title": "Strunjanski klif: naravni biser, ki ga ogroža erozija",
-    "source": "Najdi.si novice",
-    "date": "2026-08-03T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUjZNT19kX0tlbExJc3p6YWx6RWxwcFJnSDlQcFJYUkJRdkRnbXlMU2NWWE5IWkl6ZlFQVUtGWEpzQTFtYWtNNEUxdHBDRmRSZlJvMnBoV2ZMNmZUOUJRblhsRGNOR1ZULUJFbF9weDg0SlVTbFFTTUpDWG15dzNRS1FGNFUtN2Vwak12NTczbmFiUTZSdVBXNXY4akdDMEFLQnpCYnhTdUVic0hET3M1dnpXSkpzRl9yN282dmFuN0M3bVZ0eWdscTI2b244U0stSUprdzhTcWFvdzg?oc=5",
-    "outlets": 1,
-    "match": "headline names \"klif\""
    }
   ],
   "sitarjevec": [
@@ -307,14 +299,6 @@
    }
   ],
   "markovec": [
-   {
-    "title": "VOZNIKI, POZOR: Predor Markovec bo dve noči zaprt proti Izoli",
-    "source": "Regional Obala",
-    "date": "2026-12-07T06:51:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPc24yeXpkcTJiU2FNcEM2ZVFrbkJQMDhNWldBNWh6dnhMTTE4R3lYYUhBWG1pNjd6NzRXaFJzRjdLdmRhMnU5OWRPX2FXVms5cG5QOGVNQnFFbk5xeUhoWTNaUFc0S240Y3RHUDQ0U0pEVmgzMGtVX1VQYUV0QWlnWi02WC1kV0JGclVJaWVSTFNvUWotbzVocXFBSQ?oc=5",
-    "outlets": 1,
-    "match": "headline names \"markovec\""
-   },
    {
     "title": "Po predoru Markovec kar z električnim skirojem",
     "source": "Dnevnik",
@@ -688,6 +672,14 @@
     "match": "headline names \"potres\""
    },
    {
+    "title": "Šibek jutranji potres stresel Posočje",
+    "source": "robin.si",
+    "date": "2026-07-15T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBEVkYtUG5DVEFYYzFzNGxJdmROV3pEZFN3Ul9DY1lRYTZfeFFXZXdGM0U1QXR2aXd5ellVVXh2aWJjRU9GOUF3Z3JRWE14Tk9qWnZfS1JfSDl1eHNGRTBjRDdId3JJUjJlT1F5Y290R1hYcjJDZ2c?oc=5",
+    "outlets": 1,
+    "match": "headline names \"potres\""
+   },
+   {
     "title": "Močnejši potres blizu Petrinje, čutili so ga tudi v Zagrebu",
     "source": "Siol.net",
     "date": "2026-05-27T07:00:00.000Z",
@@ -702,14 +694,6 @@
     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMWttajY0QmhPaEk0NV9PNmI3NUxYU0NrY0xTUHNYOHBBanc5TzZYb1dEa1VCUTNmRlM2VzdJM2ZpTnFoc1A1OEFUTHU5QVN2OVo2d24zSlc1RVVNd3M0NlFpeGlWd1FRZTMtZENyNlV6TEhWU20yTkhla0Q4MVNxbktHNG5hbUpiajNrMTd3?oc=5",
     "outlets": 1,
     "match": "headline names \"potres\""
-   },
-   {
-    "title": "50. obletnica rušilnega potresa v Posočju in Furlaniji",
-    "source": "MojaObčina.si",
-    "date": "2026-05-07T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdnh2VmpXd0RORGEzSmkxM3RTTF9vTF9tbWtiYms5NV9EUl82NlVLaUZQXzJac3RmVnBsczg5aWFYV0U0RXZkQzRUN3hUT0p5STk3VFpibzhuR3NGb2tqVS12UXRGSUpHWjF0R3NIay1zMWF6X0l6NDVqdF8tV05pd0R4UVZueDZnLWlKZDVRb3JhQlFKTXlXSmIycTVrTlly?oc=5",
-    "outlets": 1,
-    "match": "headline names \"potres\""
    }
   ],
   "soca_quake": [
@@ -722,11 +706,11 @@
     "match": "headline names \"potres\""
    },
    {
-    "title": "Tolmin stresel zmeren potresni sunek",
-    "source": "24ur.com",
+    "title": "Potresni sunek presenetil prebivalce",
+    "source": "Dolenjskainfo.com",
     "date": "2026-11-21T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZHhZUjBxY2Z3VWE4bERPUHpCaklFYU9vcWVWWjRWU0FxN2UwM2dDNjA2X1ZhRmotNWowYWt0dkstcExZNUNRcGRaRU5XMm15TmFHT3RKR0RzWll6UEFZOFZSWGRDR0RqVzc5TlJMLWFIZE5YVmxxcnBZMzVfMDNwWTR1UExCdw?oc=5",
-    "outlets": 2,
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRVdDcDZZMW80bzlJZHV6cktFVjJhSTRjY1RNMDVraERyVWEtdFRScVVtR2pzdGVvTE45dml6dW5GOWRwVmVldmFxQ014aUcwODY5ajIxeElVWEFXQ0F5a0JQTnJwMldsZm4ycENKQ1NrYlhKTUIxV0xLVERyd0MwRlNsRWZEMlZzejhJeHJkTEtsejU1RlduTy1KTXZ6Y1F0a0p0ZTVkc2oySnAwdGFlVw?oc=5",
+    "outlets": 1,
     "match": "headline names \"potres\""
    },
    {
