@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T07:49:22.699Z",
+ "updated": "2026-12-07T10:05:15.123Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -30,6 +30,14 @@
     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPa2JzbW5ZU3VXRzYyZGNyTDBZaFhKUEtoZnNnanVFSkZUMW1iSzVPQ2tfTjM1b2hOU3kzNF9iRlBESlczVVJ4SlljTW9aTFV1ZUxJYXJaMzVFM0l6MVljamc0dFdhRTFfOTZENURFM0o1TkFSU2tBTUp6UUhMS2pSdGc0Z2otaVZmOVRjTTBMZC1ORkp0YUo1TnhOUlgyM2tRWHdUY2tjSVoyWm9XRERDX1ZLSTZNY2lpSkRiN3NOVjdXUFFGZlBsdWpFYzdwOGZQWUpHREFFM1BPc3VwRjdjZFhLZVJoTjlCSWc?oc=5",
     "outlets": 1,
     "match": "headline names \"mesecev\""
+   },
+   {
+    "title": "Strunjanski klif: naravni biser, ki ga ogroža erozija",
+    "source": "Najdi.si novice",
+    "date": "2026-08-03T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUjZNT19kX0tlbExJc3p6YWx6RWxwcFJnSDlQcFJYUkJRdkRnbXlMU2NWWE5IWkl6ZlFQVUtGWEpzQTFtYWtNNEUxdHBDRmRSZlJvMnBoV2ZMNmZUOUJRblhsRGNOR1ZULUJFbF9weDg0SlVTbFFTTUpDWG15dzNRS1FGNFUtN2Vwak12NTczbmFiUTZSdVBXNXY4akdDMEFLQnpCYnhTdUVic0hET3M1dnpXSkpzRl9yN282dmFuN0M3bVZ0eWdscTI2b244U0stSUprdzhTcWFvdzg?oc=5",
+    "outlets": 1,
+    "match": "headline names \"klif\""
    }
   ],
   "sitarjevec": [
@@ -290,6 +298,14 @@
   ],
   "markovec": [
    {
+    "title": "VOZNIKI, POZOR: Predor Markovec bo dve noči zaprt proti Izoli",
+    "source": "Regional Obala",
+    "date": "2026-12-07T06:51:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPc24yeXpkcTJiU2FNcEM2ZVFrbkJQMDhNWldBNWh6dnhMTTE4R3lYYUhBWG1pNjd6NzRXaFJzRjdLdmRhMnU5OWRPX2FXVms5cG5QOGVNQnFFbk5xeUhoWTNaUFc0S240Y3RHUDQ0U0pEVmgzMGtVX1VQYUV0QWlnWi02WC1kV0JGclVJaWVSTFNvUWotbzVocXFBSQ?oc=5",
+    "outlets": 1,
+    "match": "headline names \"markovec\""
+   },
+   {
     "title": "Po predoru Markovec kar z električnim skirojem",
     "source": "Dnevnik",
     "date": "2026-11-02T08:00:00.000Z",
@@ -326,14 +342,6 @@
     "source": "Primorske novice",
     "date": "2026-05-01T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNelFxTEJrVkJqNTV4U3VSeGRrR1VQNjhHdXVTUGRmVGNfdGtGWDdzQzBDWkNGUllLMmpYZ3NyU3hsNHVCdjJRVk9WcDJydlZycFJENzBPeFBTSW5oTzBYOHR2WGZJYWpsYU5yUkJ4TXhpNUw2OVJZdmRrYW9ZZVI4LWF1WDdnb2Jt?oc=5",
-    "outlets": 1,
-    "match": "headline names \"markovec\""
-   },
-   {
-    "title": "Predor Markovec ponovno odprt",
-    "source": "OBALAplus",
-    "date": "2026-04-30T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1VVWhOYklWT2dTYVZCdVR0NmhheWlPc1c4R2pLcm1ZMDZsSnh0VHF4a2d3X0hYeEJEQnFxQ2tncnRRQ0tKQUlwRG5zSGpEUzJLcnFwRUJfamg5a0V5QklXMQ?oc=5",
     "outlets": 1,
     "match": "headline names \"markovec\""
    }
@@ -603,14 +611,6 @@
    }
   ],
   "ss_kocevje": [
-   {
-    "title": "Nekdanji ravnatelj kočevske gimnazije zavrnjen na sodišču",
-    "source": "E-utrip",
-    "date": "2026-04-24T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVGZrYU85N0lZT3Nibk5TRmNUbTllcUxPb09sdnNmZzM2QzB2RDBfbmx1ZloyNklJcU8xTU1CRFYxVENzWjFTeG5Bc0ZmeUIxV2J6d1ZEaC1CdEFDd0U0RURkZ3IxZmhHVHlsaFN0NFlZTVdrMTd2WWV3aGx6ajE3Q19iZw?oc=5",
-    "outlets": 1,
-    "match": "headline names \"gimnazij\""
-   },
    {
     "title": "Sodišče zavrnilo tožbo ravnatelja Pečana zoper Gimnazijo Kočevje",
     "source": "Dnevnik",
