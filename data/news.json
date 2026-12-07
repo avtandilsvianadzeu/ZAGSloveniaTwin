@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T11:13:07.851Z",
+ "updated": "2026-12-07T12:21:02.099Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -10,6 +10,16 @@
     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQYkM3c0V4SkRZQS1RUU54SzF6cEUxcHctSDV2bGtNSmdtcDYxdU9TbFd6Wkh1dFUtR3BxRmE5c3BrSkpUZjJ6ekNFemh5SWZmcVp6bFBoYUZRckhBbUN0QUJveGxGUl9FeGhuak44cHJRbThHZWlTUmgzUmwzVTEwWUJkOS1FMjhYTVdiX1ItcVVobUtJRnFJaThRTXVuLVV1dDZmOGJoT0R3QWdabTFmZVNBYUJQTEI1em1JYS00SlVsUEdqUW1ybzhESS1aRTRreW0yUHBlcTdQOXU2VV9RUA?oc=5",
     "outlets": 1,
     "match": "headline names \"ravbarkomand\""
+   }
+  ],
+  "nm_brv": [
+   {
+    "title": "OŠ Bršljin in OŠ Drska - sosednji skupnosti povezuje Štukljeva brv",
+    "source": "Svet24",
+    "date": "2025-12-10T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbDktX3VqSnZtRjJ2YjZwd1k5cWM5Z2dralNPSWZXT24tT1BjR0tTWXR4Y2F0aWVDTi1mdXFuSEhWQTBfLWpLLWZkQndkRGtncjRlaGpqWklFbzg0N2U3OXVNWmdnOGN5OE95WnFWOTViOG0temxXdTF3Z1h0VHFqTENhNnQ0OFZQTnFwc0tUNzF5WkM1SFNXOGRIU2F6aGN2RUk4WGZjUVFzOGhSNURYRjRXb2N0ckhkcHJvRkxjaG1mWFk?oc=5",
+    "outlets": 1,
+    "match": "headline names \"stukljev\""
    }
   ],
   "verd": [
@@ -297,14 +307,6 @@
    }
   ],
   "markovec": [
-   {
-    "title": "VOZNIKI, POZOR: Predor Markovec bo dve noči zaprt proti Izoli",
-    "source": "Regional Obala",
-    "date": "2026-12-07T06:51:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPc24yeXpkcTJiU2FNcEM2ZVFrbkJQMDhNWldBNWh6dnhMTTE4R3lYYUhBWG1pNjd6NzRXaFJzRjdLdmRhMnU5OWRPX2FXVms5cG5QOGVNQnFFbk5xeUhoWTNaUFc0S240Y3RHUDQ0U0pEVmgzMGtVX1VQYUV0QWlnWi02WC1kV0JGclVJaWVSTFNvUWotbzVocXFBSQ?oc=5",
-    "outlets": 1,
-    "match": "headline names \"markovec\""
-   },
    {
     "title": "Po predoru Markovec kar z električnim skirojem",
     "source": "Dnevnik",
