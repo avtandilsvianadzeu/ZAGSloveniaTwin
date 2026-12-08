@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T15:00:02.116Z",
+ "updated": "2026-12-08T16:02:46.890Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -616,7 +616,7 @@
    {
     "title": "Novi posnetki: kljub opozorilom iz Livarja še naprej gost dim",
     "source": "Radio Odeon",
-    "date": "2026-08-12T07:00:00.000Z",
+    "date": "2026-12-08T05:01:03.000Z",
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUkhBOThtdWFPZERPOVVoeWladEs4b2VPTkR2Zmp3MFhZRl9zaTlxNjJVYkl1aDFBVjExSXoxYkI5MFBMcWNPcGJCb0RRSGRhVkVDNnVLaFFiM3R5UU4zWU9hNDlkQkNRYWRvN2dBV2NqU2dhOFZrTl82S0ZFcXZWeVpVU0REMmRWOTRiSE4zUlNMRHpvSVQwY25iS2o?oc=5",
     "outlets": 1,
     "match": "headline names \"livar\""
