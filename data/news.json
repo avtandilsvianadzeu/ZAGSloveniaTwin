@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T05:06:38.066Z",
+ "updated": "2026-12-08T06:18:31.888Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -260,6 +260,14 @@
     "match": "headline names \"kastelec\""
    },
    {
+    "title": "KASTELEC SPET ZAPRT: Dars, kdaj se boste končno zganili in rešili težavo?",
+    "source": "Regional Obala",
+    "date": "2026-11-28T07:12:42.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTlZZMUV4dU1qV2ZYMzhKT2JBc2pHVXR4N1JYaDNDWjRpaGJQdDdrQU1YTjFmMERpcy1hZFI1VTU3TnZZZ0dDMzM5Y0JvWGw1WG5ESFRrVElQdnJmYkR0NmdiZFJ1aDI1TXZMcGNpTHYyaVpBRHVlLUtRZnI3Y19Vcks0MWc3b1RIRWZsdmE0dk5UTkpieHBWSnhNbVFrdGNxelI1X28yZk5Ldw?oc=5",
+    "outlets": 1,
+    "match": "headline names \"kastelec\""
+   },
+   {
     "title": "Na jugozahodu težave zaradi burje, proti Ljubljani je zaprt predor Kastelec",
     "source": "RTV SLO",
     "date": "2026-11-03T08:00:00.000Z",
@@ -306,17 +314,17 @@
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbmRsdXpVZk9QMUNxZGRvOXg1RzdqUWhtX2twcTIxLXlTZ2ZqSV9Gc2NOOHN0M3ZqLThzM2F1Rm5sVV9pMXdhOWVnZEF5VXRXV05BYTctUVJLME1NWEtkWmNLTHpDcXZUNnpPdVMyWE9KWkFXYTR3VTFlSC0zRVhhbmU2eUE0RVA5ZHRuU0REdm5EU2R6RlN1Uk9nak91bFVm?oc=5",
     "outlets": 2,
     "match": "headline names \"kastelec\""
-   },
-   {
-    "title": "ZAPRT KASTELEC, PA ŠE REGIONALNA CESTA PRI KOZINI: Zaradi gorečega vozila obvoz čez Italijo",
-    "source": "Regional Obala",
-    "date": "2026-07-31T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaHVTbjhtWkpmVzE0RGEzaFBGWlZDTng1ek9WV25jbmlTdVdvRHd3Uk1KbHZfazQ1R1ZUcWM0bEJ2X0plOEtTUllORjdWTmZQMVh5T2dNclI2enNybEZ3LVFLdlpvMVFFTDF4d3FsZnhPSHhJZVd0QWdKeEMtVlI3YlJtU3k0Wl9wYWxCeThNMHpuTjdTTGVzbkNpVEtYaXc4QWh4VHNOcVhxdzFxVy1rQlJ1Q2lsM2RENmpqY1RTY3ZScHc?oc=5",
-    "outlets": 1,
-    "match": "headline names \"kastelec\""
    }
   ],
   "markovec": [
+   {
+    "title": "VOZNIKI, POZOR: Predor Markovec bo dve noči zaprt proti Izoli",
+    "source": "Regional Obala",
+    "date": "2026-12-07T06:51:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPc24yeXpkcTJiU2FNcEM2ZVFrbkJQMDhNWldBNWh6dnhMTTE4R3lYYUhBWG1pNjd6NzRXaFJzRjdLdmRhMnU5OWRPX2FXVms5cG5QOGVNQnFFbk5xeUhoWTNaUFc0S240Y3RHUDQ0U0pEVmgzMGtVX1VQYUV0QWlnWi02WC1kV0JGclVJaWVSTFNvUWotbzVocXFBSQ?oc=5",
+    "outlets": 1,
+    "match": "headline names \"markovec\""
+   },
    {
     "title": "Po predoru Markovec kar z električnim skirojem",
     "source": "Dnevnik",
