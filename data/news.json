@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T18:05:51.007Z",
+ "updated": "2026-12-09T19:08:27.720Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -76,48 +76,6 @@
     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMlhiUk5DMU9IdmZzN0s1SFZzOHlYTm5rcHlobGttQ29uMjgzVERyM1VjLUdpTTIwNFQ0dDY3Yk9SeDZNTkNiaGQ5UVh1Uy1CRlk4YTZwdWNCZUJkcmVFWnVSNUlremJxQ2NObDNMbnBtdDF0V0tyeHgyWkZ4MkpiMmlxSExWN3ZLcmw5ZWd5d3Q4dGNnc0RhOU5KRVdDMXRWNTZzcFZDT2huU0xSZXRma2hmcDM?oc=5",
     "outlets": 1,
     "match": "headline names \"zavod za gradbenistvo\""
-   }
-  ],
-  "innorenew": [
-   {
-    "title": "V Izoli uspešna izvedba Mednarodne konference InnoRenew CoE 2026",
-    "source": "Primorske novice",
-    "date": "2026-11-07T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxON2JmQTVwM0tUb1R2TG02SjJqOEhKVFRPaGNKNEdjS3B2THV4cDNaaDY2b3FCRTh4LUtCdXUxckRRTmh0YkJlREc3Y2kxMjRiMmtqeVVoVHp6SUljSWVnc0ZlMGROZU5wNzduMTB6UlZkZl9leVFxV0RROFh6S3hsRlJ3Q3ZSYmFQWENXZGhrZ1ZBQWFzWjZ4N3dqMk1VNzlXZFZoRlVDT1lYVHYyN2c?oc=5",
-    "outlets": 2,
-    "match": "headline names \"innorenew\""
-   },
-   {
-    "title": "Uradni začetek projekta WISE na UP IAM, InnoRenew CoE v Izoli",
-    "source": "Primorske novice",
-    "date": "2026-09-15T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPalMwRmcwaU5Hdjd3MXM0VUZrTDJDa3dJOXVKRVk5RTJfcjQ5Nmh3dGlKdWtxZElQQkZ5WVhvRVNTTEIzUktUdUh6UXYwRmJna3BUcVYxY0RjaEJqeDNoME1ZdUdQQzktVkpZenpUZmt5TXJ6VG90aGtHUzdyRkFCNm1kQ1NIOTk4MElOQjlTV2QwSEY3My00SldYd2p3NmwxUTdWbU5iTEM?oc=5",
-    "outlets": 1,
-    "match": "headline names \"innorenew\""
-   },
-   {
-    "title": "Želite izvedeti več o kakovosti zraka v vašem domu? Sodelujte v raziskavi Innorenew CoE, UP IAM",
-    "source": "Primorske novice",
-    "date": "2026-08-06T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMVJxdUFqWEc0c2x4OExmcER6RkJUS0xIcHhFV2poOE5FaEFiQ0drazBCbUhvVTNtM3VaTmR4bXBVV0p0c2hVSFFUTWE4aU1INktKWm5xaEVrY1JhWnByR2Ntb0tQcC14cDNXWUlTNnJMdFJsc2ZNVTNpRVJOcHQ4VlFjTVJVZEVha2xMUld4S2JISi0wOF9EMjFzcEtzMFVNOHVISXlSWlpFdDBkY2J3QVNIYXFLaDBHc1l5T2Jpa1RxcGE4d1VUVXVUOFFQODByUFVHQQ?oc=5",
-    "outlets": 1,
-    "match": "headline names \"innorenew\""
-   },
-   {
-    "title": "InnoRenew CoE, UP IAM organizira konferenco IRIC2026",
-    "source": "Primorske novice",
-    "date": "2026-06-18T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNR1RuY0lOSHRiSnZxMlZEY2VyYmZ0RkExSDNFRnlSUzRtb1Q2el9PRGJoMXFaTlhJTlQ4RDk2eFMzYnFNYTRtbXdfQUVVM1FZN2pvVXkxUjc4dV9LWTBKam8wU2VGZFpzUzNUbmQ4dl9PYmNYR0l6ZnA2VHBwZFg1SDVTeFBvWTB0aE9SYnFJeGwyM1dpQzJJX3VSM3g?oc=5",
-    "outlets": 1,
-    "match": "headline names \"innorenew\""
-   },
-   {
-    "title": "ZA BOLJ ZDRAVE IN PRIJETNE STAVBE: InnoRenew CoE in UP IAM z inovativnim projektom 'BUILDWELL'",
-    "source": "Regional Obala",
-    "date": "2026-01-31T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVXIyc1FLaTFKU1dnWTVBX1hQdVc5MEdxVGp4TjNjQlEwQmhYdmdrN1cwMzRQSXNRNVhhaEdIQXJuMXFSNVIzZ0lwWVZzdl8xRkszeFdOU1lvMXpaYlhYZDhCMDZsQlRCaTZKTGZ5RFhqYlFkMzlqbEhXQkMyM0JUX2ZjdXJtZlNabmRtX1RrYk80YV9aYzVEcUhJOWhPNk9tUnY3R1pRaVZWTFBXeHRyV3g0dXJSb1duWlpaZTdjWmhHNmRQT1E?oc=5",
-    "outlets": 1,
-    "match": "headline names \"innorenew\""
    }
   ],
   "ulfgg": [
