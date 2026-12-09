@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T18:03:49.238Z",
+ "updated": "2026-12-09T18:05:51.007Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -270,7 +270,7 @@
    {
     "title": "KASTELEC SPET ZAPRT: Dars, kdaj se boste končno zganili in rešili težavo?",
     "source": "Regional Obala",
-    "date": "2026-11-28T07:12:42.000Z",
+    "date": "2026-11-28T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTlZZMUV4dU1qV2ZYMzhKT2JBc2pHVXR4N1JYaDNDWjRpaGJQdDdrQU1YTjFmMERpcy1hZFI1VTU3TnZZZ0dDMzM5Y0JvWGw1WG5ESFRrVElQdnJmYkR0NmdiZFJ1aDI1TXZMcGNpTHYyaVpBRHVlLUtRZnI3Y19Vcks0MWc3b1RIRWZsdmE0dk5UTkpieHBWSnhNbVFrdGNxelI1X28yZk5Ldw?oc=5",
     "outlets": 1,
     "match": "headline names \"kastelec\""
