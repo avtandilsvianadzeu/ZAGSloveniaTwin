@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T04:28:13.204Z",
+ "updated": "2026-12-10T04:30:09.046Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -116,14 +116,6 @@
     "source": "Regional Obala",
     "date": "2026-02-07T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOTltRVJkTTdTeF9OTmhkQVNJaGNNZE9IblZIMkdKU2NXRU5feDA5ZTcwSFYwWV8xMjJuRFJqVW9FRC04XzhBcDd0c3Y0NkI3MlpMWnl5dE5XRzBXZnYwdTZJU09PX29TNHkxbTRHZ2MyWlQ0S014UjhvdmJwdHgtWjBUcEVVN0VDT2NVM3RhR3pMbHdXVEtlbjVjSEY2YjByQ012STNXM0Rsc1dIcW8tQmxOSnJUd1NwTEE?oc=5",
-    "outlets": 1,
-    "match": "headline names \"innorenew\""
-   },
-   {
-    "title": "ZA BOLJ ZDRAVE IN PRIJETNE STAVBE: InnoRenew CoE in UP IAM z inovativnim projektom 'BUILDWELL'",
-    "source": "Regional Obala",
-    "date": "2026-01-31T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVXIyc1FLaTFKU1dnWTVBX1hQdVc5MEdxVGp4TjNjQlEwQmhYdmdrN1cwMzRQSXNRNVhhaEdIQXJuMXFSNVIzZ0lwWVZzdl8xRkszeFdOU1lvMXpaYlhYZDhCMDZsQlRCaTZKTGZ5RFhqYlFkMzlqbEhXQkMyM0JUX2ZjdXJtZlNabmRtX1RrYk80YV9aYzVEcUhJOWhPNk9tUnY3R1pRaVZWTFBXeHRyV3g0dXJSb1duWlpaZTdjWmhHNmRQT1E?oc=5",
     "outlets": 1,
     "match": "headline names \"innorenew\""
    }
