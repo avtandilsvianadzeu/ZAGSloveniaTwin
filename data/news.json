@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T21:12:25.137Z",
+ "updated": "2026-12-10T01:22:21.166Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -112,10 +112,10 @@
     "match": "headline names \"innorenew\""
    },
    {
-    "title": "ZA BOLJ ZDRAVE IN PRIJETNE STAVBE: InnoRenew CoE in UP IAM z inovativnim projektom 'BUILDWELL'",
+    "title": "ZNANOST BREZ MEJA: Mednarodna delavnica v InnoRenew CoE s sinhrotronom ELETTRA (FOTO)",
     "source": "Regional Obala",
-    "date": "2026-01-31T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVXIyc1FLaTFKU1dnWTVBX1hQdVc5MEdxVGp4TjNjQlEwQmhYdmdrN1cwMzRQSXNRNVhhaEdIQXJuMXFSNVIzZ0lwWVZzdl8xRkszeFdOU1lvMXpaYlhYZDhCMDZsQlRCaTZKTGZ5RFhqYlFkMzlqbEhXQkMyM0JUX2ZjdXJtZlNabmRtX1RrYk80YV9aYzVEcUhJOWhPNk9tUnY3R1pRaVZWTFBXeHRyV3g0dXJSb1duWlpaZTdjWmhHNmRQT1E?oc=5",
+    "date": "2026-02-07T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOTltRVJkTTdTeF9OTmhkQVNJaGNNZE9IblZIMkdKU2NXRU5feDA5ZTcwSFYwWV8xMjJuRFJqVW9FRC04XzhBcDd0c3Y0NkI3MlpMWnl5dE5XRzBXZnYwdTZJU09PX29TNHkxbTRHZ2MyWlQ0S014UjhvdmJwdHgtWjBUcEVVN0VDT2NVM3RhR3pMbHdXVEtlbjVjSEY2YjByQ012STNXM0Rsc1dIcW8tQmxOSnJUd1NwTEE?oc=5",
     "outlets": 1,
     "match": "headline names \"innorenew\""
    }
@@ -224,14 +224,6 @@
     "match": "headline names \"sentvid\""
    },
    {
-    "title": "Zapora predora Šentvid zaradi vzdrževalnih del",
-    "source": "Domžalec.si",
-    "date": "2026-02-19T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVzhkRDFGNldfS0pjWkEwbFdaQWh4WmdYSGkwZE5sbUgzYzNWS2s3Nm12UWJ4eEtLeDlXbGxyUUVHdTFPNzB5TzF4Y1FwYlllaWZlMEZVR0dtU0ZmUzdWRS1lQ3ZQdHVHQ2VfYWdKdWZMdk1CVkE5TGJicFliNm1EU1hYTnB6R1pqUGw0Yw?oc=5",
-    "outlets": 1,
-    "match": "headline names \"sentvid\""
-   },
-   {
     "title": "Kolaps na cestah: od centra Ljubljane do predora Šentvid ena ura vožnje (FOTO & VIDEO)",
     "source": "N1 Slovenija",
     "date": "2026-01-06T08:00:00.000Z",
@@ -270,7 +262,7 @@
    {
     "title": "KASTELEC SPET ZAPRT: Dars, kdaj se boste končno zganili in rešili težavo?",
     "source": "Regional Obala",
-    "date": "2026-11-28T08:00:00.000Z",
+    "date": "2026-11-28T07:12:42.000Z",
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTlZZMUV4dU1qV2ZYMzhKT2JBc2pHVXR4N1JYaDNDWjRpaGJQdDdrQU1YTjFmMERpcy1hZFI1VTU3TnZZZ0dDMzM5Y0JvWGw1WG5ESFRrVElQdnJmYkR0NmdiZFJ1aDI1TXZMcGNpTHYyaVpBRHVlLUtRZnI3Y19Vcks0MWc3b1RIRWZsdmE0dk5UTkpieHBWSnhNbVFrdGNxelI1X28yZk5Ldw?oc=5",
     "outlets": 1,
     "match": "headline names \"kastelec\""
@@ -381,6 +373,14 @@
     "date": "2026-11-09T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1lbHpPU19KN2pDai05V0l3NW9TNF9CSlFxalRpTG1mZ3Jfa2hOZkNNVFVRYUZqS0k2OWZUYkdsel9tdHlMX3N0dTZuODlBUXRKNGFrLVVfOU5ERS1XdGt3RHY2VGVHMzB5ZjVwTnB4WUt5Skd3?oc=5",
     "outlets": 6,
+    "match": "headline names \"pletovarj\""
+   },
+   {
+    "title": "Štajerska avtocesta v predoru Pletovarje proti Mariboru spet prevozna",
+    "source": "Siol.net",
+    "date": "2026-04-26T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbkdEOXFrSlB3THB4S3JabVFwZlNPeC1mbzBTNjZNY0tmVExxSFg4TmMwZE5wWm5PMjJJeVZoV2F3Q0gtclZBZlZvdTljMVJQTndOT1kzaVBJc051R0RxWlROY2dGSzM2RDYwelBJM0tXVGpsbHdhekJjalpWZ1VWc21ISjJ3VUxWdzVKbzl0cktCSDN0SnVLSm1VU0RORlZDa2VsRUJzTVNEay0ySF9LVmJLMjRDSmpaQjdwamQwal82ZWdyRUE?oc=5",
+    "outlets": 1,
     "match": "headline names \"pletovarj\""
    }
   ],

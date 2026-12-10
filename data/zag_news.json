@@ -1,6 +1,6 @@
 {
  "source": "https://www.zag.si/",
- "updated": "2026-12-10T01:00:13.295Z",
+ "updated": "2026-12-10T01:20:20.119Z",
  "items": {
   "sl": [
    {
@@ -256,6 +256,17 @@
   ],
   "media": [
    {
+    "title": "Strokovna podpora za gradbena podjetja v okviru Zavoda za gradbeništvo",
+    "outlet": "Obrtno-podjetniška zbornica Slovenije (OZS)",
+    "domain": "ozs.si",
+    "kind": "professional",
+    "reviewed": true,
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOS0o2TmYzalBQT25jU2VIUFZzSmRQWEYxV3E3TjZPYTZ4alNMa1R0TmFLb3JOS2lzR1FaTGI4bnJvanZWUXB0Tk8yZ3JTLThrYWt0eTlkWXdfZTZMdFdOamlUZy0zTmFCS2x2N29QdUM4c0NPQlNYTG1PdVZZZUFVaVkzV3l4eHlJZWFWRmxmM0dGUjVGTVBJZmgtOUIxcldyTm9vb01qVmRoM3Y4TmdSNHlsRnV6RTlWVzQ4Z3dB?oc=5",
+    "date": "2026-12-02T11:57:00.000Z",
+    "match": "headline names Zavod za gradbeništvo Slovenije",
+    "records": []
+   },
+   {
     "title": "Zavod za gradbeništvo Slovenije odpira vrata laboratorijev: Kaj vse si boste lahko ogledali?",
     "outlet": "Večer",
     "domain": "vecer.com",
@@ -270,8 +281,8 @@
  },
  "media_check": {
   "queries": 5,
-  "kept": 1,
-  "reviewed": 1,
+  "kept": 2,
+  "reviewed": 2,
   "dropped": 0
  }
 }
