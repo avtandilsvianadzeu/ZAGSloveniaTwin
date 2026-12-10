@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T12:48:07.836Z",
+ "updated": "2026-12-10T13:50:00.241Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -158,7 +158,7 @@
     "source": "Delo.si",
     "date": "2026-08-15T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdURWdFlIRXZfMGlZSFM1cjVMWmZUVjR4WklsXzVScG04ZzN0N1FCaktWLVBrckNkSFRwajAxVm1KNkEzMllDeXRkT3QyRl85eHpXN1hnY2wtOHcyUmV2YklxT3dVbGZDTTZ0S0h2YmJyLTlZWjBkTlV5cm9CRmZoOEFxTQ?oc=5",
-    "outlets": 1,
+    "outlets": 2,
     "match": "headline names \"karavank\""
    },
    {
@@ -252,7 +252,7 @@
    {
     "title": "NAJPREJ 60, NATO 40, POTEM OBVOZ: Zaščita predora Kastelec pred burjo je še na papirju",
     "source": "Regional Obala",
-    "date": "2026-12-02T07:14:00.000Z",
+    "date": "2026-12-02T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZk4wODhwdlRLT3c4RjdUWjdhdzZ1VDEwSzBuUXZ1SGNnTVRRLXN0cGtRUDJ5QmhyMmdYdEZQcThvWk5kc0RrOHpKSVVKRDNtcmxXZzN3bUVpdl81SzVnUEJHcXYyTF9rVVFSN05IQ0hVdnd3UzZEQm41T2ppbXZoUFNia296clh6REl4eVl1Q0JpX0hCTTA0T1Vrem9WYXBYMXV2eHVMcU5XTmxBTFpnVGptbDlhRkhScXBv?oc=5",
     "outlets": 1,
     "match": "headline names \"kastelec\""
@@ -260,7 +260,7 @@
    {
     "title": "KASTELEC SPET ZAPRT: Dars, kdaj se boste končno zganili in rešili težavo?",
     "source": "Regional Obala",
-    "date": "2026-11-28T07:12:42.000Z",
+    "date": "2026-11-28T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTlZZMUV4dU1qV2ZYMzhKT2JBc2pHVXR4N1JYaDNDWjRpaGJQdDdrQU1YTjFmMERpcy1hZFI1VTU3TnZZZ0dDMzM5Y0JvWGw1WG5ESFRrVElQdnJmYkR0NmdiZFJ1aDI1TXZMcGNpTHYyaVpBRHVlLUtRZnI3Y19Vcks0MWc3b1RIRWZsdmE0dk5UTkpieHBWSnhNbVFrdGNxelI1X28yZk5Ldw?oc=5",
     "outlets": 1,
     "match": "headline names \"kastelec\""
@@ -520,6 +520,14 @@
   ],
   "golte": [
    {
+    "title": "Na Golteh pripravljeni na zimsko sezono",
+    "source": "Svet24",
+    "date": "2026-10-27T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBmTjM2cW9kSHFYXzU5Q3R2MW9GQXZHY1M4WTdTT292QXpHTUlEbl9kZ0xKdzFTMV95d0VqQklQbHdIS3RJdWptQVVjVlI2LUdnZUdXa2JnQ0tqNjNTSG1oM2dWbVlqa21HSkFyMzJ2dy1aUXByR2tHWXFFN0w?oc=5",
+    "outlets": 1,
+    "match": "headline names \"golte\""
+   },
+   {
     "title": "Smučišče Golte: kljub nižjim cenam vozovnic obiskovalcev toliko kot lani",
     "source": "Dnevnik",
     "date": "2026-03-31T07:00:00.000Z",
@@ -582,7 +590,7 @@
    {
     "title": "Novi posnetki: kljub opozorilom iz Livarja še naprej gost dim",
     "source": "Radio Odeon",
-    "date": "2026-12-08T05:01:03.000Z",
+    "date": "2026-12-08T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUkhBOThtdWFPZERPOVVoeWladEs4b2VPTkR2Zmp3MFhZRl9zaTlxNjJVYkl1aDFBVjExSXoxYkI5MFBMcWNPcGJCb0RRSGRhVkVDNnVLaFFiM3R5UU4zWU9hNDlkQkNRYWRvN2dBV2NqU2dhOFZrTl82S0ZFcXZWeVpVU0REMmRWOTRiSE4zUlNMRHpvSVQwY25iS2o?oc=5",
     "outlets": 1,
     "match": "headline names \"livar\""
