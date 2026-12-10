@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T05:32:16.404Z",
+ "updated": "2026-12-10T06:34:13.374Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -180,6 +180,14 @@
     "match": "headline names \"karavank\""
    },
    {
+    "title": "Predor Karavanke z novim elektroenergetskim sistemom",
+    "source": "nas-stik.si",
+    "date": "2026-07-27T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeXVqNWpBQmluWHVaWmJqUUxXUFVlOGhCRkVHM2lOWkJ2Ym5YR0ZycXlMMUQ5MTNVemprd2ZXNEZCT0JaVlJKYzktYjFqUzI0RG1wdEhod3BGUUNibTliMEdTQ1ZFdkpUclVXTlRwZ2t3ckQ3bXFfNW5pdnQ5RlBzLXpPOUVQaUVGbUJwNFI0LUxGN0dqWmNtbGZTanpfUEJVWWtmMQ?oc=5",
+    "outlets": 1,
+    "match": "headline names \"karavank\""
+   },
+   {
     "title": "Primorska avtocesta zaprta med počivališčem Ravbarkomanda in Postojno v obe smeri, predor Karavanke ponovno odprt",
     "source": "Lokalec.si",
     "date": "2026-07-11T11:29:01.000Z",
@@ -192,14 +200,6 @@
     "source": "PROMET.SI",
     "date": "2026-03-28T17:19:50.000Z",
     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9lTGoxLU9zX2gyV2VrSWNadDBsbmowVEZOYThYLWVFeHdqOVJJM3RJMllwQkdvWDFiUGVPVkFhSjF5ZVdXRVdoQ0VGVUhRSU9aOXZiUnhyRmMzNmlweEVpUFo2WDdIbUk?oc=5",
-    "outlets": 2,
-    "match": "headline names \"karavank\""
-   },
-   {
-    "title": "Kako je videti vožnja skozi novo cev predora Karavanke (VIDEO)",
-    "source": "N1 Slovenija",
-    "date": "2026-03-24T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUDVrdUZ4aDhVQVh4Rk4wb0Q4ZGlrRGhEQkl4LWd1eFphM21sRFNRbTJEaDNjT0pkdkxXeUJranphVVdEZmFCYjZPUWFHNWRBV0NXeHBPVW9hdDBWVXE0MDRuQnZGa2t0bkRPLU5YdGUxaE5zZkpSNTVhRUxjYkduWHhNM0NGWjRkVDcwZTFUeGtSWUVl?oc=5",
     "outlets": 2,
     "match": "headline names \"karavank\""
    }
@@ -270,7 +270,7 @@
    {
     "title": "KASTELEC SPET ZAPRT: Dars, kdaj se boste končno zganili in rešili težavo?",
     "source": "Regional Obala",
-    "date": "2026-11-28T07:12:42.000Z",
+    "date": "2026-11-28T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTlZZMUV4dU1qV2ZYMzhKT2JBc2pHVXR4N1JYaDNDWjRpaGJQdDdrQU1YTjFmMERpcy1hZFI1VTU3TnZZZ0dDMzM5Y0JvWGw1WG5ESFRrVElQdnJmYkR0NmdiZFJ1aDI1TXZMcGNpTHYyaVpBRHVlLUtRZnI3Y19Vcks0MWc3b1RIRWZsdmE0dk5UTkpieHBWSnhNbVFrdGNxelI1X28yZk5Ldw?oc=5",
     "outlets": 1,
     "match": "headline names \"kastelec\""
@@ -537,14 +537,6 @@
    }
   ],
   "golte": [
-   {
-    "title": "Na Golteh pripravljeni na zimsko sezono",
-    "source": "Naš čas",
-    "date": "2026-10-27T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQlFYamY3dzV4cExtbUJrVnJYRERjVXVyT0ZGZ05Pci1UN1NGaXp1NEpLdWpLZzczZlVDNUtUTlI0ZkFEWVNqZXl1Z21ndjkwaUdrWjE5bzhaWTZFWWE4eWx5Qmp4WjBsNXBOQWpVc3Rmb21XaDdPVDV2VG1TYV9ZMUFyZzRGQQ?oc=5",
-    "outlets": 1,
-    "match": "headline names \"golte\""
-   },
    {
     "title": "Smučišče Golte: kljub nižjim cenam vozovnic obiskovalcev toliko kot lani",
     "source": "Dnevnik",
