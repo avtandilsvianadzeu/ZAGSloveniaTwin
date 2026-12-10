@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T15:56:10.949Z",
+ "updated": "2026-12-10T19:03:14.613Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -640,14 +640,6 @@
     "match": "headline names \"potres\""
    },
    {
-    "title": "Tolminsko danes v času kosila stresel manjši potres",
-    "source": "Radio Robin",
-    "date": "2026-10-03T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTExsRTV6cWlTek9sYlpieHVXdnVUbHhiV2lOdEZjdjVoUnNvXzJUZVVMalNoY1dwM1NwdVFxTVhQMFBZNTNuMjBqYjZsYk1uYzh5QnJlMTE4YjdLSzRkSzVBSlp3S3I0Y1RKQmhzTkxUb1QzM0xwcjROTVdSRzZpb3dLX3I4eDdY?oc=5",
-    "outlets": 1,
-    "match": "headline names \"potres\""
-   },
-   {
     "title": "V Sloveniji zaznali potres: ste čutili tresenje tal?",
     "source": "Slo24.si",
     "date": "2026-08-21T07:00:00.000Z",
@@ -684,14 +676,6 @@
     "source": "MojaObčina.si",
     "date": "2026-05-07T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdnh2VmpXd0RORGEzSmkxM3RTTF9vTF9tbWtiYms5NV9EUl82NlVLaUZQXzJac3RmVnBsczg5aWFYV0U0RXZkQzRUN3hUT0p5STk3VFpibzhuR3NGb2tqVS12UXRGSUpHWjF0R3NIay1zMWF6X0l6NDVqdF8tV05pd0R4UVZueDZnLWlKZDVRb3JhQlFKTXlXSmIycTVrTlly?oc=5",
-    "outlets": 1,
-    "match": "headline names \"potres\""
-   },
-   {
-    "title": "50 let pozneje: spomin na potres, ki je pretresel Furlanijo in Posočje",
-    "source": "24ur.com",
-    "date": "2026-05-06T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYkZMaVd1Y2U3T290NThUU1FDc19Vcmw0MjlYNHZuVzBJTllKMG91SHRMR1U0Uy1hVEhoUGZGVWl1TnV5VTczWHdpaVhhaXZxY2JFYURZTkNnWkxkeWk4TU9ma04zV3FkXzRYaE9tWV82TUExSi1uZXN3OGdxMmE4bWlEdEVQZk5FY3BsLXJ6TzRIemFXX294WlNvYWVJNHdrZ3BjTVJhV2hmVjQyTUtjVg?oc=5",
     "outlets": 1,
     "match": "headline names \"potres\""
    }
