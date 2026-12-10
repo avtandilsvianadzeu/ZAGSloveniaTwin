@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T14:52:02.944Z",
+ "updated": "2026-12-10T14:54:10.668Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -529,9 +529,9 @@
   "golte": [
    {
     "title": "Na Golteh pripravljeni na zimsko sezono",
-    "source": "Svet24",
+    "source": "Naš čas",
     "date": "2026-10-27T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBmTjM2cW9kSHFYXzU5Q3R2MW9GQXZHY1M4WTdTT292QXpHTUlEbl9kZ0xKdzFTMV95d0VqQklQbHdIS3RJdWptQVVjVlI2LUdnZUdXa2JnQ0tqNjNTSG1oM2dWbVlqa21HSkFyMzJ2dy1aUXByR2tHWXFFN0w?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQlFYamY3dzV4cExtbUJrVnJYRERjVXVyT0ZGZ05Pci1UN1NGaXp1NEpLdWpLZzczZlVDNUtUTlI0ZkFEWVNqZXl1Z21ndjkwaUdrWjE5bzhaWTZFWWE4eWx5Qmp4WjBsNXBOQWpVc3Rmb21XaDdPVDV2VG1TYV9ZMUFyZzRGQQ?oc=5",
     "outlets": 1,
     "match": "headline names \"golte\""
    },
@@ -598,7 +598,7 @@
    {
     "title": "Novi posnetki: kljub opozorilom iz Livarja še naprej gost dim",
     "source": "Radio Odeon",
-    "date": "2026-12-08T05:01:03.000Z",
+    "date": "2026-12-08T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUkhBOThtdWFPZERPOVVoeWladEs4b2VPTkR2Zmp3MFhZRl9zaTlxNjJVYkl1aDFBVjExSXoxYkI5MFBMcWNPcGJCb0RRSGRhVkVDNnVLaFFiM3R5UU4zWU9hNDlkQkNRYWRvN2dBV2NqU2dhOFZrTl82S0ZFcXZWeVpVU0REMmRWOTRiSE4zUlNMRHpvSVQwY25iS2o?oc=5",
     "outlets": 1,
     "match": "headline names \"livar\""
@@ -684,6 +684,14 @@
     "source": "MojaObčina.si",
     "date": "2026-05-07T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdnh2VmpXd0RORGEzSmkxM3RTTF9vTF9tbWtiYms5NV9EUl82NlVLaUZQXzJac3RmVnBsczg5aWFYV0U0RXZkQzRUN3hUT0p5STk3VFpibzhuR3NGb2tqVS12UXRGSUpHWjF0R3NIay1zMWF6X0l6NDVqdF8tV05pd0R4UVZueDZnLWlKZDVRb3JhQlFKTXlXSmIycTVrTlly?oc=5",
+    "outlets": 1,
+    "match": "headline names \"potres\""
+   },
+   {
+    "title": "50 let pozneje: spomin na potres, ki je pretresel Furlanijo in Posočje",
+    "source": "24ur.com",
+    "date": "2026-05-06T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYkZMaVd1Y2U3T290NThUU1FDc19Vcmw0MjlYNHZuVzBJTllKMG91SHRMR1U0Uy1hVEhoUGZGVWl1TnV5VTczWHdpaVhhaXZxY2JFYURZTkNnWkxkeWk4TU9ma04zV3FkXzRYaE9tWV82TUExSi1uZXN3OGdxMmE4bWlEdEVQZk5FY3BsLXJ6TzRIemFXX294WlNvYWVJNHdrZ3BjTVJhV2hmVjQyTUtjVg?oc=5",
     "outlets": 1,
     "match": "headline names \"potres\""
    }
