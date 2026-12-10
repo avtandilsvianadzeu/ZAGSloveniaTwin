@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T03:26:19.256Z",
+ "updated": "2026-12-10T04:28:13.204Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -116,6 +116,14 @@
     "source": "Regional Obala",
     "date": "2026-02-07T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOTltRVJkTTdTeF9OTmhkQVNJaGNNZE9IblZIMkdKU2NXRU5feDA5ZTcwSFYwWV8xMjJuRFJqVW9FRC04XzhBcDd0c3Y0NkI3MlpMWnl5dE5XRzBXZnYwdTZJU09PX29TNHkxbTRHZ2MyWlQ0S014UjhvdmJwdHgtWjBUcEVVN0VDT2NVM3RhR3pMbHdXVEtlbjVjSEY2YjByQ012STNXM0Rsc1dIcW8tQmxOSnJUd1NwTEE?oc=5",
+    "outlets": 1,
+    "match": "headline names \"innorenew\""
+   },
+   {
+    "title": "ZA BOLJ ZDRAVE IN PRIJETNE STAVBE: InnoRenew CoE in UP IAM z inovativnim projektom 'BUILDWELL'",
+    "source": "Regional Obala",
+    "date": "2026-01-31T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVXIyc1FLaTFKU1dnWTVBX1hQdVc5MEdxVGp4TjNjQlEwQmhYdmdrN1cwMzRQSXNRNVhhaEdIQXJuMXFSNVIzZ0lwWVZzdl8xRkszeFdOU1lvMXpaYlhYZDhCMDZsQlRCaTZKTGZ5RFhqYlFkMzlqbEhXQkMyM0JUX2ZjdXJtZlNabmRtX1RrYk80YV9aYzVEcUhJOWhPNk9tUnY3R1pRaVZWTFBXeHRyV3g0dXJSb1duWlpaZTdjWmhHNmRQT1E?oc=5",
     "outlets": 1,
     "match": "headline names \"innorenew\""
    }
@@ -270,7 +278,7 @@
    {
     "title": "KASTELEC SPET ZAPRT: Dars, kdaj se boste končno zganili in rešili težavo?",
     "source": "Regional Obala",
-    "date": "2026-11-28T08:00:00.000Z",
+    "date": "2026-11-28T07:12:42.000Z",
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTlZZMUV4dU1qV2ZYMzhKT2JBc2pHVXR4N1JYaDNDWjRpaGJQdDdrQU1YTjFmMERpcy1hZFI1VTU3TnZZZ0dDMzM5Y0JvWGw1WG5ESFRrVElQdnJmYkR0NmdiZFJ1aDI1TXZMcGNpTHYyaVpBRHVlLUtRZnI3Y19Vcks0MWc3b1RIRWZsdmE0dk5UTkpieHBWSnhNbVFrdGNxelI1X28yZk5Ldw?oc=5",
     "outlets": 1,
     "match": "headline names \"kastelec\""
@@ -545,14 +553,6 @@
    }
   ],
   "golte": [
-   {
-    "title": "Na Golteh pripravljeni na zimsko sezono",
-    "source": "Naš čas",
-    "date": "2026-10-27T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQlFYamY3dzV4cExtbUJrVnJYRERjVXVyT0ZGZ05Pci1UN1NGaXp1NEpLdWpLZzczZlVDNUtUTlI0ZkFEWVNqZXl1Z21ndjkwaUdrWjE5bzhaWTZFWWE4eWx5Qmp4WjBsNXBOQWpVc3Rmb21XaDdPVDV2VG1TYV9ZMUFyZzRGQQ?oc=5",
-    "outlets": 1,
-    "match": "headline names \"golte\""
-   },
    {
     "title": "Smučišče Golte: kljub nižjim cenam vozovnic obiskovalcev toliko kot lani",
     "source": "Dnevnik",
