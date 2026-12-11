@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T11:12:22.123Z",
+ "updated": "2026-12-11T12:16:19.892Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -24,20 +24,20 @@
   ],
   "strunjan": [
    {
+    "title": "Mesečev zaliv: Skriti biser slovenske obale, ki ga morate videti",
+    "source": "Najdi.si novice",
+    "date": "2026-08-25T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPa2JzbW5ZU3VXRzYyZGNyTDBZaFhKUEtoZnNnanVFSkZUMW1iSzVPQ2tfTjM1b2hOU3kzNF9iRlBESlczVVJ4SlljTW9aTFV1ZUxJYXJaMzVFM0l6MVljamc0dFdhRTFfOTZENURFM0o1TkFSU2tBTUp6UUhMS2pSdGc0Z2otaVZmOVRjTTBMZC1ORkp0YUo1TnhOUlgyM2tRWHdUY2tjSVoyWm9XRERDX1ZLSTZNY2lpSkRiN3NOVjdXUFFGZlBsdWpFYzdwOGZQWUpHREFFM1BPc3VwRjdjZFhLZVJoTjlCSWc?oc=5",
+    "outlets": 1,
+    "match": "headline names \"mesecev\""
+   },
+   {
     "title": "Strunjanski klif: naravni biser, ki ga ogroža erozija",
     "source": "Najdi.si novice",
     "date": "2026-08-03T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUjZNT19kX0tlbExJc3p6YWx6RWxwcFJnSDlQcFJYUkJRdkRnbXlMU2NWWE5IWkl6ZlFQVUtGWEpzQTFtYWtNNEUxdHBDRmRSZlJvMnBoV2ZMNmZUOUJRblhsRGNOR1ZULUJFbF9weDg0SlVTbFFTTUpDWG15dzNRS1FGNFUtN2Vwak12NTczbmFiUTZSdVBXNXY4akdDMEFLQnpCYnhTdUVic0hET3M1dnpXSkpzRl9yN282dmFuN0M3bVZ0eWdscTI2b244U0stSUprdzhTcWFvdzg?oc=5",
     "outlets": 1,
     "match": "headline names \"klif\""
-   },
-   {
-    "title": "Mesečev zaliv: Skriti biser obale, ki vas bo očaral",
-    "source": "Najdi.si novice",
-    "date": "2026-04-14T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQWFBFRVJ1bS1xeC1rdEl3Q05ZbUg2Qm1xa2pVQ081ZmI5cmtwV2RENFpmTU9GaXgtOF9aX1czb2s2MHl0enJvaFBnQWNxV1llN0JCSUlBRlNXWWZ4UkJSMTRNbDFLeEhGNk4wUG9ZcXRSaHp5ck8yaFU2VEttWTlQa3Nvb3NCVmFBeHhUQzZxa09MUjBOWkdUbEhVQWVQME5HRFVISG9XR1U5ZWIzR3Nva05VUUpfam5lU3cyX0x0ZldCSnpvNGxHel8yeFltalN4blNlRlhPdmk?oc=5",
-    "outlets": 1,
-    "match": "headline names \"mesecev\""
    }
   ],
   "sitarjevec": [
