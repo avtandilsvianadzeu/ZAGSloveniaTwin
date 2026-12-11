@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T04:57:29.382Z",
+ "updated": "2026-12-11T08:06:16.744Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -478,7 +478,7 @@
    {
     "title": "Zima je tu: Kranjska Gora začenja smučarsko sezono, Planica je že pripravljena",
     "source": "Dnevnik",
-    "date": "2026-12-02T18:55:59.000Z",
+    "date": "2026-12-02T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMjdHbkE5NEFwT2NmUFpMT3dHc19pbmtvQWVCUUJpWlZJSVlPQkhTQ0ZVM05DVTFibDIwYkUtVWYwOGI3VEpNRnNWdEVBNDdTaEZpQWJxS08xNEJ2WDh4MElGa2JtMk5PTmlWbVRaY0RxTndNdVZpMTZQMkZkNk5ZajVjdE9Id3pSMlpucXptS1A2eXZqbXFRbFFoY1dZeUpLZW43RHhqNXdOT3ppR1FpOTV6cWs5cVlOd0J5cDBZZl8?oc=5",
     "outlets": 1,
     "match": "headline names \"kranjsk\""
