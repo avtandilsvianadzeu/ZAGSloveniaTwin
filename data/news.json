@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T15:22:14.672Z",
+ "updated": "2026-12-11T16:24:08.104Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -480,6 +480,14 @@
     "source": "Dnevnik",
     "date": "2026-12-02T18:55:59.000Z",
     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMjdHbkE5NEFwT2NmUFpMT3dHc19pbmtvQWVCUUJpWlZJSVlPQkhTQ0ZVM05DVTFibDIwYkUtVWYwOGI3VEpNRnNWdEVBNDdTaEZpQWJxS08xNEJ2WDh4MElGa2JtMk5PTmlWbVRaY0RxTndNdVZpMTZQMkZkNk5ZajVjdE9Id3pSMlpucXptS1A2eXZqbXFRbFFoY1dZeUpLZW43RHhqNXdOT3ppR1FpOTV6cWs5cVlOd0J5cDBZZl8?oc=5",
+    "outlets": 1,
+    "match": "headline names \"kranjsk\""
+   },
+   {
+    "title": "Kranjska Gora z Vitrancem 2 v novo obdobje: poletni obisk že prehitel zimsko sezono",
+    "source": "Slovenske novice",
+    "date": "2026-07-04T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMUxPeXpDWlpJeGVrdmtKSHFkR0F1SVFjQzltZUVXLTcxZ2JtN1E4ZEtXaF9OQ0NuNExkSG5zeG1NOWRPemhvOUpIa0RPSU5ESDhETHNMMkh3UXdzYVJBSkJhS2l5dzB1UjdGMzhYTGc4UmttalJBRnVjcXBNQVMtS3hjMTlVOHZCTHN6OEp6VjViU2VnOE14Y1NmcFh4WmEzVVRfQVc0QllrLTZ0SGdIc0RCZU9sX2l6RE5rYXgzUTZrUlgzbjV1ZEZFQQ?oc=5",
     "outlets": 1,
     "match": "headline names \"kranjsk\""
    },
