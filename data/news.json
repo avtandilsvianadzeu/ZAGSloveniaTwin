@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T17:26:00.478Z",
+ "updated": "2026-12-11T17:27:59.757Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -24,20 +24,20 @@
   ],
   "strunjan": [
    {
+    "title": "Mesečev zaliv: Skriti biser slovenske obale, ki ga morate videti",
+    "source": "Najdi.si novice",
+    "date": "2026-08-25T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPa2JzbW5ZU3VXRzYyZGNyTDBZaFhKUEtoZnNnanVFSkZUMW1iSzVPQ2tfTjM1b2hOU3kzNF9iRlBESlczVVJ4SlljTW9aTFV1ZUxJYXJaMzVFM0l6MVljamc0dFdhRTFfOTZENURFM0o1TkFSU2tBTUp6UUhMS2pSdGc0Z2otaVZmOVRjTTBMZC1ORkp0YUo1TnhOUlgyM2tRWHdUY2tjSVoyWm9XRERDX1ZLSTZNY2lpSkRiN3NOVjdXUFFGZlBsdWpFYzdwOGZQWUpHREFFM1BPc3VwRjdjZFhLZVJoTjlCSWc?oc=5",
+    "outlets": 1,
+    "match": "headline names \"mesecev\""
+   },
+   {
     "title": "Strunjanski klif: naravni biser, ki ga ogroža erozija",
     "source": "Najdi.si novice",
     "date": "2026-08-03T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUjZNT19kX0tlbExJc3p6YWx6RWxwcFJnSDlQcFJYUkJRdkRnbXlMU2NWWE5IWkl6ZlFQVUtGWEpzQTFtYWtNNEUxdHBDRmRSZlJvMnBoV2ZMNmZUOUJRblhsRGNOR1ZULUJFbF9weDg0SlVTbFFTTUpDWG15dzNRS1FGNFUtN2Vwak12NTczbmFiUTZSdVBXNXY4akdDMEFLQnpCYnhTdUVic0hET3M1dnpXSkpzRl9yN282dmFuN0M3bVZ0eWdscTI2b244U0stSUprdzhTcWFvdzg?oc=5",
     "outlets": 1,
     "match": "headline names \"klif\""
-   },
-   {
-    "title": "Mesečev zaliv: Skriti biser obale, ki vas bo očaral",
-    "source": "Najdi.si novice",
-    "date": "2026-04-14T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQWFBFRVJ1bS1xeC1rdEl3Q05ZbUg2Qm1xa2pVQ081ZmI5cmtwV2RENFpmTU9GaXgtOF9aX1czb2s2MHl0enJvaFBnQWNxV1llN0JCSUlBRlNXWWZ4UkJSMTRNbDFLeEhGNk4wUG9ZcXRSaHp5ck8yaFU2VEttWTlQa3Nvb3NCVmFBeHhUQzZxa09MUjBOWkdUbEhVQWVQME5HRFVISG9XR1U5ZWIzR3Nva05VUUpfam5lU3cyX0x0ZldCSnpvNGxHel8yeFltalN4blNlRlhPdmk?oc=5",
-    "outlets": 1,
-    "match": "headline names \"mesecev\""
    }
   ],
   "sitarjevec": [
@@ -218,7 +218,7 @@
     "source": "Dnevnik",
     "date": "2026-06-30T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQ3FvclpFSjVOR3hERS03QlpXSDlYYlRkQldJbUJ0Y2dXekpPWGdGNkNLaTdMbklNMERQME9HVDJfQjdta0VqYkFVSjB6VnROdzE3aWdLeHV1eHZEcWZPcURRT2JybUMzSUoxMVgwam9PQ3FXU1hDMjlWWGdqU3QteXhYX2xJeW5zcG9pTlI0ckhZQnk3TTVJZTdtQlVVSHVFNGlFcmZJUGszZnc4ZGRGdVBBaXNhRWJ1aWdKT2xsam5vLXBrOUdUUkMyQlI?oc=5",
-    "outlets": 1,
+    "outlets": 2,
     "match": "headline names \"sentvid\""
    },
    {
@@ -602,14 +602,6 @@
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUkhBOThtdWFPZERPOVVoeWladEs4b2VPTkR2Zmp3MFhZRl9zaTlxNjJVYkl1aDFBVjExSXoxYkI5MFBMcWNPcGJCb0RRSGRhVkVDNnVLaFFiM3R5UU4zWU9hNDlkQkNRYWRvN2dBV2NqU2dhOFZrTl82S0ZFcXZWeVpVU0REMmRWOTRiSE4zUlNMRHpvSVQwY25iS2o?oc=5",
     "outlets": 1,
     "match": "headline names \"livar\""
-   },
-   {
-    "title": "Črnomelj postaja srce Livarja, vse proizvodne aktivnosti na eni lokaciji",
-    "source": "Svet24",
-    "date": "2026-06-23T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQN2RVcC1oUmFTVUxNRkluNE95QlFaSW5HUUxEYzBIM2xkZFVHcGhlamhIei1BV0c4STczb2RxOUpnLTZiNVJ5WjJIbHhVN2MzS3B3T2JJU1F4QzRjdk1RTXJyaGFPdmw3Wkl5VTF3eXBtOUF3YVZHYmdWMUpvblkyM3Zob0xrazFuN0RLOEo3eV9veS1qQTZrSFFIMzhueXltRnFnekFibw?oc=5",
-    "outlets": 1,
-    "match": "headline names \"livar\""
    }
   ],
   "ss_kocevje": [
@@ -714,10 +706,10 @@
     "match": "headline names \"potres\""
    },
    {
-    "title": "Močno tresenje v Breginjah: Potres odmeval po Zgornjem Posočju",
-    "source": "Telegraf",
+    "title": "Streslo je v Breginju, potres so čutili v Zgornjem Posočju",
+    "source": "Svet24",
     "date": "2026-08-27T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSFVhZ2ZxbFdZLUFiOHlKWDF1OGwxdlZkXzhVbFZwN0lPUktCNVFwaDFNekFKWmlmdTFrRUZhN0RxV1ctMFFybm5HZmNSZTdjMlh6YVNQX3hkcDFiWkhleS12OERJOEIyaExKVnpqdFNuYzZqQ0FGclQwbGJmdjlQVG50b1hnWVVhc0E?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1lcVExb2pndTlmTk1ieTNRMmE5REdsSWdhQXBRRmpTaWNzX2tRRnNzMU5IRHZBZFpwLTNQVFM3Wm5JaWZwVU9EZmhPd0FYXzFxVmtuNjN2NzlaSTI2WHVFeUQtWUFkdEwyaGhDVFhEUnhtNW1GNUlGd3hUVkQ?oc=5",
     "outlets": 2,
     "match": "headline names \"potres\""
    },
