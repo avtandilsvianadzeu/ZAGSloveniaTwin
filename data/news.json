@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T21:30:57.158Z",
+ "updated": "2026-12-12T22:33:18.563Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -23,6 +23,14 @@
    }
   ],
   "strunjan": [
+   {
+    "title": "Strunjanski klif: naravni biser, ki ga ogroža erozija",
+    "source": "Najdi.si novice",
+    "date": "2026-08-03T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUjZNT19kX0tlbExJc3p6YWx6RWxwcFJnSDlQcFJYUkJRdkRnbXlMU2NWWE5IWkl6ZlFQVUtGWEpzQTFtYWtNNEUxdHBDRmRSZlJvMnBoV2ZMNmZUOUJRblhsRGNOR1ZULUJFbF9weDg0SlVTbFFTTUpDWG15dzNRS1FGNFUtN2Vwak12NTczbmFiUTZSdVBXNXY4akdDMEFLQnpCYnhTdUVic0hET3M1dnpXSkpzRl9yN282dmFuN0M3bVZ0eWdscTI2b244U0stSUprdzhTcWFvdzg?oc=5",
+    "outlets": 1,
+    "match": "headline names \"klif\""
+   },
    {
     "title": "Mesečev zaliv: Skriti biser slovenske obale",
     "source": "Najdi.si novice",
@@ -484,6 +492,14 @@
   ],
   "kranjskagora_z": [
    {
+    "title": "Zima je tu: Kranjska Gora začenja smučarsko sezono, Planica je že pripravljena",
+    "source": "Dnevnik",
+    "date": "2026-12-02T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMjdHbkE5NEFwT2NmUFpMT3dHc19pbmtvQWVCUUJpWlZJSVlPQkhTQ0ZVM05DVTFibDIwYkUtVWYwOGI3VEpNRnNWdEVBNDdTaEZpQWJxS08xNEJ2WDh4MElGa2JtMk5PTmlWbVRaY0RxTndNdVZpMTZQMkZkNk5ZajVjdE9Id3pSMlpucXptS1A2eXZqbXFRbFFoY1dZeUpLZW43RHhqNXdOT3ppR1FpOTV6cWs5cVlOd0J5cDBZZl8?oc=5",
+    "outlets": 1,
+    "match": "headline names \"kranjsk\""
+   },
+   {
     "title": "Nova sedežnica na Vitranc: Kranjska Gora želi postati celoletni gorski center",
     "source": "Gorenjskainfo.com",
     "date": "2026-06-25T07:00:00.000Z",
@@ -498,6 +514,14 @@
     "source": "www.primorski.eu",
     "date": "2026-10-28T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbUk3bnM3TnNGLWh1Wk9pUGdZQUd3SVU2U0ZfR2lQdXBsVnJ1MDRvSGtzLUtPSGZqTlQ4WUpfQzl0em1oQS1IZG1QMGxqOHdRTWxDTXo0UFBVdkd1V25ZcUJHc1dVT2xrRXh0dHFhT09naVVpWHdPMy12NDBXNzJJYU9tYWFTNEVuTzZEU1doYjRrSDBaOG42b0FKMW9ETHRqUXRvUjdGa254c291?oc=5",
+    "outlets": 1,
+    "match": "headline names \"cerkn\""
+   },
+   {
+    "title": "Smučišče Cerkno, radio Veseljak in Čuki vabijo na snežno zabavo leta!",
+    "source": "Veseljak.si",
+    "date": "2026-10-09T04:47:29.000Z",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOX3Q4dDVsRWw2Z3h3Q0xYSm5xU3c3RXRwZ0x6aUVvSHltdzFtOFBIZExSTEVtcVdaMEhiQm05Rmh5S21mX3hpT3A3eTZSNktLc1R5TjRJTkYxN0ZUbFJPS2U5OENVR0lHeHhnN1pvV1FCb0M5VkRSNHU0Nzk2WjhiTVBpUld5UUktR0Z0ekd6YXNKNWhqd2VFZU93TnpjTTM2Yjk3NThETzlFcjVR?oc=5",
     "outlets": 1,
     "match": "headline names \"cerkn\""
    },
