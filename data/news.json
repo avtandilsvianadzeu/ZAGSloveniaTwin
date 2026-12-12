@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T20:29:06.844Z",
+ "updated": "2026-12-12T21:30:57.158Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -372,6 +372,14 @@
     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOaU5EMmI0bGZ0b1NYNFF1cFU0bFBuVlQtX0QxNmttZkV6Mk9RTWo5TnZYVW5rWnB5ZlpnUm15NEZQaFV3eGVvb25nOEx1Qm5lUUtGUFZ1SmFuTU5jX19LdURBU2s3OGNac29rcjYwNVhWQTVYOWxKQi1WSnQyOVBhcklYaFpXdzA2RWZJZ0QtNA?oc=5",
     "outlets": 1,
     "match": "headline names \"pletovarj\""
+   },
+   {
+    "title": "Štajerska avtocesta v predoru Pletovarje proti Mariboru spet prevozna",
+    "source": "Siol.net",
+    "date": "2026-04-26T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbkdEOXFrSlB3THB4S3JabVFwZlNPeC1mbzBTNjZNY0tmVExxSFg4TmMwZE5wWm5PMjJJeVZoV2F3Q0gtclZBZlZvdTljMVJQTndOT1kzaVBJc051R0RxWlROY2dGSzM2RDYwelBJM0tXVGpsbHdhekJjalpWZ1VWc21ISjJ3VUxWdzVKbzl0cktCSDN0SnVLSm1VU0RORlZDa2VsRUJzTVNEay0ySF9LVmJLMjRDSmpaQjdwamQwal82ZWdyRUE?oc=5",
+    "outlets": 1,
+    "match": "headline names \"pletovarj\""
    }
   ],
   "he_arto": [
@@ -494,14 +502,6 @@
     "match": "headline names \"cerkn\""
    },
    {
-    "title": "Smučišče Cerkno, radio Veseljak in Čuki vabijo na snežno zabavo leta!",
-    "source": "Veseljak.si",
-    "date": "2026-10-09T04:47:29.000Z",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOX3Q4dDVsRWw2Z3h3Q0xYSm5xU3c3RXRwZ0x6aUVvSHltdzFtOFBIZExSTEVtcVdaMEhiQm05Rmh5S21mX3hpT3A3eTZSNktLc1R5TjRJTkYxN0ZUbFJPS2U5OENVR0lHeHhnN1pvV1FCb0M5VkRSNHU0Nzk2WjhiTVBpUld5UUktR0Z0ekd6YXNKNWhqd2VFZU93TnpjTTM2Yjk3NThETzlFcjVR?oc=5",
-    "outlets": 1,
-    "match": "headline names \"cerkn\""
-   },
-   {
     "title": "Smučišče Cerkno v nedeljo odpira še preostale proge, med novostmi otroški vrtec in sankališče",
     "source": "Radio Robin",
     "date": "2026-01-08T08:00:00.000Z",
@@ -592,6 +592,14 @@
     "source": "Radio Odeon",
     "date": "2026-12-08T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUkhBOThtdWFPZERPOVVoeWladEs4b2VPTkR2Zmp3MFhZRl9zaTlxNjJVYkl1aDFBVjExSXoxYkI5MFBMcWNPcGJCb0RRSGRhVkVDNnVLaFFiM3R5UU4zWU9hNDlkQkNRYWRvN2dBV2NqU2dhOFZrTl82S0ZFcXZWeVpVU0REMmRWOTRiSE4zUlNMRHpvSVQwY25iS2o?oc=5",
+    "outlets": 1,
+    "match": "headline names \"livar\""
+   },
+   {
+    "title": "Črnomelj postaja srce Livarja, vse proizvodne aktivnosti na eni lokaciji",
+    "source": "Svet24",
+    "date": "2026-06-23T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQN2RVcC1oUmFTVUxNRkluNE95QlFaSW5HUUxEYzBIM2xkZFVHcGhlamhIei1BV0c4STczb2RxOUpnLTZiNVJ5WjJIbHhVN2MzS3B3T2JJU1F4QzRjdk1RTXJyaGFPdmw3Wkl5VTF3eXBtOUF3YVZHYmdWMUpvblkyM3Zob0xrazFuN0RLOEo3eV9veS1qQTZrSFFIMzhueXltRnFnekFibw?oc=5",
     "outlets": 1,
     "match": "headline names \"livar\""
    }
