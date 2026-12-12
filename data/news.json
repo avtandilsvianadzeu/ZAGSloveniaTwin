@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T14:13:57.317Z",
+ "updated": "2026-12-12T14:15:59.456Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -82,6 +82,14 @@
     "source": "Primorske novice",
     "date": "2026-09-15T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPalMwRmcwaU5Hdjd3MXM0VUZrTDJDa3dJOXVKRVk5RTJfcjQ5Nmh3dGlKdWtxZElQQkZ5WVhvRVNTTEIzUktUdUh6UXYwRmJna3BUcVYxY0RjaEJqeDNoME1ZdUdQQzktVkpZenpUZmt5TXJ6VG90aGtHUzdyRkFCNm1kQ1NIOTk4MElOQjlTV2QwSEY3My00SldYd2p3NmwxUTdWbU5iTEM?oc=5",
+    "outlets": 1,
+    "match": "headline names \"innorenew\""
+   },
+   {
+    "title": "Raziskava o zaščiti lesa na biološki osnovi raziskovalcev UP IAM, InnoRenew CoE, prejela priznanje Editor’s Choice revije Forests",
+    "source": "Primorske novice",
+    "date": "2026-08-08T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQNXFfVjNyZi14WHV5VGNXOGNPZDUwQTZmbGFPT2FVZnk0Z19KTGdNejRkaVFYWWRnMGhta0tKQlAwZ1loWGlmWHJTX3NOZWxONEpfcm1QNWJCT2haVndZbXMtNFZPSjZYdEN3ZU90aWtpeUFhWEpSR2UwWFkxVG5naWdxdy1jME5mcVlQLTJJcklnX2RVVElqZldUaXl1ODAwQld3bVg4d1N3MFhiQ2FydXFGbVdsQ1VJZC1KUGV3YWVnUDhBTnhNZ0dEXzgzWVBFNjNXZ2hWUGdyT1RzbTl6eWZOVEdXd0ZZNnZ3b285WWtTR010NmZIajB5Qm0tbjlnNUE?oc=5",
     "outlets": 1,
     "match": "headline names \"innorenew\""
    },
@@ -684,7 +692,7 @@
     "source": "24ur.com",
     "date": "2026-07-15T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQlpETnI5ZVhvTm1qYVlta3Z5VDRac2JGNTZQTnhOUHQ2aTJFUEtxRVAzRU9uTkZrODIzVmlha1FPSUpNaEJiandxb2RXLWZTTk5TbXRYZmpNMUh4UVlkQklWMHYwRjlQOGZYd20talpGc2V1MTZGS2V0b0tqeF9QaDIwZWV6UUYzTlE?oc=5",
-    "outlets": 2,
+    "outlets": 3,
     "match": "headline names \"potres\""
    },
    {
