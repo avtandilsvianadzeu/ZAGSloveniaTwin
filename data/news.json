@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T01:46:09.699Z",
+ "updated": "2026-12-12T02:48:05.602Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -32,10 +32,10 @@
     "match": "headline names \"klif\""
    },
    {
-    "title": "Mesečev zaliv: Skriti biser obale, ki vas bo očaral",
+    "title": "Mesečev zaliv: Skriti biser slovenske obale",
     "source": "Najdi.si novice",
-    "date": "2026-04-14T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQWFBFRVJ1bS1xeC1rdEl3Q05ZbUg2Qm1xa2pVQ081ZmI5cmtwV2RENFpmTU9GaXgtOF9aX1czb2s2MHl0enJvaFBnQWNxV1llN0JCSUlBRlNXWWZ4UkJSMTRNbDFLeEhGNk4wUG9ZcXRSaHp5ck8yaFU2VEttWTlQa3Nvb3NCVmFBeHhUQzZxa09MUjBOWkdUbEhVQWVQME5HRFVISG9XR1U5ZWIzR3Nva05VUUpfam5lU3cyX0x0ZldCSnpvNGxHel8yeFltalN4blNlRlhPdmk?oc=5",
+    "date": "2026-07-07T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUWQ3VjBBSUlzaFhfbWhHRWwzS1J3eVNMcnpSQ2RNQXFfYzZRUU1tNV9FbHNnY18zeWlFNWJ5M1daMXZjWks1d2pqNkNvS3NzdllXWjdtZERCYkdkZHkyQTBJSlRzanBFSDhVX2NjMFp5ZlJtSzFxaW9mLUxSVzNBVU1PaVd4czRCMk00NzN5bFFXRkdrTGFVbmRXb0k1RlBUbGcydFRfaEdSMjYtdGRReVVxamZXWm5hRmxJbWMtRFRJRjVacmRaRUpZcG1naEk?oc=5",
     "outlets": 1,
     "match": "headline names \"mesecev\""
    }
