@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T09:04:27.779Z",
+ "updated": "2026-12-12T10:06:20.092Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -370,14 +370,14 @@
     "source": "Novice.si",
     "date": "2026-11-09T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1lbHpPU19KN2pDai05V0l3NW9TNF9CSlFxalRpTG1mZ3Jfa2hOZkNNVFVRYUZqS0k2OWZUYkdsel9tdHlMX3N0dTZuODlBUXRKNGFrLVVfOU5ERS1XdGt3RHY2VGVHMzB5ZjVwTnB4WUt5Skd3?oc=5",
-    "outlets": 7,
+    "outlets": 6,
     "match": "headline names \"pletovarj\""
    },
    {
-    "title": "Štajerska avtocesta v predoru Pletovarje proti Mariboru spet prevozna",
-    "source": "Siol.net",
-    "date": "2026-04-26T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbkdEOXFrSlB3THB4S3JabVFwZlNPeC1mbzBTNjZNY0tmVExxSFg4TmMwZE5wWm5PMjJJeVZoV2F3Q0gtclZBZlZvdTljMVJQTndOT1kzaVBJc051R0RxWlROY2dGSzM2RDYwelBJM0tXVGpsbHdhekJjalpWZ1VWc21ISjJ3VUxWdzVKbzl0cktCSDN0SnVLSm1VU0RORlZDa2VsRUJzTVNEay0ySF9LVmJLMjRDSmpaQjdwamQwal82ZWdyRUE?oc=5",
+    "title": "Zato je bil predor Pletovarje na štajerski avtocesti ponoči kar pet ur zaprt",
+    "source": "Večer",
+    "date": "2026-11-08T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOaU5EMmI0bGZ0b1NYNFF1cFU0bFBuVlQtX0QxNmttZkV6Mk9RTWo5TnZYVW5rWnB5ZlpnUm15NEZQaFV3eGVvb25nOEx1Qm5lUUtGUFZ1SmFuTU5jX19LdURBU2s3OGNac29rcjYwNVhWQTVYOWxKQi1WSnQyOVBhcklYaFpXdzA2RWZJZ0QtNA?oc=5",
     "outlets": 1,
     "match": "headline names \"pletovarj\""
    }
@@ -730,10 +730,10 @@
     "match": "headline names \"potres\""
    },
    {
-    "title": "Streslo je v Breginju, potres so čutili v Zgornjem Posočju",
-    "source": "Svet24",
+    "title": "Močno tresenje v Breginjah: Potres odmeval po Zgornjem Posočju",
+    "source": "Telegraf",
     "date": "2026-08-27T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1lcVExb2pndTlmTk1ieTNRMmE5REdsSWdhQXBRRmpTaWNzX2tRRnNzMU5IRHZBZFpwLTNQVFM3Wm5JaWZwVU9EZmhPd0FYXzFxVmtuNjN2NzlaSTI2WHVFeUQtWUFkdEwyaGhDVFhEUnhtNW1GNUlGd3hUVkQ?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSFVhZ2ZxbFdZLUFiOHlKWDF1OGwxdlZkXzhVbFZwN0lPUktCNVFwaDFNekFKWmlmdTFrRUZhN0RxV1ctMFFybm5HZmNSZTdjMlh6YVNQX3hkcDFiWkhleS12OERJOEIyaExKVnpqdFNuYzZqQ0FGclQwbGJmdjlQVG50b1hnWVVhc0E?oc=5",
     "outlets": 2,
     "match": "headline names \"potres\""
    },
