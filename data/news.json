@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T20:23:59.491Z",
+ "updated": "2026-12-13T21:25:53.447Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -98,14 +98,6 @@
     "source": "Primorske novice",
     "date": "2026-06-18T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNR1RuY0lOSHRiSnZxMlZEY2VyYmZ0RkExSDNFRnlSUzRtb1Q2el9PRGJoMXFaTlhJTlQ4RDk2eFMzYnFNYTRtbXdfQUVVM1FZN2pvVXkxUjc4dV9LWTBKam8wU2VGZFpzUzNUbmQ4dl9PYmNYR0l6ZnA2VHBwZFg1SDVTeFBvWTB0aE9SYnFJeGwyM1dpQzJJX3VSM3g?oc=5",
-    "outlets": 1,
-    "match": "headline names \"innorenew\""
-   },
-   {
-    "title": "ZNANOST BREZ MEJA: Mednarodna delavnica v InnoRenew CoE s sinhrotronom ELETTRA (FOTO)",
-    "source": "Regional Obala",
-    "date": "2026-02-07T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNOTltRVJkTTdTeF9OTmhkQVNJaGNNZE9IblZIMkdKU2NXRU5feDA5ZTcwSFYwWV8xMjJuRFJqVW9FRC04XzhBcDd0c3Y0NkI3MlpMWnl5dE5XRzBXZnYwdTZJU09PX29TNHkxbTRHZ2MyWlQ0S014UjhvdmJwdHgtWjBUcEVVN0VDT2NVM3RhR3pMbHdXVEtlbjVjSEY2YjByQ012STNXM0Rsc1dIcW8tQmxOSnJUd1NwTEE?oc=5",
     "outlets": 1,
     "match": "headline names \"innorenew\""
    },
@@ -370,7 +362,15 @@
     "source": "Novice.si",
     "date": "2026-11-09T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1lbHpPU19KN2pDai05V0l3NW9TNF9CSlFxalRpTG1mZ3Jfa2hOZkNNVFVRYUZqS0k2OWZUYkdsel9tdHlMX3N0dTZuODlBUXRKNGFrLVVfOU5ERS1XdGt3RHY2VGVHMzB5ZjVwTnB4WUt5Skd3?oc=5",
-    "outlets": 8,
+    "outlets": 7,
+    "match": "headline names \"pletovarj\""
+   },
+   {
+    "title": "Zato je bil predor Pletovarje na štajerski avtocesti ponoči kar pet ur zaprt",
+    "source": "Večer",
+    "date": "2026-11-08T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOaU5EMmI0bGZ0b1NYNFF1cFU0bFBuVlQtX0QxNmttZkV6Mk9RTWo5TnZYVW5rWnB5ZlpnUm15NEZQaFV3eGVvb25nOEx1Qm5lUUtGUFZ1SmFuTU5jX19LdURBU2s3OGNac29rcjYwNVhWQTVYOWxKQi1WSnQyOVBhcklYaFpXdzA2RWZJZ0QtNA?oc=5",
+    "outlets": 1,
     "match": "headline names \"pletovarj\""
    },
    {
@@ -598,7 +598,7 @@
    {
     "title": "Novi posnetki: kljub opozorilom iz Livarja še naprej gost dim",
     "source": "Radio Odeon",
-    "date": "2026-08-12T07:00:00.000Z",
+    "date": "2026-12-08T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUkhBOThtdWFPZERPOVVoeWladEs4b2VPTkR2Zmp3MFhZRl9zaTlxNjJVYkl1aDFBVjExSXoxYkI5MFBMcWNPcGJCb0RRSGRhVkVDNnVLaFFiM3R5UU4zWU9hNDlkQkNRYWRvN2dBV2NqU2dhOFZrTl82S0ZFcXZWeVpVU0REMmRWOTRiSE4zUlNMRHpvSVQwY25iS2o?oc=5",
     "outlets": 1,
     "match": "headline names \"livar\""
