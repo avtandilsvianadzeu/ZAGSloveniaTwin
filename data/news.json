@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T09:56:26.939Z",
+ "updated": "2026-12-14T10:58:31.040Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -62,11 +62,11 @@
   ],
   "innorenew": [
    {
-    "title": "Mednarodna konferenca InnoRenew CoE 2026 (IRIC2026)",
-    "source": "Portal GOV.SI",
-    "date": "2026-11-05T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWnh0OXl2NmFhYWFPbXFSZThPVGI1V1p2aG1IWmJCSEFSUUVTck95WElhSUZLQ2R4TTFSbTQ0Ml9rX29LUVpZWm43VFpaOWVKWWJrXzlWMWlrVExXVXE5SW1EUEVDZ0hxS241OFByY2dsVWxuOFhCUFpWRzNXTE53SDJWQ2ZRbkhTVkdRZUZ2ajIwQQ?oc=5",
-    "outlets": 1,
+    "title": "V Izoli uspešna izvedba Mednarodne konference InnoRenew CoE 2026",
+    "source": "Primorske novice",
+    "date": "2026-11-07T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxON2JmQTVwM0tUb1R2TG02SjJqOEhKVFRPaGNKNEdjS3B2THV4cDNaaDY2b3FCRTh4LUtCdXUxckRRTmh0YkJlREc3Y2kxMjRiMmtqeVVoVHp6SUljSWVnc0ZlMGROZU5wNzduMTB6UlZkZl9leVFxV0RROFh6S3hsRlJ3Q3ZSYmFQWENXZGhrZ1ZBQWFzWjZ4N3dqMk1VNzlXZFZoRlVDT1lYVHYyN2c?oc=5",
+    "outlets": 2,
     "match": "headline names \"innorenew\""
    },
    {
@@ -354,7 +354,7 @@
     "source": "Novice.si",
     "date": "2026-11-09T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1lbHpPU19KN2pDai05V0l3NW9TNF9CSlFxalRpTG1mZ3Jfa2hOZkNNVFVRYUZqS0k2OWZUYkdsel9tdHlMX3N0dTZuODlBUXRKNGFrLVVfOU5ERS1XdGt3RHY2VGVHMzB5ZjVwTnB4WUt5Skd3?oc=5",
-    "outlets": 6,
+    "outlets": 7,
     "match": "headline names \"pletovarj\""
    },
    {
@@ -648,14 +648,6 @@
     "match": "headline names \"potres\""
    },
    {
-    "title": "Znova je streslo Slovenijo, kje so tokrat čutili potres?",
-    "source": "Mariborinfo.com",
-    "date": "2026-10-02T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRnllUVJNX0lKLXRrSHdTalhuZm0tWEZTZWZnd3I2ME5PMGdtTFpyWUZOYTdvazdkdjBkYUNielo1Y2JIZVZTSHA3RFhXdmFtbTZaMFkyUy0tZ2QwMVk0ZlJQb2EybnJrdGo4QXNvdnpkX0xDamY2aDNraWpVUS1QZUtwTDVlRW5DZ2J5enNfbG5iOTBMeDBpTm1fakJrREVxNEE?oc=5",
-    "outlets": 2,
-    "match": "headline names \"potres\""
-   },
-   {
     "title": "Nočna budnica na jugu Slovenije, iz postelje jih je vrgel potres",
     "source": "Žurnal24",
     "date": "2026-10-02T07:00:00.000Z",
@@ -672,11 +664,11 @@
     "match": "headline names \"potres\""
    },
    {
-    "title": "V Sloveniji zaznali potres: ste čutili tresenje tal?",
-    "source": "Slo24.si",
+    "title": "Goriško streslo še drugič: tokrat precej močneje, potres čutili tudi v Tolminu in Bovcu",
+    "source": "NaDlani.si",
     "date": "2026-08-21T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1YVnh4SVB4ZXF2WXI0VllpTng0Y21ZaEtwRnNpM1dDOW5aUzRRY28yWEJXaW1EWGw3elgxQ0lWZU1VWHZpMGh3c2RLVXVha0REdjBfVDNjWF9WRk5saVRBVUFha1B1NzloeDFCUFVIcHdPN1JZc3hN?oc=5",
-    "outlets": 1,
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdVFVZG1QZ1hxWTJVdndneTlNQWF1RnJWVXptYWJkS3BvdGtCS3BWd3NhbE5VNWxYM01mQXZrN1pHN085SF95ZTV2ekNtWEZxSDdkbFNRbUI5T0VWRGJQRzVnYnBCQTg5cExCanFVblBXSmpPTlo4SnFteUxIdE11ektJQTNncGlubjRUVHhIRGVBX0R6WEdPWi05QlhhZW84QW1RcWkzY1lZNlNsTktnN0hfRWlZcFk?oc=5",
+    "outlets": 2,
     "match": "headline names \"potres\""
    },
    {
@@ -693,6 +685,14 @@
     "date": "2026-07-15T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQlpETnI5ZVhvTm1qYVlta3Z5VDRac2JGNTZQTnhOUHQ2aTJFUEtxRVAzRU9uTkZrODIzVmlha1FPSUpNaEJiandxb2RXLWZTTk5TbXRYZmpNMUh4UVlkQklWMHYwRjlQOGZYd20talpGc2V1MTZGS2V0b0tqeF9QaDIwZWV6UUYzTlE?oc=5",
     "outlets": 2,
+    "match": "headline names \"potres\""
+   },
+   {
+    "title": "Močnejši potres blizu Petrinje, čutili so ga tudi v Zagrebu",
+    "source": "Siol.net",
+    "date": "2026-05-27T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPc2x3NVZlWndHak5KLWx6VFRSa1BGUG1VN1FKZVdIS2ZFQVRHTUpDcVZwWGhhbDF2bXJ5SkJzdFZ1OUVybURJQk1KMWVOWWRCbDhvRnUyNjdnMXdOMjc3THdURjl2S2hRWnVQUkxrSVdOOExtZlZwN3g0SHVHWl8yc05wTFBGZ25qRGxxMTRadjdRb0FxVE56UXdn?oc=5",
+    "outlets": 1,
     "match": "headline names \"potres\""
    }
   ],
