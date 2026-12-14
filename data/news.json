@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T14:08:13.632Z",
+ "updated": "2026-12-14T15:11:01.838Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -60,23 +60,13 @@
     "match": "headline names \"zavod za gradbenistvo\""
    }
   ],
-  "zag_logatec": [
-   {
-    "title": "Dan odprtih vrat ZAG: Požarni laboratorij - dogodki v občini Logatec",
-    "source": "MojaObčina.si",
-    "date": "2026-10-15T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQaWZtTHUtQkdrejVDQmtLWnJFV3FvTExxUW9qdlptTlhjQmw4NUtjUnB2amMyQnpvSVJQNWRHcnlzNE54bm5nSG5jTndEaWdKUXRjeTBSWlNEYk5sZ3ZZNlJJS1VxR3RNNmhXMGt0SjVROU4zR0hhTTdRU0o2U3NuU01naUhhVUt5N19XeE1tUVU?oc=5",
-    "outlets": 1,
-    "match": "headline names \"pozarn\""
-   }
-  ],
   "innorenew": [
    {
-    "title": "V Izoli uspešna izvedba Mednarodne konference InnoRenew CoE 2026",
-    "source": "Primorske novice",
-    "date": "2026-11-07T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxON2JmQTVwM0tUb1R2TG02SjJqOEhKVFRPaGNKNEdjS3B2THV4cDNaaDY2b3FCRTh4LUtCdXUxckRRTmh0YkJlREc3Y2kxMjRiMmtqeVVoVHp6SUljSWVnc0ZlMGROZU5wNzduMTB6UlZkZl9leVFxV0RROFh6S3hsRlJ3Q3ZSYmFQWENXZGhrZ1ZBQWFzWjZ4N3dqMk1VNzlXZFZoRlVDT1lYVHYyN2c?oc=5",
-    "outlets": 2,
+    "title": "Mednarodna konferenca InnoRenew CoE 2026 (IRIC2026)",
+    "source": "Portal GOV.SI",
+    "date": "2026-11-05T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWnh0OXl2NmFhYWFPbXFSZThPVGI1V1p2aG1IWmJCSEFSUUVTck95WElhSUZLQ2R4TTFSbTQ0Ml9rX29LUVpZWm43VFpaOWVKWWJrXzlWMWlrVExXVXE5SW1EUEVDZ0hxS241OFByY2dsVWxuOFhCUFpWRzNXTE53SDJWQ2ZRbkhTVkdRZUZ2ajIwQQ?oc=5",
+    "outlets": 1,
     "match": "headline names \"innorenew\""
    },
    {
@@ -482,14 +472,6 @@
     "source": "Dnevnik",
     "date": "2026-12-02T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNMjdHbkE5NEFwT2NmUFpMT3dHc19pbmtvQWVCUUJpWlZJSVlPQkhTQ0ZVM05DVTFibDIwYkUtVWYwOGI3VEpNRnNWdEVBNDdTaEZpQWJxS08xNEJ2WDh4MElGa2JtMk5PTmlWbVRaY0RxTndNdVZpMTZQMkZkNk5ZajVjdE9Id3pSMlpucXptS1A2eXZqbXFRbFFoY1dZeUpLZW43RHhqNXdOT3ppR1FpOTV6cWs5cVlOd0J5cDBZZl8?oc=5",
-    "outlets": 1,
-    "match": "headline names \"kranjsk\""
-   },
-   {
-    "title": "Kranjska Gora z Vitrancem 2 v novo obdobje: poletni obisk že prehitel zimsko sezono",
-    "source": "Slovenske novice",
-    "date": "2026-07-04T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMUxPeXpDWlpJeGVrdmtKSHFkR0F1SVFjQzltZUVXLTcxZ2JtN1E4ZEtXaF9OQ0NuNExkSG5zeG1NOWRPemhvOUpIa0RPSU5ESDhETHNMMkh3UXdzYVJBSkJhS2l5dzB1UjdGMzhYTGc4UmttalJBRnVjcXBNQVMtS3hjMTlVOHZCTHN6OEp6VjViU2VnOE14Y1NmcFh4WmEzVVRfQVc0QllrLTZ0SGdIc0RCZU9sX2l6RE5rYXgzUTZrUlgzbjV1ZEZFQQ?oc=5",
     "outlets": 1,
     "match": "headline names \"kranjsk\""
    },
