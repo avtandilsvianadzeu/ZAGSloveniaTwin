@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T04:44:14.464Z",
+ "updated": "2026-12-14T05:46:20.911Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -606,6 +606,14 @@
   ],
   "ss_kocevje": [
    {
+    "title": "Nekdanji ravnatelj kočevske gimnazije zavrnjen na sodišču",
+    "source": "E-utrip",
+    "date": "2026-04-24T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVGZrYU85N0lZT3Nibk5TRmNUbTllcUxPb09sdnNmZzM2QzB2RDBfbmx1ZloyNklJcU8xTU1CRFYxVENzWjFTeG5Bc0ZmeUIxV2J6d1ZEaC1CdEFDd0U0RURkZ3IxZmhHVHlsaFN0NFlZTVdrMTd2WWV3aGx6ajE3Q19iZw?oc=5",
+    "outlets": 1,
+    "match": "headline names \"gimnazij\""
+   },
+   {
     "title": "Sodišče zavrnilo tožbo ravnatelja Pečana zoper Gimnazijo Kočevje",
     "source": "Dnevnik",
     "date": "2026-04-23T07:00:00.000Z",
@@ -660,7 +668,7 @@
     "source": "NaDlani.si",
     "date": "2026-08-21T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdVFVZG1QZ1hxWTJVdndneTlNQWF1RnJWVXptYWJkS3BvdGtCS3BWd3NhbE5VNWxYM01mQXZrN1pHN085SF95ZTV2ekNtWEZxSDdkbFNRbUI5T0VWRGJQRzVnYnBCQTg5cExCanFVblBXSmpPTlo4SnFteUxIdE11ektJQTNncGlubjRUVHhIRGVBX0R6WEdPWi05QlhhZW84QW1RcWkzY1lZNlNsTktnN0hfRWlZcFk?oc=5",
-    "outlets": 3,
+    "outlets": 2,
     "match": "headline names \"potres\""
    },
    {
@@ -722,10 +730,10 @@
     "match": "headline names \"potres\""
    },
    {
-    "title": "Streslo je v Breginju, potres so čutili v Zgornjem Posočju",
-    "source": "Svet24",
+    "title": "Močno tresenje v Breginjah: Potres odmeval po Zgornjem Posočju",
+    "source": "Telegraf",
     "date": "2026-08-27T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1lcVExb2pndTlmTk1ieTNRMmE5REdsSWdhQXBRRmpTaWNzX2tRRnNzMU5IRHZBZFpwLTNQVFM3Wm5JaWZwVU9EZmhPd0FYXzFxVmtuNjN2NzlaSTI2WHVFeUQtWUFkdEwyaGhDVFhEUnhtNW1GNUlGd3hUVkQ?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSFVhZ2ZxbFdZLUFiOHlKWDF1OGwxdlZkXzhVbFZwN0lPUktCNVFwaDFNekFKWmlmdTFrRUZhN0RxV1ctMFFybm5HZmNSZTdjMlh6YVNQX3hkcDFiWkhleS12OERJOEIyaExKVnpqdFNuYzZqQ0FGclQwbGJmdjlQVG50b1hnWVVhc0E?oc=5",
     "outlets": 2,
     "match": "headline names \"potres\""
    },
