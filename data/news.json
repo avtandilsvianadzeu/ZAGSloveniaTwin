@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T12:02:14.291Z",
+ "updated": "2026-12-15T13:04:28.260Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -24,10 +24,10 @@
   ],
   "strunjan": [
    {
-    "title": "Mesečev zaliv: Skriti biser slovenske obale",
+    "title": "Mesečev zaliv: Skriti biser slovenske obale, ki ga morate videti",
     "source": "Najdi.si novice",
-    "date": "2026-07-07T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUWQ3VjBBSUlzaFhfbWhHRWwzS1J3eVNMcnpSQ2RNQXFfYzZRUU1tNV9FbHNnY18zeWlFNWJ5M1daMXZjWks1d2pqNkNvS3NzdllXWjdtZERCYkdkZHkyQTBJSlRzanBFSDhVX2NjMFp5ZlJtSzFxaW9mLUxSVzNBVU1PaVd4czRCMk00NzN5bFFXRkdrTGFVbmRXb0k1RlBUbGcydFRfaEdSMjYtdGRReVVxamZXWm5hRmxJbWMtRFRJRjVacmRaRUpZcG1naEk?oc=5",
+    "date": "2026-08-25T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPa2JzbW5ZU3VXRzYyZGNyTDBZaFhKUEtoZnNnanVFSkZUMW1iSzVPQ2tfTjM1b2hOU3kzNF9iRlBESlczVVJ4SlljTW9aTFV1ZUxJYXJaMzVFM0l6MVljamc0dFdhRTFfOTZENURFM0o1TkFSU2tBTUp6UUhMS2pSdGc0Z2otaVZmOVRjTTBMZC1ORkp0YUo1TnhOUlgyM2tRWHdUY2tjSVoyWm9XRERDX1ZLSTZNY2lpSkRiN3NOVjdXUFFGZlBsdWpFYzdwOGZQWUpHREFFM1BPc3VwRjdjZFhLZVJoTjlCSWc?oc=5",
     "outlets": 1,
     "match": "headline names \"mesecev\""
    }
@@ -80,11 +80,11 @@
   ],
   "innorenew": [
    {
-    "title": "V Izoli uspešna izvedba Mednarodne konference InnoRenew CoE 2026",
-    "source": "Primorske novice",
-    "date": "2026-11-07T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxON2JmQTVwM0tUb1R2TG02SjJqOEhKVFRPaGNKNEdjS3B2THV4cDNaaDY2b3FCRTh4LUtCdXUxckRRTmh0YkJlREc3Y2kxMjRiMmtqeVVoVHp6SUljSWVnc0ZlMGROZU5wNzduMTB6UlZkZl9leVFxV0RROFh6S3hsRlJ3Q3ZSYmFQWENXZGhrZ1ZBQWFzWjZ4N3dqMk1VNzlXZFZoRlVDT1lYVHYyN2c?oc=5",
-    "outlets": 2,
+    "title": "Mednarodna konferenca InnoRenew CoE 2026 (IRIC2026)",
+    "source": "Portal GOV.SI",
+    "date": "2026-11-05T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWnh0OXl2NmFhYWFPbXFSZThPVGI1V1p2aG1IWmJCSEFSUUVTck95WElhSUZLQ2R4TTFSbTQ0Ml9rX29LUVpZWm43VFpaOWVKWWJrXzlWMWlrVExXVXE5SW1EUEVDZ0hxS241OFByY2dsVWxuOFhCUFpWRzNXTE53SDJWQ2ZRbkhTVkdRZUZ2ajIwQQ?oc=5",
+    "outlets": 1,
     "match": "headline names \"innorenew\""
    },
    {
@@ -100,14 +100,6 @@
     "source": "Primorske novice",
     "date": "2026-08-08T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQNXFfVjNyZi14WHV5VGNXOGNPZDUwQTZmbGFPT2FVZnk0Z19KTGdNejRkaVFYWWRnMGhta0tKQlAwZ1loWGlmWHJTX3NOZWxONEpfcm1QNWJCT2haVndZbXMtNFZPSjZYdEN3ZU90aWtpeUFhWEpSR2UwWFkxVG5naWdxdy1jME5mcVlQLTJJcklnX2RVVElqZldUaXl1ODAwQld3bVg4d1N3MFhiQ2FydXFGbVdsQ1VJZC1KUGV3YWVnUDhBTnhNZ0dEXzgzWVBFNjNXZ2hWUGdyT1RzbTl6eWZOVEdXd0ZZNnZ3b285WWtTR010NmZIajB5Qm0tbjlnNUE?oc=5",
-    "outlets": 1,
-    "match": "headline names \"innorenew\""
-   },
-   {
-    "title": "Želite izvedeti več o kakovosti zraka v vašem domu? Sodelujte v raziskavi Innorenew CoE, UP IAM",
-    "source": "Primorske novice",
-    "date": "2026-08-06T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMVJxdUFqWEc0c2x4OExmcER6RkJUS0xIcHhFV2poOE5FaEFiQ0drazBCbUhvVTNtM3VaTmR4bXBVV0p0c2hVSFFUTWE4aU1INktKWm5xaEVrY1JhWnByR2Ntb0tQcC14cDNXWUlTNnJMdFJsc2ZNVTNpRVJOcHQ4VlFjTVJVZEVha2xMUld4S2JISi0wOF9EMjFzcEtzMFVNOHVISXlSWlpFdDBkY2J3QVNIYXFLaDBHc1l5T2Jpa1RxcGE4d1VUVXVUOFFQODByUFVHQQ?oc=5",
     "outlets": 1,
     "match": "headline names \"innorenew\""
    },
@@ -148,10 +140,10 @@
     "match": "headline names \"karavansk\""
    },
    {
-    "title": "Predor Karavanke ponovno odprt, na drugih cestah ostaja več težav",
-    "source": "N1 Slovenija",
+    "title": "Predor Karavanke ponovno odprt",
+    "source": "24ur.com",
     "date": "2026-09-12T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRWlWX1hKZURJdThYZE9Rc0cxMU9Md2pic2NWZGlsbFJPS0NrSEdPSnlYbm5TSEZLbU1VWWtsMFEySzVDSnVpWWZwTU05MElQbjJrTG04RWN3T0JBUzdWMjBmbEdoemR3RmlJRG9QajJrVnQ3RnF0TVFjY0NuSllQbURORm9tbWw2OHJIZllmYTVJY25FdU1HWmNWYWFxQk9hYXhnZU1wWXg4aVJvV0RQUFhR?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZWlENnQxSTh2aDdlYUUyVzRIOENka3I0Z2tVclVJSjEwZjE1MmpRRGdDWVRVVXNlMVBfTlFBX3Q5T0F5dGRnREpERmw2dWlnSmRIT2gwdFpJbXFSWEIxRHlRUEtRQjg1eTgzemFieXZ1WDhHMU5BT3FMS2RqWmVqSmU2dU5kZkU?oc=5",
     "outlets": 5,
     "match": "headline names \"karavank\""
    },
@@ -209,7 +201,7 @@
   "sentvid": [
    {
     "title": "Predor Šentvid bo nocoj zaprt v obe smeri: preverite obvoz",
-    "source": "Domžalec.si",
+    "source": "domžalec.si",
     "date": "2026-10-08T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSk9DNGY4NHE2RjR2NE50SVVDLS05T0VKUVBSOGpQOHlHSTZkdlV3eGdCMkdlYXphT0R5STlfNUFmWXo1RE84ekh2d3E1b0RiaDg1Mk84bVNwZ3d1NGEyR01TWXo2UHRHLTd4eExRV2VJbHBTZnplSEgxZENNMkxLWWN5VVVYV2xfRTRvWUo1UGVKYk9QUnJ6dWZ0UQ?oc=5",
     "outlets": 1,
@@ -221,14 +213,6 @@
     "date": "2026-06-30T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQ3FvclpFSjVOR3hERS03QlpXSDlYYlRkQldJbUJ0Y2dXekpPWGdGNkNLaTdMbklNMERQME9HVDJfQjdta0VqYkFVSjB6VnROdzE3aWdLeHV1eHZEcWZPcURRT2JybUMzSUoxMVgwam9PQ3FXU1hDMjlWWGdqU3QteXhYX2xJeW5zcG9pTlI0ckhZQnk3TTVJZTdtQlVVSHVFNGlFcmZJUGszZnc4ZGRGdVBBaXNhRWJ1aWdKT2xsam5vLXBrOUdUUkMyQlI?oc=5",
     "outlets": 2,
-    "match": "headline names \"sentvid\""
-   },
-   {
-    "title": "Zapora predora Šentvid zaradi vzdrževalnih del",
-    "source": "Domžalec.si",
-    "date": "2026-02-19T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVzhkRDFGNldfS0pjWkEwbFdaQWh4WmdYSGkwZE5sbUgzYzNWS2s3Nm12UWJ4eEtLeDlXbGxyUUVHdTFPNzB5TzF4Y1FwYlllaWZlMEZVR0dtU0ZmUzdWRS1lQ3ZQdHVHQ2VfYWdKdWZMdk1CVkE5TGJicFliNm1EU1hYTnB6R1pqUGw0Yw?oc=5",
-    "outlets": 1,
     "match": "headline names \"sentvid\""
    },
    {
@@ -268,19 +252,11 @@
     "match": "headline names \"kastelec\""
    },
    {
-    "title": "KASTELEC SPET ZAPRT: Dars, kdaj se boste končno zganili in rešili težavo?",
-    "source": "Regional Obala",
-    "date": "2026-11-28T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTlZZMUV4dU1qV2ZYMzhKT2JBc2pHVXR4N1JYaDNDWjRpaGJQdDdrQU1YTjFmMERpcy1hZFI1VTU3TnZZZ0dDMzM5Y0JvWGw1WG5ESFRrVElQdnJmYkR0NmdiZFJ1aDI1TXZMcGNpTHYyaVpBRHVlLUtRZnI3Y19Vcks0MWc3b1RIRWZsdmE0dk5UTkpieHBWSnhNbVFrdGNxelI1X28yZk5Ldw?oc=5",
-    "outlets": 1,
-    "match": "headline names \"kastelec\""
-   },
-   {
     "title": "Na jugozahodu težave zaradi burje, proti Ljubljani je zaprt predor Kastelec",
     "source": "RTV SLO",
     "date": "2026-11-03T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTGJVRzJLSTVTb1I3YVFxeFoxdUI2QnRDQkdxWVFfV3BxQlN1WWtCelNtZWYyZkYwSnRzNEN1dnB6WGcxLXBiMG5tTmR6cDI3aGNZbFAwYS1LS2F5Q2ZmcTE4UnVUY0lUcnJndUZrZUtVY2FsV2hFaTAyVHEzek9fRGFfbTJjODNTZjN4cHJHYjBaYldueE9XeFdhSTJWX2gtQmFUaGU4OVVKYno0am5z?oc=5",
-    "outlets": 7,
+    "outlets": 6,
     "match": "headline names \"kastelec\""
    },
    {
@@ -321,6 +297,14 @@
     "date": "2026-07-31T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbmRsdXpVZk9QMUNxZGRvOXg1RzdqUWhtX2twcTIxLXlTZ2ZqSV9Gc2NOOHN0M3ZqLThzM2F1Rm5sVV9pMXdhOWVnZEF5VXRXV05BYTctUVJLME1NWEtkWmNLTHpDcXZUNnpPdVMyWE9KWkFXYTR3VTFlSC0zRVhhbmU2eUE0RVA5ZHRuU0REdm5EU2R6RlN1Uk9nak91bFVm?oc=5",
     "outlets": 2,
+    "match": "headline names \"kastelec\""
+   },
+   {
+    "title": "ZAPRT KASTELEC, PA ŠE REGIONALNA CESTA PRI KOZINI: Zaradi gorečega vozila obvoz čez Italijo",
+    "source": "Regional Obala",
+    "date": "2026-07-31T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaHVTbjhtWkpmVzE0RGEzaFBGWlZDTng1ek9WV25jbmlTdVdvRHd3Uk1KbHZfazQ1R1ZUcWM0bEJ2X0plOEtTUllORjdWTmZQMVh5T2dNclI2enNybEZ3LVFLdlpvMVFFTDF4d3FsZnhPSHhJZVd0QWdKeEMtVlI3YlJtU3k0Wl9wYWxCeThNMHpuTjdTTGVzbkNpVEtYaXc4QWh4VHNOcVhxdzFxVy1rQlJ1Q2lsM2RENmpqY1RTY3ZScHc?oc=5",
+    "outlets": 1,
     "match": "headline names \"kastelec\""
    }
   ],
@@ -596,6 +580,14 @@
     "match": "headline names \"kanin\""
    },
    {
+    "title": "Pogodba z družbo Leitner za obnovo Kanina v sklepni fazi",
+    "source": "Dnevnik",
+    "date": "2026-10-06T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNY0xDZjZrck1GTFA1TzQ1WGV6R0NMR29falhKSWdLcEY3SEduY3piUmdoZ21ZWVBXd0w3X2lkdkNyR3BWM3RQeE16NzgzODBfN1BlZE96MXByckVwQ1JMdDM0QndwUmJDTnp4WF9FTVVaN0lLT2dkVFhNMlJkTmpHY2FvcHIyN0U5QW9sdlhJWWd6eVh1YVRQYkRST0RhQXB4eU1YNmJ0d2Y?oc=5",
+    "outlets": 1,
+    "match": "headline names \"kanin\""
+   },
+   {
     "title": "Vlada naj bi podvojila državno pomoč za oživitev smučišča Kanin",
     "source": "Delo.si",
     "date": "2026-10-02T07:00:00.000Z",
@@ -604,11 +596,11 @@
     "match": "headline names \"kanin\""
    },
    {
-    "title": "Kanin kupujejo Američani? Vail prihaja v Bovec? Priložnost je tu",
-    "source": "Svet24",
-    "date": "2026-06-17T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBMbU5lMl9HZ1pXSFZadjg4eWlfZmtKcDkxSjRocjhON1cyMzMxYmx0aTRKMWlPSjNaVHNQc2VaTnI5UUNHSkE1enV1LURQXzZyMVlEMk9NMDNSM1d6LUZFcllmc0cxUlUxZzA1MXRObERfcWhYQ1dqRzVtWDZTQQ?oc=5",
-    "outlets": 2,
+    "title": "Največje smučišče znova na prelomnici, občina Bovec išče vlagatelja za Kanin",
+    "source": "Delo.si",
+    "date": "2026-06-15T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQekdnT3RJdzBJZUFWYk1oUUktYjRud1ZQbFRabU1GZWthLWVXU0hFUWxxaTJTOTY5dHJzaXlSbFdBVEtOejVvM3l4ZnJaMXpBNzFIOXUtVVhUYUoyQ3AtbE1rTXdzWmRkWEU3Rm5WTWhCaXRUX2JFaVpUTTROMkFuaVZjb1VZQWpzTDFj?oc=5",
+    "outlets": 1,
     "match": "headline names \"kanin\""
    },
    {
@@ -647,6 +639,14 @@
    }
   ],
   "ss_kocevje": [
+   {
+    "title": "Nekdanji ravnatelj kočevske gimnazije zavrnjen na sodišču",
+    "source": "E-utrip",
+    "date": "2026-04-24T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVGZrYU85N0lZT3Nibk5TRmNUbTllcUxPb09sdnNmZzM2QzB2RDBfbmx1ZloyNklJcU8xTU1CRFYxVENzWjFTeG5Bc0ZmeUIxV2J6d1ZEaC1CdEFDd0U0RURkZ3IxZmhHVHlsaFN0NFlZTVdrMTd2WWV3aGx6ajE3Q19iZw?oc=5",
+    "outlets": 1,
+    "match": "headline names \"gimnazij\""
+   },
    {
     "title": "Sodišče zavrnilo tožbo ravnatelja Pečana zoper Gimnazijo Kočevje",
     "source": "Dnevnik",
@@ -764,10 +764,10 @@
     "match": "headline names \"potres\""
    },
    {
-    "title": "Streslo je v Breginju, potres so čutili v Zgornjem Posočju",
-    "source": "Svet24",
+    "title": "Močno tresenje v Breginjah: Potres odmeval po Zgornjem Posočju",
+    "source": "Telegraf",
     "date": "2026-08-27T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1lcVExb2pndTlmTk1ieTNRMmE5REdsSWdhQXBRRmpTaWNzX2tRRnNzMU5IRHZBZFpwLTNQVFM3Wm5JaWZwVU9EZmhPd0FYXzFxVmtuNjN2NzlaSTI2WHVFeUQtWUFkdEwyaGhDVFhEUnhtNW1GNUlGd3hUVkQ?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSFVhZ2ZxbFdZLUFiOHlKWDF1OGwxdlZkXzhVbFZwN0lPUktCNVFwaDFNekFKWmlmdTFrRUZhN0RxV1ctMFFybm5HZmNSZTdjMlh6YVNQX3hkcDFiWkhleS12OERJOEIyaExKVnpqdFNuYzZqQ0FGclQwbGJmdjlQVG50b1hnWVVhc0E?oc=5",
     "outlets": 2,
     "match": "headline names \"potres\""
    },
