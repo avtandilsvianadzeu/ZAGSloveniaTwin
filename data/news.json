@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T03:40:29.893Z",
+ "updated": "2026-12-15T04:44:26.983Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -50,6 +50,14 @@
     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOS0o2TmYzalBQT25jU2VIUFZzSmRQWEYxV3E3TjZPYTZ4alNMa1R0TmFLb3JOS2lzR1FaTGI4bnJvanZWUXB0Tk8yZ3JTLThrYWt0eTlkWXdfZTZMdFdOamlUZy0zTmFCS2x2N29QdUM4c0NPQlNYTG1PdVZZZUFVaVkzV3l4eHlJZWFWRmxmM0dGUjVGTVBJZmgtOUIxcldyTm9vb01qVmRoM3Y4TmdSNHlsRnV6RTlWVzQ4Z3dB?oc=5",
     "outlets": 1,
     "match": "headline names \"zavoda za gradbenistvo\""
+   },
+   {
+    "title": "Dan odprtih vrat ZAG: Požarni laboratorij - dogodki v občini Logatec",
+    "source": "MojaObčina.si",
+    "date": "2026-10-15T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQaWZtTHUtQkdrejVDQmtLWnJFV3FvTExxUW9qdlptTlhjQmw4NUtjUnB2amMyQnpvSVJQNWRHcnlzNE54bm5nSG5jTndEaWdKUXRjeTBSWlNEYk5sZ3ZZNlJJS1VxR3RNNmhXMGt0SjVROU4zR0hhTTdRU0o2U3NuU01naUhhVUt5N19XeE1tUVU?oc=5",
+    "outlets": 1,
+    "match": "headline names \"zag\""
    },
    {
     "title": "Zavod za gradbeništvo Slovenije odpira vrata laboratorijev: Kaj vse si boste lahko ogledali?",
@@ -662,7 +670,7 @@
     "source": "Svet24",
     "date": "2026-11-21T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE03aFNYb0plbTJTUUZoa2RCN0pIOUM0dzYtZThndGtEMjh3SFN5bzdDN3RyVHd4b0w5VmFHV2c4UnZSZ21MSHhxcnhUQXI2TWQxVi1UbG90bUl1QXVaVXc3Q0tRZmlNUFlVNzl5b29fS245dGxu?oc=5",
-    "outlets": 4,
+    "outlets": 3,
     "match": "headline names \"potres\""
    },
    {
@@ -682,11 +690,11 @@
     "match": "headline names \"potres\""
    },
    {
-    "title": "V Sloveniji zaznali potres: ste čutili tresenje tal?",
-    "source": "SLO24",
+    "title": "Goriško streslo še drugič: tokrat precej močneje, potres čutili tudi v Tolminu in Bovcu",
+    "source": "NaDlani.si",
     "date": "2026-08-21T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1YVnh4SVB4ZXF2WXI0VllpTng0Y21ZaEtwRnNpM1dDOW5aUzRRY28yWEJXaW1EWGw3elgxQ0lWZU1VWHZpMGh3c2RLVXVha0REdjBfVDNjWF9WRk5saVRBVUFha1B1NzloeDFCUFVIcHdPN1JZc3hN?oc=5",
-    "outlets": 1,
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdVFVZG1QZ1hxWTJVdndneTlNQWF1RnJWVXptYWJkS3BvdGtCS3BWd3NhbE5VNWxYM01mQXZrN1pHN085SF95ZTV2ekNtWEZxSDdkbFNRbUI5T0VWRGJQRzVnYnBCQTg5cExCanFVblBXSmpPTlo4SnFteUxIdE11ektJQTNncGlubjRUVHhIRGVBX0R6WEdPWi05QlhhZW84QW1RcWkzY1lZNlNsTktnN0hfRWlZcFk?oc=5",
+    "outlets": 3,
     "match": "headline names \"potres\""
    },
    {
