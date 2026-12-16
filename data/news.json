@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T10:56:12.008Z",
+ "updated": "2026-12-16T11:58:21.826Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -33,6 +33,14 @@
    }
   ],
   "sitarjevec": [
+   {
+    "title": "Nekdanji rudnik Sitarjevec bodo spremenili v nov tematski park",
+    "source": "Svet24",
+    "date": "2026-12-16T10:23:49.000Z",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONDBUNEdLVGZNWTVfR2NMQlJMNU1wNm5BS0ppUTluQ0JkVFlpbDNhbnR1aXR6TjAwWF85MFpUTFBWYVVDUHhSWnpTa3dvVkFDYzltQkZRZl9tQ2VPSTd6QkJfRlZERFV0OWNscXk4WXVNekFDc216RlZKTTFFWVRUSk1vT0FwT25ibFlQdGo3TEhDZ3pfblNGV1YzejlZdmdMN3BnTndDbGF5THZ6WTFBdg?oc=5",
+    "outlets": 1,
+    "match": "headline names \"sitarjev\""
+   },
    {
     "title": "Rudnik Sitarjevec v Litiji eno najbogatejših najdišč različnih mineralov v svetovnem merilu",
     "source": "Val 202",
@@ -116,14 +124,6 @@
     "source": "Primorske novice",
     "date": "2026-08-08T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQNXFfVjNyZi14WHV5VGNXOGNPZDUwQTZmbGFPT2FVZnk0Z19KTGdNejRkaVFYWWRnMGhta0tKQlAwZ1loWGlmWHJTX3NOZWxONEpfcm1QNWJCT2haVndZbXMtNFZPSjZYdEN3ZU90aWtpeUFhWEpSR2UwWFkxVG5naWdxdy1jME5mcVlQLTJJcklnX2RVVElqZldUaXl1ODAwQld3bVg4d1N3MFhiQ2FydXFGbVdsQ1VJZC1KUGV3YWVnUDhBTnhNZ0dEXzgzWVBFNjNXZ2hWUGdyT1RzbTl6eWZOVEdXd0ZZNnZ3b285WWtTR010NmZIajB5Qm0tbjlnNUE?oc=5",
-    "outlets": 1,
-    "match": "headline names \"innorenew\""
-   },
-   {
-    "title": "Želite izvedeti več o kakovosti zraka v vašem domu? Sodelujte v raziskavi Innorenew CoE, UP IAM",
-    "source": "Primorske novice",
-    "date": "2026-08-06T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMVJxdUFqWEc0c2x4OExmcER6RkJUS0xIcHhFV2poOE5FaEFiQ0drazBCbUhvVTNtM3VaTmR4bXBVV0p0c2hVSFFUTWE4aU1INktKWm5xaEVrY1JhWnByR2Ntb0tQcC14cDNXWUlTNnJMdFJsc2ZNVTNpRVJOcHQ4VlFjTVJVZEVha2xMUld4S2JISi0wOF9EMjFzcEtzMFVNOHVISXlSWlpFdDBkY2J3QVNIYXFLaDBHc1l5T2Jpa1RxcGE4d1VUVXVUOFFQODByUFVHQQ?oc=5",
     "outlets": 1,
     "match": "headline names \"innorenew\""
    },
@@ -760,7 +760,7 @@
     "source": "Gorenjskainfo.com",
     "date": "2026-11-21T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNak9VSXFTRnEtZTdfLVZLdXBzVVR1MTVQaEhfZVNxUExwY3JPU25MTkx6amViU2pVWUFCWlB1LXZWa2V5RXpVc2IyR1ljOHNyeTRYQWNhV1g1WTNyVFJ6ZW5TbzBET1pfRWNLTEhWVmVWaUtVSllBS1d5VlY3ZmJtRHFlZkptLUR5UjlUU0NNYnd1YXlyVU11amJuOWw0eW4zRG80UnF0QTRoVEEzWVQ2cA?oc=5",
-    "outlets": 5,
+    "outlets": 6,
     "match": "headline names \"potres\""
    },
    {
