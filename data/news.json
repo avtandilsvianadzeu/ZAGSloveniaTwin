@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T17:12:21.464Z",
+ "updated": "2026-12-16T18:16:47.685Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -172,6 +172,14 @@
     "match": "headline names \"karavank\""
    },
    {
+    "title": "Nočna zapora predora Karavanke",
+    "source": "Gorenjski glas",
+    "date": "2026-12-01T13:54:12.000Z",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE95TlkwYWJUaExBX29zUENnNXlRODY0UzNBcWlMTHB6ZFlIYUJudV9Xa0ZWQ2hBOGJfODFRQXk4dGI3VmU1Z2pQaEREaWFycE5hd3I0ZE9DY0pkVnhuaTdXZDJZTUlKMUhCcUR6RGN0WFdTeHZQRk9HY3cwYlU?oc=5",
+    "outlets": 2,
+    "match": "headline names \"karavank\""
+   },
+   {
     "title": "Karavanški predor po 35 letih dobiva novo podobo, tovornjake pa bo pred vstopom nadzoroval termoskener",
     "source": "Gorenjskainfo.com",
     "date": "2026-11-23T08:00:00.000Z",
@@ -216,14 +224,6 @@
     "source": "Lokalec.si",
     "date": "2026-07-11T11:29:01.000Z",
     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNaW1iTWdmLXJESnlObmF6UjM3Q1V1Sl84WkUySnpveHdPdlAxZ1NXMXhuOVBIMFdnRDM0aVRpMUw0dDFVYVpGYW9tVVp3eDc0d2R2ZHM0WFFkYmpjc0tOZU1oYklFczhnd3EyazlKa2QtZE5NWWRGNGFlQnlwZzZ5Mjg2S0szNXBlYk5vY3ZBWVZHa0c2d1loMk1jdDVQMG5EUklaUFoyN3A1NGtuZjFvM3pNdG1aa09wN1pScUhqTUFySUhVam9neHBaRExYWUZEaHc?oc=5",
-    "outlets": 2,
-    "match": "headline names \"karavank\""
-   },
-   {
-    "title": "Odprtje nove cevi predora Karavanke",
-    "source": "PROMET.SI",
-    "date": "2026-03-28T17:19:50.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9lTGoxLU9zX2gyV2VrSWNadDBsbmowVEZOYThYLWVFeHdqOVJJM3RJMllwQkdvWDFiUGVPVkFhSjF5ZVdXRVdoQ0VGVUhRSU9aOXZiUnhyRmMzNmlweEVpUFo2WDdIbUk?oc=5",
     "outlets": 2,
     "match": "headline names \"karavank\""
    }
