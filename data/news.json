@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T17:43:54.315Z",
+ "updated": "2026-12-17T18:45:45.381Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -162,11 +162,11 @@
   ],
   "karavanke_c": [
    {
-    "title": "Z novim letom dražja cestnina za predor Karavanke",
-    "source": "Siol.net",
-    "date": "2026-12-17T15:59:50.000Z",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRlZkRVBMU3h2NnhUdi0tM3BvVHlHUVp4U0wzeWVqTUVEZUlGZG9ZN2lmTkRLQkx2aTExYTJHcWR6RjNQUzJORXhrd0FiZ0pQZXZ4UTNSU1NXcnpfWS13X0w3TTVXOFJQRExkRVlpOTh1RjJENjZ2aUlybFZ1U19Gdnk1X0JBdmVpZTlQRTdobVNVNm01?oc=5",
-    "outlets": 5,
+    "title": "Z novim letom višja cestnina za predor Karavanke",
+    "source": "krizisce.si",
+    "date": "2026-12-17T15:22:05.000Z",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTWpRZHJDOW5LS1R0WlBPdndwdmtQeFBMemRhWDZvY2RJdlNXYTEtVVlPOVg5QlgyUlhydW5YSWtnemNUREJack52LUF4WGN1MGg2UnRaMVVmY3RrNkpmYkRJR3VFWVUxRmFsR3IxYk0wNmtVU3VaWkZlT3JMbWhKREdBb2dtQi0tRFpwaEJEb0pER180ZGJR?oc=5",
+    "outlets": 6,
     "match": "headline names \"karavank\""
    },
    {
@@ -400,6 +400,14 @@
     "source": "Primorske novice",
     "date": "2026-05-01T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNelFxTEJrVkJqNTV4U3VSeGRrR1VQNjhHdXVTUGRmVGNfdGtGWDdzQzBDWkNGUllLMmpYZ3NyU3hsNHVCdjJRVk9WcDJydlZycFJENzBPeFBTSW5oTzBYOHR2WGZJYWpsYU5yUkJ4TXhpNUw2OVJZdmRrYW9ZZVI4LWF1WDdnb2Jt?oc=5",
+    "outlets": 1,
+    "match": "headline names \"markovec\""
+   },
+   {
+    "title": "Predor Markovec ponovno odprt",
+    "source": "OBALAplus",
+    "date": "2026-04-30T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1VVWhOYklWT2dTYVZCdVR0NmhheWlPc1c4R2pLcm1ZMDZsSnh0VHF4a2d3X0hYeEJEQnFxQ2tncnRRQ0tKQUlwRG5zSGpEUzJLcnFwRUJfamg5a0V5QklXMQ?oc=5",
     "outlets": 1,
     "match": "headline names \"markovec\""
    }
