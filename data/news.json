@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T10:26:03.517Z",
+ "updated": "2026-12-17T11:28:10.372Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -108,7 +108,7 @@
     "source": "Primorske novice",
     "date": "2026-11-07T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxON2JmQTVwM0tUb1R2TG02SjJqOEhKVFRPaGNKNEdjS3B2THV4cDNaaDY2b3FCRTh4LUtCdXUxckRRTmh0YkJlREc3Y2kxMjRiMmtqeVVoVHp6SUljSWVnc0ZlMGROZU5wNzduMTB6UlZkZl9leVFxV0RROFh6S3hsRlJ3Q3ZSYmFQWENXZGhrZ1ZBQWFzWjZ4N3dqMk1VNzlXZFZoRlVDT1lYVHYyN2c?oc=5",
-    "outlets": 1,
+    "outlets": 2,
     "match": "headline names \"innorenew\""
    },
    {
@@ -278,14 +278,6 @@
     "source": "Siol.net",
     "date": "2026-10-30T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOSW5Id1h6LXVSU1RBSTJwLXd3N1NsVG1Wc0RDUUhpaFNNSXQ3bUVGYk5BcktWT1hVUEZLdUM1QWlyWGR1ZWFoYXROSC1tTzF4S3pYVzRIakpYUGxUVUNIWllLTF9kWHl3UFFqMU9EMjNnTXJzd0g2MTF0TWQ1T0hLdGdDLXhhbXM1QU4xaDIxRXJsQmVtMFUzX0xobE1pYk91Slh2VldNV2ptN29vaUlHQlhJcnhJd0t2YUdGRjlkek4xaks3LUtfcnZjZkNwOVY3MjFHNVYtQTZuaEtKWW9v?oc=5",
-    "outlets": 1,
-    "match": "headline names \"trojan\""
-   },
-   {
-    "title": "Med vikendom bodo zaprti trojanski predori",
-    "source": "Svet24",
-    "date": "2026-09-04T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPXzFTXzlGUWRpa2ZVVUx1YkgxQWNSTk1vY2Z2VWVocFlsdTVuZDhkYS1jTHVZVkpwWmk0bDlkQlYtSUl0MTNQYTlhMEp5WkN5ci04MnZ3ZUdtZnp5MUkwdnFEYnY4WVdoWE95V3Z6bC1YNzBPVXlyVDJkRk5wb2RDNm5IRUZyWDF1b01PSFJ6aEtnbHIxTmZN?oc=5",
     "outlets": 1,
     "match": "headline names \"trojan\""
    }
@@ -726,7 +718,7 @@
     "source": "Radio Robin",
     "date": "2026-11-21T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeVkwZUtqajRZSHp5cmxCa3ZIMkdKV1ZZWUtRRy1FenVBQkVISVBDZ2xwWkU2Q3hPcDRPZGJTN0dsaFpFYl9yU0xfd213NWVzNjZmcHgydWh4TnNQZWlURkVFTjVfMHFCaTRsV2YtS01PT2VJSWFTTTFwUGRFMHNpcmZzdXFLS00?oc=5",
-    "outlets": 3,
+    "outlets": 4,
     "match": "headline names \"potres\""
    },
    {
@@ -754,11 +746,11 @@
     "match": "headline names \"potres\""
    },
    {
-    "title": "Goriško streslo še drugič: tokrat precej močneje, potres čutili tudi v Tolminu in Bovcu",
-    "source": "NaDlani.si",
+    "title": "V Sloveniji zaznali potres: ste čutili tresenje tal?",
+    "source": "SLO24",
     "date": "2026-08-21T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdVFVZG1QZ1hxWTJVdndneTlNQWF1RnJWVXptYWJkS3BvdGtCS3BWd3NhbE5VNWxYM01mQXZrN1pHN085SF95ZTV2ekNtWEZxSDdkbFNRbUI5T0VWRGJQRzVnYnBCQTg5cExCanFVblBXSmpPTlo4SnFteUxIdE11ektJQTNncGlubjRUVHhIRGVBX0R6WEdPWi05QlhhZW84QW1RcWkzY1lZNlNsTktnN0hfRWlZcFk?oc=5",
-    "outlets": 2,
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1YVnh4SVB4ZXF2WXI0VllpTng0Y21ZaEtwRnNpM1dDOW5aUzRRY28yWEJXaW1EWGw3elgxQ0lWZU1VWHZpMGh3c2RLVXVha0REdjBfVDNjWF9WRk5saVRBVUFha1B1NzloeDFCUFVIcHdPN1JZc3hN?oc=5",
+    "outlets": 1,
     "match": "headline names \"potres\""
    },
    {
