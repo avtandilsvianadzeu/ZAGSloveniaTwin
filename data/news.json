@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T19:50:06.391Z",
+ "updated": "2026-12-17T20:52:08.594Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -184,7 +184,7 @@
     "source": "Dnevnik",
     "date": "2026-12-03T09:54:33.000Z",
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLThpQnd6YzYtVEMzaDBqbkVNV1dRQkFQQ3BQTVN4VGdvMk1TWUI5MXRxZWI5RVFHaWxSMW40YXl2WjRJUVF4dmVLTzJETVBfLUdaUnROZTRlbzA2OFpiOENIZWtGa0tMMHFNZjFzSklzdExVd0l4VFRuOWxacnBOdFBRTVdrZE5wODdaSXhXcDhHWUwwRW1QWnFKR0tPRzhoT3VQVXlOczJmQQ?oc=5",
-    "outlets": 6,
+    "outlets": 5,
     "match": "headline names \"karavank\""
    },
    {
@@ -404,6 +404,14 @@
     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNelFxTEJrVkJqNTV4U3VSeGRrR1VQNjhHdXVTUGRmVGNfdGtGWDdzQzBDWkNGUllLMmpYZ3NyU3hsNHVCdjJRVk9WcDJydlZycFJENzBPeFBTSW5oTzBYOHR2WGZJYWpsYU5yUkJ4TXhpNUw2OVJZdmRrYW9ZZVI4LWF1WDdnb2Jt?oc=5",
     "outlets": 1,
     "match": "headline names \"markovec\""
+   },
+   {
+    "title": "Predor Markovec ponovno odprt",
+    "source": "OBALAplus",
+    "date": "2026-04-30T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1VVWhOYklWT2dTYVZCdVR0NmhheWlPc1c4R2pLcm1ZMDZsSnh0VHF4a2d3X0hYeEJEQnFxQ2tncnRRQ0tKQUlwRG5zSGpEUzJLcnFwRUJfamg5a0V5QklXMQ?oc=5",
+    "outlets": 1,
+    "match": "headline names \"markovec\""
    }
   ],
   "pletovarje": [
@@ -590,6 +598,14 @@
     "source": "Naš čas",
     "date": "2026-10-27T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQlFYamY3dzV4cExtbUJrVnJYRERjVXVyT0ZGZ05Pci1UN1NGaXp1NEpLdWpLZzczZlVDNUtUTlI0ZkFEWVNqZXl1Z21ndjkwaUdrWjE5bzhaWTZFWWE4eWx5Qmp4WjBsNXBOQWpVc3Rmb21XaDdPVDV2VG1TYV9ZMUFyZzRGQQ?oc=5",
+    "outlets": 1,
+    "match": "headline names \"golte\""
+   },
+   {
+    "title": "First minute smučanje na Golteh: dopoldne na smučeh, popoldne v savni",
+    "source": "Vandraj",
+    "date": "2026-08-18T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA4VkF5MjNOdjhoNG85X2R1eWpCeWctejlaM2JfS1hiVXdhXzhoSXR4dlFlZlJBTGFYRWNJX2lKVFlhWkNrUnZoRXlkejVvZkZIbEFnZUY0M3R1UHhHVGxJNGM0RGpvSG1HYWFTdGFiMWs2eTlkZXZBQkxYZ0x1ajA?oc=5",
     "outlets": 1,
     "match": "headline names \"golte\""
    },
