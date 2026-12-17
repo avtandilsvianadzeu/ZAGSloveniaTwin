@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T13:33:05.664Z",
+ "updated": "2026-12-17T14:35:08.662Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -164,6 +164,14 @@
   ],
   "karavanke_c": [
    {
+    "title": "Z novim letom višja cestnina za predor Karavanke",
+    "source": "24ur.com",
+    "date": "2026-12-17T13:58:10.000Z",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQd3hXTE1MSUw3NFdyNmQ5RDByaUY4cW1rMEsyWUFERTUxOS1RUjR2ektIbUxpYUFmWS1RX0YwbWc1V0dSQnhDUXM5Rmd4NldEcG01czhQbGJvdGhGV2dQdHRuM195QnJVUEgwRmt4bV92NlRaQS1Fem5nb182SFUtRUFteU00TDVpZkJrNkFKWDJYbjFDRFE?oc=5",
+    "outlets": 5,
+    "match": "headline names \"karavank\""
+   },
+   {
     "title": "Predor Karavanke zaprt v obe smeri zaradi tehničnih težav",
     "source": "Dnevnik",
     "date": "2026-12-03T09:54:33.000Z",
@@ -217,14 +225,6 @@
     "date": "2026-08-10T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMEJoMjduLWZZYkd6MnJhVllYNWV0NFNfd0pMWG9sRUM4eVA4bTlQMDVwcTZLVGo0QkVwRGJ3c0IwUDgyY0ExRzIxTWpmU0hTelQ3R0NadEVEaGtSemlMdGdqUF85eTZLUk9RWWJ1c1NHbUxpYWppNVJvOURIbmEwM2ZMN01sWlVKT0JoeDVBMnRiMWs?oc=5",
     "outlets": 2,
-    "match": "headline names \"karavank\""
-   },
-   {
-    "title": "Na avtocestah tudi danes kolone pločevine, predor Karavanke občasno zapirajo",
-    "source": "Dnevnik",
-    "date": "2026-08-02T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTXl3ZTdDbm9CUl94S1VaZWJjX2lnS1VwVHRoR3NQRzZ5Wk03VEg5WVlDWkpCMXhzOU1fclRLVHVURGh5a0Y1TWxyM25PMk8teW9ubnRGWEVRd1l1Z2FOTDN5bnBwTFNKMXU5UnM2cGlmZXhpaHBjbUMxY1Z0a3lod2tIY1otZ2F5UUpsd0tYemNxeGc2SHRvUl9SOXllMDU2V3pfZ3Z1cXRPMl9KSlFEZ0xqc0kwbmRtYVZz?oc=5",
-    "outlets": 1,
     "match": "headline names \"karavank\""
    }
   ],
@@ -718,7 +718,7 @@
     "source": "Radio Robin",
     "date": "2026-11-21T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeVkwZUtqajRZSHp5cmxCa3ZIMkdKV1ZZWUtRRy1FenVBQkVISVBDZ2xwWkU2Q3hPcDRPZGJTN0dsaFpFYl9yU0xfd213NWVzNjZmcHgydWh4TnNQZWlURkVFTjVfMHFCaTRsV2YtS01PT2VJSWFTTTFwUGRFMHNpcmZzdXFLS00?oc=5",
-    "outlets": 4,
+    "outlets": 5,
     "match": "headline names \"potres\""
    },
    {
