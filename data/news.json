@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T04:11:34.579Z",
+ "updated": "2026-12-17T05:13:50.495Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -461,6 +461,14 @@
    }
   ],
   "che_avce": [
+   {
+    "title": "Posebnost ČHE Avče",
+    "source": "nas-stik.si",
+    "date": "2026-08-31T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5zbFYyeDJRbU9XQnpnRnpDZllTTjRQMmpzNnhaMVFyYnhBN2puSHAteGl0QVpUMTJ3MHlQUmhFTFk0U0NEYk1nRzB3a2MwamRyUVBXVHg5S1VWVl8y?oc=5",
+    "outlets": 1,
+    "match": "headline names \"avce\""
+   },
    {
     "title": "Podpisana pogodba za drugi remont ČHE Avče",
     "source": "nas-stik.si",
