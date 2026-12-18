@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T11:57:35.741Z",
+ "updated": "2026-12-18T14:03:55.433Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -154,11 +154,11 @@
   ],
   "karavanke_c": [
    {
-    "title": "Spremembe cestnin s 1. januarjem 2027 - predor Karavanke",
-    "source": "PROMET.SI",
-    "date": "2026-12-18T07:35:55.000Z",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNWgwalFmX3hHa2pjd0k0NlAydXdISUdHMTZqbHBMTmNQZnhGeWd6cjBZUkFBazNmTWp2T3BBMG5FZks3dWhXaUl4Z0ZzMXgwZFNBUmNiSkxkUlFIQUotYms4R1NxZEQ0eUt4WmVnbGk4dWVabmNpTUlwQUpkclJtbW1hMnE?oc=5",
-    "outlets": 8,
+    "title": "Vožnja skozi predor Karavanke bo dražja: toliko boste plačali po novem ~",
+    "source": "Portal24",
+    "date": "2026-12-18T04:49:16.000Z",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcUxBMXV6OVdobHBOWEVxcnhSMTB6alNUQWpZbzRmdzdyMVZPWV9ST2M1R3ZpbTlFX3lUTGRnWGxhNGNoaDA5SmpaTW5wbHlUSXNYMXhPazhDM0RlNUNpZjNVQUx4RHNXcWlpYmxGV181YUFMcDlBQXVhNnlDOExIdl9aYW9yd0FqLTFhbWkwUThDS0Nm?oc=5",
+    "outlets": 7,
     "match": "headline names \"karavank\""
    },
    {
@@ -166,7 +166,7 @@
     "source": "Dnevnik",
     "date": "2026-12-03T09:54:33.000Z",
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLThpQnd6YzYtVEMzaDBqbkVNV1dRQkFQQ3BQTVN4VGdvMk1TWUI5MXRxZWI5RVFHaWxSMW40YXl2WjRJUVF4dmVLTzJETVBfLUdaUnROZTRlbzA2OFpiOENIZWtGa0tMMHFNZjFzSklzdExVd0l4VFRuOWxacnBOdFBRTVdrZE5wODdaSXhXcDhHWUwwRW1QWnFKR0tPRzhoT3VQVXlOczJmQQ?oc=5",
-    "outlets": 5,
+    "outlets": 6,
     "match": "headline names \"karavank\""
    },
    {
@@ -748,7 +748,7 @@
     "source": "24ur.com",
     "date": "2026-07-15T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQlpETnI5ZVhvTm1qYVlta3Z5VDRac2JGNTZQTnhOUHQ2aTJFUEtxRVAzRU9uTkZrODIzVmlha1FPSUpNaEJiandxb2RXLWZTTk5TbXRYZmpNMUh4UVlkQklWMHYwRjlQOGZYd20talpGc2V1MTZGS2V0b0tqeF9QaDIwZWV6UUYzTlE?oc=5",
-    "outlets": 3,
+    "outlets": 2,
     "match": "headline names \"potres\""
    },
    {
