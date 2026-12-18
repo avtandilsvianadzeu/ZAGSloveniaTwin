@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T07:26:03.425Z",
+ "updated": "2026-12-18T08:33:52.943Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -296,7 +296,7 @@
     "source": "Telegraf",
     "date": "2026-11-29T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWTdyLU9PdUJDOVJxMjBtUTlUUFR2eTBKaHVxTHE1ZWFmWkI5VW10LXV6RFRBRVNHSk1UNTAtQk8za1dzZTFLeTN6WEVTNXZ1N3RjMWg0SXNCUkZhX0toVU9kNF9WamRRM09SUFptaW5SY1p5Nk1zNXJxT0ZOdkZTYzk0WFVybmF2ams4NVRvRko1RzJPRjNoX0FFTjdEb3gySFhhMU1NRlM?oc=5",
-    "outlets": 2,
+    "outlets": 1,
     "match": "headline names \"kastelec\""
    },
    {
@@ -582,6 +582,14 @@
     "source": "Naš čas",
     "date": "2026-10-27T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQlFYamY3dzV4cExtbUJrVnJYRERjVXVyT0ZGZ05Pci1UN1NGaXp1NEpLdWpLZzczZlVDNUtUTlI0ZkFEWVNqZXl1Z21ndjkwaUdrWjE5bzhaWTZFWWE4eWx5Qmp4WjBsNXBOQWpVc3Rmb21XaDdPVDV2VG1TYV9ZMUFyZzRGQQ?oc=5",
+    "outlets": 1,
+    "match": "headline names \"golte\""
+   },
+   {
+    "title": "First minute smučanje na Golteh: dopoldne na smučeh, popoldne v savni",
+    "source": "Vandraj",
+    "date": "2026-08-18T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA4VkF5MjNOdjhoNG85X2R1eWpCeWctejlaM2JfS1hiVXdhXzhoSXR4dlFlZlJBTGFYRWNJX2lKVFlhWkNrUnZoRXlkejVvZkZIbEFnZUY0M3R1UHhHVGxJNGM0RGpvSG1HYWFTdGFiMWs2eTlkZXZBQkxYZ0x1ajA?oc=5",
     "outlets": 1,
     "match": "headline names \"golte\""
    },
