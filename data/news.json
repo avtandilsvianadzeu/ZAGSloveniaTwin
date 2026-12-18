@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T00:59:53.986Z",
+ "updated": "2026-12-18T02:04:53.688Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -158,7 +158,7 @@
     "source": "krizisce.si",
     "date": "2026-12-17T15:22:05.000Z",
     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTWpRZHJDOW5LS1R0WlBPdndwdmtQeFBMemRhWDZvY2RJdlNXYTEtVVlPOVg5QlgyUlhydW5YSWtnemNUREJack52LUF4WGN1MGg2UnRaMVVmY3RrNkpmYkRJR3VFWVUxRmFsR3IxYk0wNmtVU3VaWkZlT3JMbWhKREdBb2dtQi0tRFpwaEJEb0pER180ZGJR?oc=5",
-    "outlets": 6,
+    "outlets": 5,
     "match": "headline names \"karavank\""
    },
    {
@@ -186,10 +186,10 @@
     "match": "headline names \"karavansk\""
    },
    {
-    "title": "Predor Karavanke ponovno odprt, na drugih cestah ostaja več težav",
-    "source": "N1 Slovenija",
+    "title": "Predor Karavanke ponovno odprt",
+    "source": "24ur.com",
     "date": "2026-09-12T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRWlWX1hKZURJdThYZE9Rc0cxMU9Md2pic2NWZGlsbFJPS0NrSEdPSnlYbm5TSEZLbU1VWWtsMFEySzVDSnVpWWZwTU05MElQbjJrTG04RWN3T0JBUzdWMjBmbEdoemR3RmlJRG9QajJrVnQ3RnF0TVFjY0NuSllQbURORm9tbWw2OHJIZllmYTVJY25FdU1HWmNWYWFxQk9hYXhnZU1wWXg4aVJvV0RQUFhR?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZWlENnQxSTh2aDdlYUUyVzRIOENka3I0Z2tVclVJSjEwZjE1MmpRRGdDWVRVVXNlMVBfTlFBX3Q5T0F5dGRnREpERmw2dWlnSmRIT2gwdFpJbXFSWEIxRHlRUEtRQjg1eTgzemFieXZ1WDhHMU5BT3FMS2RqWmVqSmU2dU5kZkU?oc=5",
     "outlets": 5,
     "match": "headline names \"karavank\""
    },
@@ -614,7 +614,7 @@
     "source": "RTV SLO",
     "date": "2026-12-15T14:13:35.000Z",
     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPT0Ffa0t6UWJOTVd5T2FQbDVnNnhsMm9lc1F5OEgwWDdhMHR1VG9IeFNXa0tpSEF6SVIyLTJYeWg0bHIzZDFpTlQzUlF0dkp5X3hDXy1hSWZrX3hwLVhMWUQ2bF9WUklUVXVXZGZHSTZ0VEdxRlBOM20zMGdhX0NlUElENFFFT3o0RVZTMG1WUlJveXpNUHpsRk1pWXdETjJwbWQ3aQ?oc=5",
-    "outlets": 2,
+    "outlets": 1,
     "match": "headline names \"kanin\""
    },
    {
