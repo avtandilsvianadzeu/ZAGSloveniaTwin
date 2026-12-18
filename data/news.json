@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T10:49:43.392Z",
+ "updated": "2026-12-18T11:57:35.741Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -150,16 +150,6 @@
     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVXIyc1FLaTFKU1dnWTVBX1hQdVc5MEdxVGp4TjNjQlEwQmhYdmdrN1cwMzRQSXNRNVhhaEdIQXJuMXFSNVIzZ0lwWVZzdl8xRkszeFdOU1lvMXpaYlhYZDhCMDZsQlRCaTZKTGZ5RFhqYlFkMzlqbEhXQkMyM0JUX2ZjdXJtZlNabmRtX1RrYk80YV9aYzVEcUhJOWhPNk9tUnY3R1pRaVZWTFBXeHRyV3g0dXJSb1duWlpaZTdjWmhHNmRQT1E?oc=5",
     "outlets": 1,
     "match": "headline names \"innorenew\""
-   }
-  ],
-  "ulfgg": [
-   {
-    "title": "IZS študentom ljubljanske fakultete za gradbeništvo in geodezijo podelil najvišja priznanja",
-    "source": "Finance.si",
-    "date": "2026-06-17T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxONllRclhtYzJ3RkRYb1FROTNOTmpVVnozSHNTS2VaNWtQdGxCbExkV1RDR2xhTXZlYjdCRUtxRm01aGVOb1NOQ2xDZlg2MXcwVkxobzl6SU9zc3NxZFJudGl1VmVST214SmJFZkxxY3dUUVc0QkxPMUtyNTNkalB6a2RGQUo0YlgyaTRXeVh4UjNfRXNWQzk3TFBGNXdUMmhkZU5VRVhadWxETVZpMU10clV1ZmdKYWRzMHZnNEZ2TUFIQ2thSUMtdVNwTmFHb3hucXZsUUVlSE0?oc=5",
-    "outlets": 1,
-    "match": "headline names \"gradbenistvo in geodezijo\""
    }
   ],
   "karavanke_c": [
@@ -484,6 +474,14 @@
   ],
   "grad_vzpenjaca": [
    {
+    "title": "Tirna vzpenjača na Grad vozi že 20 let",
+    "source": "Mestna občina Ljubljana",
+    "date": "2026-12-18T11:35:43.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNW9Wa0JxaDVMUmdLZ3Y5N3VSajVoVU9Lbkx4QjNmeXVocVctdjdiOTNQQVpFYXFhMWhfSEpZWEt1MEdHZDVPeXBPUG1WdzRGSEYxd0Vtcmd0RVMwRng4X1pnUThzb0g1ZWNNRUpib0YxajRyWHhVNm4tR1dBNDRfN0F2dDFZcV8xaWc?oc=5",
+    "outlets": 3,
+    "match": "headline names \"vzpenjac\""
+   },
+   {
     "title": "Podrobnosti prenove vzpenjače na Ljubljanski grad: kje naj bi vozila druga kabina?",
     "source": "Dnevnik",
     "date": "2026-05-25T07:00:00.000Z",
@@ -497,14 +495,6 @@
     "date": "2026-05-19T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOOXA3QmYySnltMHBvXzZTVHdwaGM0YTBNQWUwbzJXZXVieUp2dHczWXpJT3RXMTctelJ6WWUwTEwybUhRMW8yU2FsWkx3aDRfbnYxdDNkTWlaNTBLc1FWd01IZHVrNkN5NElnUENOR2dSamRvRk5VcEZZdXpfLWlIeXlUc3BxYTdtNmc?oc=5",
     "outlets": 1,
-    "match": "headline names \"vzpenjac\""
-   },
-   {
-    "title": "Tirna vzpenjača je na Ljubljanski grad pripeljala že sedemmilijontega potnika",
-    "source": "MojaObčina.si",
-    "date": "2026-04-09T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOT1RCbmliYUowT3J4UWNNMURmck15YlVTdnJFVWE4aVhvT0VHUGxjMHBCVHZkS1l3dTBMTlJ4b1d0OG9FazNkTEVka2FHZWFvd01JMzFEMnNfUVI5UDFwTkNiTHF6OWtDdnlfVjNValBlME5iZXZBTnloZ3hGbkl3c1FzZ2FNWEUzcnpJY09KR1otbndDMVI2VW42LTBHaG5VN2FSdzV2dGZzVjlFUjd0RUJzR0NHek5aaGlZZmQwU1RrSE0?oc=5",
-    "outlets": 2,
     "match": "headline names \"vzpenjac\""
    },
    {
