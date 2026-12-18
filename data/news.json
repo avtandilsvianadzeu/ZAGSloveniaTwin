@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T23:57:55.504Z",
+ "updated": "2026-12-18T00:59:53.986Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -96,14 +96,6 @@
   ],
   "innorenew": [
    {
-    "title": "InnoRenew CoE, UP IAM sodeluje z MAO pri razstavi BIO 29 v Stičišču kultur Libertas",
-    "source": "Primorske novice",
-    "date": "2026-12-16T10:39:10.000Z",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSUpKaUtpSDVRVVMzQ1FRaVBBdk5uOGlrdTN1ZmVQajc5Yk5IRjU4cE9wWmwxTjdQOWxKanFrNG1NWjZhS0Y4M19iODMzaElxeHdNNE10THBlYWdqaEdrdXFhWVByNENhaWg4UURJUEdGQjVjZ3RIM3ZtMXMzeGtoRDM4ZHpHZWlhejNNbWhwV0l1RDhlYkwxVXdaWUhONkZseGNFbkdXakJYeTF0QU1Tc2ZGekVTWHQ1eXZIWk9xcXE0WFlmR3c?oc=5",
-    "outlets": 1,
-    "match": "headline names \"innorenew\""
-   },
-   {
     "title": "InnoRenew CoE, UP IAM izvedel izobraževanje o Novem evropskem Bauhausu v okviru mikrodokazil",
     "source": "Primorske novice",
     "date": "2026-12-15T15:58:43.000Z",
@@ -166,7 +158,7 @@
     "source": "krizisce.si",
     "date": "2026-12-17T15:22:05.000Z",
     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTWpRZHJDOW5LS1R0WlBPdndwdmtQeFBMemRhWDZvY2RJdlNXYTEtVVlPOVg5QlgyUlhydW5YSWtnemNUREJack52LUF4WGN1MGg2UnRaMVVmY3RrNkpmYkRJR3VFWVUxRmFsR3IxYk0wNmtVU3VaWkZlT3JMbWhKREdBb2dtQi0tRFpwaEJEb0pER180ZGJR?oc=5",
-    "outlets": 5,
+    "outlets": 6,
     "match": "headline names \"karavank\""
    },
    {
@@ -194,10 +186,10 @@
     "match": "headline names \"karavansk\""
    },
    {
-    "title": "Predor Karavanke ponovno odprt",
-    "source": "24ur.com",
+    "title": "Predor Karavanke ponovno odprt, na drugih cestah ostaja več težav",
+    "source": "N1 Slovenija",
     "date": "2026-09-12T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZWlENnQxSTh2aDdlYUUyVzRIOENka3I0Z2tVclVJSjEwZjE1MmpRRGdDWVRVVXNlMVBfTlFBX3Q5T0F5dGRnREpERmw2dWlnSmRIT2gwdFpJbXFSWEIxRHlRUEtRQjg1eTgzemFieXZ1WDhHMU5BT3FMS2RqWmVqSmU2dU5kZkU?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRWlWX1hKZURJdThYZE9Rc0cxMU9Md2pic2NWZGlsbFJPS0NrSEdPSnlYbm5TSEZLbU1VWWtsMFEySzVDSnVpWWZwTU05MElQbjJrTG04RWN3T0JBUzdWMjBmbEdoemR3RmlJRG9QajJrVnQ3RnF0TVFjY0NuSllQbURORm9tbWw2OHJIZllmYTVJY25FdU1HWmNWYWFxQk9hYXhnZU1wWXg4aVJvV0RQUFhR?oc=5",
     "outlets": 5,
     "match": "headline names \"karavank\""
    },
@@ -392,14 +384,6 @@
     "source": "Primorske novice",
     "date": "2026-05-01T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNelFxTEJrVkJqNTV4U3VSeGRrR1VQNjhHdXVTUGRmVGNfdGtGWDdzQzBDWkNGUllLMmpYZ3NyU3hsNHVCdjJRVk9WcDJydlZycFJENzBPeFBTSW5oTzBYOHR2WGZJYWpsYU5yUkJ4TXhpNUw2OVJZdmRrYW9ZZVI4LWF1WDdnb2Jt?oc=5",
-    "outlets": 1,
-    "match": "headline names \"markovec\""
-   },
-   {
-    "title": "Predor Markovec ponovno odprt",
-    "source": "OBALAplus",
-    "date": "2026-04-30T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1VVWhOYklWT2dTYVZCdVR0NmhheWlPc1c4R2pLcm1ZMDZsSnh0VHF4a2d3X0hYeEJEQnFxQ2tncnRRQ0tKQUlwRG5zSGpEUzJLcnFwRUJfamg5a0V5QklXMQ?oc=5",
     "outlets": 1,
     "match": "headline names \"markovec\""
    }
