@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T19:16:04.118Z",
+ "updated": "2026-12-18T20:18:18.744Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -164,7 +164,7 @@
    {
     "title": "Predor Karavanke zaprt v obe smeri zaradi tehničnih težav",
     "source": "Dnevnik",
-    "date": "2026-12-03T09:54:33.000Z",
+    "date": "2026-12-03T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLThpQnd6YzYtVEMzaDBqbkVNV1dRQkFQQ3BQTVN4VGdvMk1TWUI5MXRxZWI5RVFHaWxSMW40YXl2WjRJUVF4dmVLTzJETVBfLUdaUnROZTRlbzA2OFpiOENIZWtGa0tMMHFNZjFzSklzdExVd0l4VFRuOWxacnBOdFBRTVdrZE5wODdaSXhXcDhHWUwwRW1QWnFKR0tPRzhoT3VQVXlOczJmQQ?oc=5",
     "outlets": 6,
     "match": "headline names \"karavank\""
@@ -576,14 +576,6 @@
     "match": "headline names \"golte\""
    },
    {
-    "title": "First minute smučanje na Golteh: dopoldne na smučeh, popoldne v savni",
-    "source": "Vandraj",
-    "date": "2026-08-18T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA4VkF5MjNOdjhoNG85X2R1eWpCeWctejlaM2JfS1hiVXdhXzhoSXR4dlFlZlJBTGFYRWNJX2lKVFlhWkNrUnZoRXlkejVvZkZIbEFnZUY0M3R1UHhHVGxJNGM0RGpvSG1HYWFTdGFiMWs2eTlkZXZBQkxYZ0x1ajA?oc=5",
-    "outlets": 1,
-    "match": "headline names \"golte\""
-   },
-   {
     "title": "Smučišče Golte: kljub nižjim cenam vozovnic obiskovalcev toliko kot lani",
     "source": "Dnevnik",
     "date": "2026-03-31T07:00:00.000Z",
@@ -716,7 +708,7 @@
     "source": "Radio Robin",
     "date": "2026-11-21T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeVkwZUtqajRZSHp5cmxCa3ZIMkdKV1ZZWUtRRy1FenVBQkVISVBDZ2xwWkU2Q3hPcDRPZGJTN0dsaFpFYl9yU0xfd213NWVzNjZmcHgydWh4TnNQZWlURkVFTjVfMHFCaTRsV2YtS01PT2VJSWFTTTFwUGRFMHNpcmZzdXFLS00?oc=5",
-    "outlets": 4,
+    "outlets": 5,
     "match": "headline names \"potres\""
    },
    {
