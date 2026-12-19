@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T15:43:42.176Z",
+ "updated": "2026-12-19T16:45:35.350Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -60,14 +60,6 @@
     "match": "headline names \"zavoda za gradbenistvo\""
    },
    {
-    "title": "Dan odprtih vrat ZAG: Požarni laboratorij - dogodki v občini Logatec",
-    "source": "MojaObčina.si",
-    "date": "2026-10-15T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQaWZtTHUtQkdrejVDQmtLWnJFV3FvTExxUW9qdlptTlhjQmw4NUtjUnB2amMyQnpvSVJQNWRHcnlzNE54bm5nSG5jTndEaWdKUXRjeTBSWlNEYk5sZ3ZZNlJJS1VxR3RNNmhXMGt0SjVROU4zR0hhTTdRU0o2U3NuU01naUhhVUt5N19XeE1tUVU?oc=5",
-    "outlets": 1,
-    "match": "headline names \"zag\""
-   },
-   {
     "title": "Zavod za gradbeništvo Slovenije odpira vrata laboratorijev: Kaj vse si boste lahko ogledali?",
     "source": "Večer",
     "date": "2026-10-08T07:00:00.000Z",
@@ -82,6 +74,16 @@
     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZUY0Um43NkF3MUJDNk96bDk0MWZxNkgyekg5ekZ5d0Y3ZDVKalE3MVg1SWJrbW94LUx4V2tLcFl1TUItVS1OMkw4SVZJaUFIVktNaWswVjJmMWtYa0IwTXZDNnBfd0R2TWlhX0xka3MzNnVmTEVtN2NuMURXRzExV3A1UDZROFREeWMyVmwxVmNNR3p5U1IyX3dVaFFTRm5US2NDbVhHQm9PdjhWSkljcWU4dHFGdUFYbVZzSnpIVTlDNzdkdFE4cFR0WEY?oc=5",
     "outlets": 1,
     "match": "headline names \"zavoda za gradbenistvo\""
+   }
+  ],
+  "zag_logatec": [
+   {
+    "title": "Dan odprtih vrat ZAG: Požarni laboratorij - dogodki v občini Logatec",
+    "source": "MojaObčina.si",
+    "date": "2026-10-15T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQaWZtTHUtQkdrejVDQmtLWnJFV3FvTExxUW9qdlptTlhjQmw4NUtjUnB2amMyQnpvSVJQNWRHcnlzNE54bm5nSG5jTndEaWdKUXRjeTBSWlNEYk5sZ3ZZNlJJS1VxR3RNNmhXMGt0SjVROU4zR0hhTTdRU0o2U3NuU01naUhhVUt5N19XeE1tUVU?oc=5",
+    "outlets": 1,
+    "match": "headline names \"pozarn\""
    }
   ],
   "innorenew": [
@@ -208,6 +210,16 @@
     "match": "headline names \"karavank\""
    }
   ],
+  "golovec": [
+   {
+    "title": "Vozniki pozor: Predor Golovec bo zaprt v obe smeri",
+    "source": "Svet24",
+    "date": "2026-04-09T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZlVldlc1cUFsZG9tUDdXb29iZ1hpRUZxLWpVYXpUWW43NFFrdEU3b290YWhiVFNPN253UGg0U190QV9CbTFfajZIaUpIWWc3dDBrdVhkb01qb25yaUxqVDNqR092cUhIRDJXVUJEbC1PcEpkSTJmT2NtODFOWGlZWF95WGtFYUdBZ0d0YVJB?oc=5",
+    "outlets": 1,
+    "match": "headline names \"golovec\""
+   }
+  ],
   "sentvid": [
    {
     "title": "Predor Šentvid bo nocoj zaprt v obe smeri: preverite obvoz",
@@ -322,7 +334,7 @@
    {
     "title": "KAJ SE DOGAJA S PREDOROM MARKOVEC? V ponedeljek sledi nova zapora",
     "source": "Regional Obala",
-    "date": "2026-12-11T08:07:00.000Z",
+    "date": "2026-12-11T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZDJoMG1QLVV6ZFloUkxIdVpoQ0lkX00tVjhmS2hvbmtaQTJvcy1obXNUSjRjcUgzYWdRQ2E0dDVNMHBob2hBZ2ZoZVlGUm96RURVN3RQNGswWDhEdE4xSlJKbnl0YjRZOFp6b3Y1ZlpJR3FWbmhGckEtWjZHenl4MHVYTVlKSnhYYVFNVXNkbG93ZGJ0a3VkQ0NGVTd6WVBFdEE?oc=5",
     "outlets": 1,
     "match": "headline names \"markovec\""
@@ -688,7 +700,7 @@
     "source": "Radio Robin",
     "date": "2026-11-21T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeVkwZUtqajRZSHp5cmxCa3ZIMkdKV1ZZWUtRRy1FenVBQkVISVBDZ2xwWkU2Q3hPcDRPZGJTN0dsaFpFYl9yU0xfd213NWVzNjZmcHgydWh4TnNQZWlURkVFTjVfMHFCaTRsV2YtS01PT2VJSWFTTTFwUGRFMHNpcmZzdXFLS00?oc=5",
-    "outlets": 5,
+    "outlets": 4,
     "match": "headline names \"potres\""
    },
    {
