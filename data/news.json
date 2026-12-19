@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T02:42:04.717Z",
+ "updated": "2026-12-19T03:46:07.307Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -282,11 +282,11 @@
     "match": "headline names \"kastelec\""
    },
    {
-    "title": "Burja znova zaprla predor Kastelec: Vozniki še vedno čakajo na Darsovo trajno rešitev",
-    "source": "Telegraf",
-    "date": "2026-11-29T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWTdyLU9PdUJDOVJxMjBtUTlUUFR2eTBKaHVxTHE1ZWFmWkI5VW10LXV6RFRBRVNHSk1UNTAtQk8za1dzZTFLeTN6WEVTNXZ1N3RjMWg0SXNCUkZhX0toVU9kNF9WamRRM09SUFptaW5SY1p5Nk1zNXJxT0ZOdkZTYzk0WFVybmF2ams4NVRvRko1RzJPRjNoX0FFTjdEb3gySFhhMU1NRlM?oc=5",
-    "outlets": 2,
+    "title": "Zakaj ob burji predor Kastelec zaprejo samo proti Ljubljani?",
+    "source": "OBALAplus",
+    "date": "2026-12-01T10:43:55.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOGV1aXdVN0FqdkN6WmZ0Nm5FOUVWOXFGM1JSNVVnOEM4UkxSWk52cjRXclh6VUcxUEo0dVJJY0toSTROVGUzeDNkbkxoNThEM0VkUHBsSGtCSmo1Z1FXLUVpY2lxckl3WFFDRDBXcXBURXRwSFpETnk0elVWelZzemhyeEVvdlBB?oc=5",
+    "outlets": 3,
     "match": "headline names \"kastelec\""
    },
    {
@@ -832,14 +832,6 @@
     "source": "Dnevnik",
     "date": "2026-03-03T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTDJ4eTh0V1p6bzdBSG0wS2lQdUtVQTF6Ym5oaWpIa3hmcXVtLUxRZHZvRmI2dmk4aGZ3UzA2ejI5V21hNEN0SzR0QjVZWENlc01uMDZHbWxqb3puckNVTWlqZUFaSHphbGQ4YW02Z05ZMDhTYXVLMl9RTExkX1pSUFhZNUdyTVNncGJJQzlkRkhYM1hWdHNEOVRGRzQ?oc=5",
-    "outlets": 1,
-    "match": "headline names \"nuk\""
-   },
-   {
-    "title": "Čitalnice v NUK odprte vse do 22.30",
-    "source": "Ljubljanainfo.com",
-    "date": "2026-01-05T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPR0dORFMwZG01X01xLUlPMWZyU0pLQjM4M19RN0ZLREJycTl2WVNBQ3RIMXh0UkRZSkw3WmdfcFBIbm91M2NIcFZMcm9BR2I1cjZ1MHB6ejNoNGw1M190bHNIazBIaXRmV0d6azFkNHI3NHI3UUxCbHZ5amJmUDNYWXFkN2phOU4zX1E?oc=5",
     "outlets": 1,
     "match": "headline names \"nuk\""
    },
