@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T10:07:29.430Z",
+ "updated": "2026-12-19T11:15:16.827Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -108,7 +108,7 @@
     "source": "Primorske novice",
     "date": "2026-11-07T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxON2JmQTVwM0tUb1R2TG02SjJqOEhKVFRPaGNKNEdjS3B2THV4cDNaaDY2b3FCRTh4LUtCdXUxckRRTmh0YkJlREc3Y2kxMjRiMmtqeVVoVHp6SUljSWVnc0ZlMGROZU5wNzduMTB6UlZkZl9leVFxV0RROFh6S3hsRlJ3Q3ZSYmFQWENXZGhrZ1ZBQWFzWjZ4N3dqMk1VNzlXZFZoRlVDT1lYVHYyN2c?oc=5",
-    "outlets": 1,
+    "outlets": 2,
     "match": "headline names \"innorenew\""
    },
    {
