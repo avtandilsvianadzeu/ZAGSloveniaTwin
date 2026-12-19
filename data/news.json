@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T04:48:02.577Z",
+ "updated": "2026-12-19T05:49:58.113Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -708,7 +708,7 @@
     "source": "Radio Robin",
     "date": "2026-11-21T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeVkwZUtqajRZSHp5cmxCa3ZIMkdKV1ZZWUtRRy1FenVBQkVISVBDZ2xwWkU2Q3hPcDRPZGJTN0dsaFpFYl9yU0xfd213NWVzNjZmcHgydWh4TnNQZWlURkVFTjVfMHFCaTRsV2YtS01PT2VJSWFTTTFwUGRFMHNpcmZzdXFLS00?oc=5",
-    "outlets": 4,
+    "outlets": 5,
     "match": "headline names \"potres\""
    },
    {
@@ -766,7 +766,7 @@
     "source": "Gorenjskainfo.com",
     "date": "2026-11-21T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNak9VSXFTRnEtZTdfLVZLdXBzVVR1MTVQaEhfZVNxUExwY3JPU25MTkx6amViU2pVWUFCWlB1LXZWa2V5RXpVc2IyR1ljOHNyeTRYQWNhV1g1WTNyVFJ6ZW5TbzBET1pfRWNLTEhWVmVWaUtVSllBS1d5VlY3ZmJtRHFlZkptLUR5UjlUU0NNYnd1YXlyVU11amJuOWw0eW4zRG80UnF0QTRoVEEzWVQ2cA?oc=5",
-    "outlets": 7,
+    "outlets": 6,
     "match": "headline names \"potres\""
    },
    {
@@ -832,14 +832,6 @@
     "source": "Dnevnik",
     "date": "2026-03-03T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTDJ4eTh0V1p6bzdBSG0wS2lQdUtVQTF6Ym5oaWpIa3hmcXVtLUxRZHZvRmI2dmk4aGZ3UzA2ejI5V21hNEN0SzR0QjVZWENlc01uMDZHbWxqb3puckNVTWlqZUFaSHphbGQ4YW02Z05ZMDhTYXVLMl9RTExkX1pSUFhZNUdyTVNncGJJQzlkRkhYM1hWdHNEOVRGRzQ?oc=5",
-    "outlets": 1,
-    "match": "headline names \"nuk\""
-   },
-   {
-    "title": "Čitalnice v NUK odprte vse do 22.30",
-    "source": "Ljubljanainfo.com",
-    "date": "2026-01-05T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPR0dORFMwZG01X01xLUlPMWZyU0pLQjM4M19RN0ZLREJycTl2WVNBQ3RIMXh0UkRZSkw3WmdfcFBIbm91M2NIcFZMcm9BR2I1cjZ1MHB6ejNoNGw1M190bHNIazBIaXRmV0d6azFkNHI3NHI3UUxCbHZ5amJmUDNYWXFkN2phOU4zX1E?oc=5",
     "outlets": 1,
     "match": "headline names \"nuk\""
    },
