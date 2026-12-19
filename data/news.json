@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T23:36:21.074Z",
+ "updated": "2026-12-19T00:38:22.130Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -606,7 +606,7 @@
     "source": "RTV SLO",
     "date": "2026-12-15T14:13:35.000Z",
     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPT0Ffa0t6UWJOTVd5T2FQbDVnNnhsMm9lc1F5OEgwWDdhMHR1VG9IeFNXa0tpSEF6SVIyLTJYeWg0bHIzZDFpTlQzUlF0dkp5X3hDXy1hSWZrX3hwLVhMWUQ2bF9WUklUVXVXZGZHSTZ0VEdxRlBOM20zMGdhX0NlUElENFFFT3o0RVZTMG1WUlJveXpNUHpsRk1pWXdETjJwbWQ3aQ?oc=5",
-    "outlets": 1,
+    "outlets": 2,
     "match": "headline names \"kanin\""
    },
    {
@@ -832,6 +832,14 @@
     "source": "Dnevnik",
     "date": "2026-03-03T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTDJ4eTh0V1p6bzdBSG0wS2lQdUtVQTF6Ym5oaWpIa3hmcXVtLUxRZHZvRmI2dmk4aGZ3UzA2ejI5V21hNEN0SzR0QjVZWENlc01uMDZHbWxqb3puckNVTWlqZUFaSHphbGQ4YW02Z05ZMDhTYXVLMl9RTExkX1pSUFhZNUdyTVNncGJJQzlkRkhYM1hWdHNEOVRGRzQ?oc=5",
+    "outlets": 1,
+    "match": "headline names \"nuk\""
+   },
+   {
+    "title": "Čitalnice v NUK odprte vse do 22.30",
+    "source": "Ljubljanainfo.com",
+    "date": "2026-01-05T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPR0dORFMwZG01X01xLUlPMWZyU0pLQjM4M19RN0ZLREJycTl2WVNBQ3RIMXh0UkRZSkw3WmdfcFBIbm91M2NIcFZMcm9BR2I1cjZ1MHB6ejNoNGw1M190bHNIazBIaXRmV0d6azFkNHI3NHI3UUxCbHZ5amJmUDNYWXFkN2phOU4zX1E?oc=5",
     "outlets": 1,
     "match": "headline names \"nuk\""
    },
