@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T15:37:26.630Z",
+ "updated": "2026-12-20T16:39:15.020Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -222,14 +222,6 @@
     "source": "Dnevnik",
     "date": "2026-06-30T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQ3FvclpFSjVOR3hERS03QlpXSDlYYlRkQldJbUJ0Y2dXekpPWGdGNkNLaTdMbklNMERQME9HVDJfQjdta0VqYkFVSjB6VnROdzE3aWdLeHV1eHZEcWZPcURRT2JybUMzSUoxMVgwam9PQ3FXU1hDMjlWWGdqU3QteXhYX2xJeW5zcG9pTlI0ckhZQnk3TTVJZTdtQlVVSHVFNGlFcmZJUGszZnc4ZGRGdVBBaXNhRWJ1aWdKT2xsam5vLXBrOUdUUkMyQlI?oc=5",
-    "outlets": 1,
-    "match": "headline names \"sentvid\""
-   },
-   {
-    "title": "Zapora predora Šentvid zaradi vzdrževalnih del",
-    "source": "Domžalec.si",
-    "date": "2026-02-19T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVzhkRDFGNldfS0pjWkEwbFdaQWh4WmdYSGkwZE5sbUgzYzNWS2s3Nm12UWJ4eEtLeDlXbGxyUUVHdTFPNzB5TzF4Y1FwYlllaWZlMEZVR0dtU0ZmUzdWRS1lQ3ZQdHVHQ2VfYWdKdWZMdk1CVkE5TGJicFliNm1EU1hYTnB6R1pqUGw0Yw?oc=5",
     "outlets": 1,
     "match": "headline names \"sentvid\""
    },
@@ -674,18 +666,10 @@
   ],
   "sz_masts": [
    {
-    "title": "Prihaja nevarna vremenska kombinacija! Ponekod do 25 centimetrov snega, drugod grozi žled",
-    "source": "NaDlani.si",
-    "date": "2026-11-23T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdWxhYWVJdlc5bFNwcGpuWEJlT2pwZmhzRzVxb1pBQ2tLUXplOEtZZGxibjZpeXk5VkVvWGVLOUp0THhwdXpaSGNnSXQwUmpaZEtPSV9EUGt1SFZ2bUowT3NuMVp0bmF2Y0dpQW1tbDhXTWd1aTRucHA1RkdvOE5LT3JqSUQ1aGlWcHJ5TFh4N08yZndSSk4xM21xQWlzaGlFd21pYTM0cGFWUnI3RnVtWWl4T09aS1YtTnc?oc=5",
-    "outlets": 1,
-    "match": "headline names \"zled\""
-   },
-   {
-    "title": "Urgence pokajo po šivih – po snegu prihajata poledica in žled, zdravniki opozarjajo na nevarnost",
+    "title": "Prihajajo prve fotografije iz Pomurja, razmere izjemno nevarne, žled že povzroča težave (FOTO)",
     "source": "NaDlani.si",
     "date": "2026-01-09T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRlhlVnIwSUZuVXR4OG9vVWpFUEszMG4wUzdfaHJ3dnhRQl83OHVhYzNLa19Qako3TG56bWZ1UlNVbUtoZFVUeWRSZ3VMZmJ0dGtqd3duU3VINUJ0V1NPT0FHVmk0cmRpalQzTDNuVjBwUEFkdkxFQXFNRUtOMG1sYWR5U2FZcldlTUdIQ1hCRE1BcTRyMkJjN2hQaXZRWWFrQ3JsSmJZZTJVYkx6N3d4bjY2R3U1aVc4NjhqM2NUSXRIZw?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNWN0YzB4VzltSlMyZlhTZk04SUlWUDZEVEo3TEdDdzVQS0xDSmVmRW05al9EMjE1UTZXaGZBN2lvdkVrOEhCamgyLVU1WkVRS3lMc2NBcmVtaWlEMFlnNXhEbEdUZFVYN214cmFUbUZVNS1HZC1ES2FHWG5FODJaT1NVT2F2TTVvMHhJWVpmWEloSEF2MVJLZkVEQ3Qzc1NXV2JGQTF6Y18wTkl6SmtCWEZCeE1hLU4zbFFzYQ?oc=5",
     "outlets": 1,
     "match": "headline names \"zled\""
    }
@@ -780,7 +764,7 @@
     "source": "Gorenjskainfo.com",
     "date": "2026-11-21T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNak9VSXFTRnEtZTdfLVZLdXBzVVR1MTVQaEhfZVNxUExwY3JPU25MTkx6amViU2pVWUFCWlB1LXZWa2V5RXpVc2IyR1ljOHNyeTRYQWNhV1g1WTNyVFJ6ZW5TbzBET1pfRWNLTEhWVmVWaUtVSllBS1d5VlY3ZmJtRHFlZkptLUR5UjlUU0NNYnd1YXlyVU11amJuOWw0eW4zRG80UnF0QTRoVEEzWVQ2cA?oc=5",
-    "outlets": 7,
+    "outlets": 5,
     "match": "headline names \"potres\""
    },
    {
