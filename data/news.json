@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T08:21:29.974Z",
+ "updated": "2026-12-20T09:23:54.178Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -124,6 +124,16 @@
     "match": "headline names \"innorenew\""
    }
   ],
+  "ulfgg": [
+   {
+    "title": "IZS študentom ljubljanske fakultete za gradbeništvo in geodezijo podelil najvišja priznanja",
+    "source": "Finance.si",
+    "date": "2026-06-17T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxONllRclhtYzJ3RkRYb1FROTNOTmpVVnozSHNTS2VaNWtQdGxCbExkV1RDR2xhTXZlYjdCRUtxRm01aGVOb1NOQ2xDZlg2MXcwVkxobzl6SU9zc3NxZFJudGl1VmVST214SmJFZkxxY3dUUVc0QkxPMUtyNTNkalB6a2RGQUo0YlgyaTRXeVh4UjNfRXNWQzk3TFBGNXdUMmhkZU5VRVhadWxETVZpMU10clV1ZmdKYWRzMHZnNEZ2TUFIQ2thSUMtdVNwTmFHb3hucXZsUUVlSE0?oc=5",
+    "outlets": 1,
+    "match": "headline names \"gradbenistvo in geodezijo\""
+   }
+  ],
   "karavanke_c": [
    {
     "title": "Vožnja skozi predor Karavanke bo dražja: toliko boste plačali po novem ~",
@@ -204,14 +214,6 @@
     "source": "Dnevnik",
     "date": "2026-06-30T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQ3FvclpFSjVOR3hERS03QlpXSDlYYlRkQldJbUJ0Y2dXekpPWGdGNkNLaTdMbklNMERQME9HVDJfQjdta0VqYkFVSjB6VnROdzE3aWdLeHV1eHZEcWZPcURRT2JybUMzSUoxMVgwam9PQ3FXU1hDMjlWWGdqU3QteXhYX2xJeW5zcG9pTlI0ckhZQnk3TTVJZTdtQlVVSHVFNGlFcmZJUGszZnc4ZGRGdVBBaXNhRWJ1aWdKT2xsam5vLXBrOUdUUkMyQlI?oc=5",
-    "outlets": 1,
-    "match": "headline names \"sentvid\""
-   },
-   {
-    "title": "Zapora predora Šentvid zaradi vzdrževalnih del",
-    "source": "Domžalec.si",
-    "date": "2026-02-19T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVzhkRDFGNldfS0pjWkEwbFdaQWh4WmdYSGkwZE5sbUgzYzNWS2s3Nm12UWJ4eEtLeDlXbGxyUUVHdTFPNzB5TzF4Y1FwYlllaWZlMEZVR0dtU0ZmUzdWRS1lQ3ZQdHVHQ2VfYWdKdWZMdk1CVkE5TGJicFliNm1EU1hYTnB6R1pqUGw0Yw?oc=5",
     "outlets": 1,
     "match": "headline names \"sentvid\""
    },
@@ -654,24 +656,6 @@
     "match": "headline names \"livar\""
    }
   ],
-  "sz_masts": [
-   {
-    "title": "Prihaja nevarna vremenska kombinacija! Ponekod do 25 centimetrov snega, drugod grozi žled",
-    "source": "NaDlani.si",
-    "date": "2026-11-23T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdWxhYWVJdlc5bFNwcGpuWEJlT2pwZmhzRzVxb1pBQ2tLUXplOEtZZGxibjZpeXk5VkVvWGVLOUp0THhwdXpaSGNnSXQwUmpaZEtPSV9EUGt1SFZ2bUowT3NuMVp0bmF2Y0dpQW1tbDhXTWd1aTRucHA1RkdvOE5LT3JqSUQ1aGlWcHJ5TFh4N08yZndSSk4xM21xQWlzaGlFd21pYTM0cGFWUnI3RnVtWWl4T09aS1YtTnc?oc=5",
-    "outlets": 1,
-    "match": "headline names \"zled\""
-   },
-   {
-    "title": "Urgence pokajo po šivih – po snegu prihajata poledica in žled, zdravniki opozarjajo na nevarnost",
-    "source": "NaDlani.si",
-    "date": "2026-01-09T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRlhlVnIwSUZuVXR4OG9vVWpFUEszMG4wUzdfaHJ3dnhRQl83OHVhYzNLa19Qako3TG56bWZ1UlNVbUtoZFVUeWRSZ3VMZmJ0dGtqd3duU3VINUJ0V1NPT0FHVmk0cmRpalQzTDNuVjBwUEFkdkxFQXFNRUtOMG1sYWR5U2FZcldlTUdIQ1hCRE1BcTRyMkJjN2hQaXZRWWFrQ3JsSmJZZTJVYkx6N3d4bjY2R3U1aVc4NjhqM2NUSXRIZw?oc=5",
-    "outlets": 1,
-    "match": "headline names \"zled\""
-   }
-  ],
   "ss_kocevje": [
    {
     "title": "Sodišče zavrnilo tožbo ravnatelja Pečana zoper Gimnazijo Kočevje",
@@ -696,15 +680,7 @@
     "source": "Radio Robin",
     "date": "2026-11-21T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeVkwZUtqajRZSHp5cmxCa3ZIMkdKV1ZZWUtRRy1FenVBQkVISVBDZ2xwWkU2Q3hPcDRPZGJTN0dsaFpFYl9yU0xfd213NWVzNjZmcHgydWh4TnNQZWlURkVFTjVfMHFCaTRsV2YtS01PT2VJSWFTTTFwUGRFMHNpcmZzdXFLS00?oc=5",
-    "outlets": 3,
-    "match": "headline names \"potres\""
-   },
-   {
-    "title": "Pri Kobaridu zmeren potresni sunek, čutili so ga tudi v Bovcu in Tolminu",
-    "source": "N1 Slovenija",
-    "date": "2026-08-21T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbW9fMzNXRW5Ea0dBWGhsWDFUdGw2SHFuV0N5ckxGNXROZEozX1M0anIxbWxaaDFkQV8weS1yNEdKUW9uLTF6czdqQnJLUFF6b2lCaUkwT01FTE5qeFY2eXpLYm9YWlZVQTVIU3psdGZhVjZmRHJNM2dnX0JOS1R3d2tLRTBLMjg2QUZN?oc=5",
-    "outlets": 1,
+    "outlets": 5,
     "match": "headline names \"potres\""
    },
    {
@@ -728,7 +704,15 @@
     "source": "24ur.com",
     "date": "2026-07-15T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQlpETnI5ZVhvTm1qYVlta3Z5VDRac2JGNTZQTnhOUHQ2aTJFUEtxRVAzRU9uTkZrODIzVmlha1FPSUpNaEJiandxb2RXLWZTTk5TbXRYZmpNMUh4UVlkQklWMHYwRjlQOGZYd20talpGc2V1MTZGS2V0b0tqeF9QaDIwZWV6UUYzTlE?oc=5",
-    "outlets": 3,
+    "outlets": 2,
+    "match": "headline names \"potres\""
+   },
+   {
+    "title": "Šibek jutranji potres stresel Posočje",
+    "source": "Radio Robin",
+    "date": "2026-07-15T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBEVkYtUG5DVEFYYzFzNGxJdmROV3pEZFN3Ul9DY1lRYTZfeFFXZXdGM0U1QXR2aXd5ellVVXh2aWJjRU9GOUF3Z3JRWE14Tk9qWnZfS1JfSDl1eHNGRTBjRDdId3JJUjJlT1F5Y290R1hYcjJDZ2c?oc=5",
+    "outlets": 1,
     "match": "headline names \"potres\""
    },
    {
@@ -762,14 +746,14 @@
     "source": "Gorenjskainfo.com",
     "date": "2026-11-21T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNak9VSXFTRnEtZTdfLVZLdXBzVVR1MTVQaEhfZVNxUExwY3JPU25MTkx6amViU2pVWUFCWlB1LXZWa2V5RXpVc2IyR1ljOHNyeTRYQWNhV1g1WTNyVFJ6ZW5TbzBET1pfRWNLTEhWVmVWaUtVSllBS1d5VlY3ZmJtRHFlZkptLUR5UjlUU0NNYnd1YXlyVU11amJuOWw0eW4zRG80UnF0QTRoVEEzWVQ2cA?oc=5",
-    "outlets": 6,
+    "outlets": 7,
     "match": "headline names \"potres\""
    },
    {
-    "title": "Potresni sunek presenetil prebivalce",
-    "source": "Dolenjskainfo.com",
+    "title": "Tolmin stresel zmeren potresni sunek",
+    "source": "24ur.com",
     "date": "2026-11-21T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRVdDcDZZMW80bzlJZHV6cktFVjJhSTRjY1RNMDVraERyVWEtdFRScVVtR2pzdGVvTE45dml6dW5GOWRwVmVldmFxQ014aUcwODY5ajIxeElVWEFXQ0F5a0JQTnJwMldsZm4ycENKQ1NrYlhKTUIxV0xLVERyd0MwRlNsRWZEMlZzejhJeHJkTEtsejU1RlduTy1KTXZ6Y1F0a0p0ZTVkc2oySnAwdGFlVw?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZHhZUjBxY2Z3VWE4bERPUHpCaklFYU9vcWVWWjRWU0FxN2UwM2dDNjA2X1ZhRmotNWowYWt0dkstcExZNUNRcGRaRU5XMm15TmFHT3RKR0RzWll6UEFZOFZSWGRDR0RqVzc5TlJMLWFIZE5YVmxxcnBZMzVfMDNwWTR1UExCdw?oc=5",
     "outlets": 2,
     "match": "headline names \"potres\""
    },
