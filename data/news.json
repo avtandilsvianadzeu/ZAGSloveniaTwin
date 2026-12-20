@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T01:03:42.673Z",
+ "updated": "2026-12-20T04:11:38.470Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -10,6 +10,16 @@
     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQYkM3c0V4SkRZQS1RUU54SzF6cEUxcHctSDV2bGtNSmdtcDYxdU9TbFd6Wkh1dFUtR3BxRmE5c3BrSkpUZjJ6ekNFemh5SWZmcVp6bFBoYUZRckhBbUN0QUJveGxGUl9FeGhuak44cHJRbThHZWlTUmgzUmwzVTEwWUJkOS1FMjhYTVdiX1ItcVVobUtJRnFJaThRTXVuLVV1dDZmOGJoT0R3QWdabTFmZVNBYUJQTEI1em1JYS00SlVsUEdqUW1ybzhESS1aRTRreW0yUHBlcTdQOXU2VV9RUA?oc=5",
     "outlets": 1,
     "match": "headline names \"ravbarkomand\""
+   }
+  ],
+  "verd": [
+   {
+    "title": "Manipulator / Neznosen hrup pod viaduktom Verd",
+    "source": "Mladina",
+    "date": "2026-10-21T14:55:39.000Z",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5NRGEyelozdS1Zd085cjdzLWFRaTNjajhwV1N4MExLWEVrcEY3Z3VxeHZncG5hM3BDZ2dtWDAxWkFEY0FEOXRHSFBxN09lb29rSW9FNlE5VkRVSm5ZMGFaYndGblR0RndXd3BFNGg3VQ?oc=5",
+    "outlets": 1,
+    "match": "headline names \"verd\""
    }
   ],
   "strunjan": [
@@ -600,14 +610,6 @@
     "source": "24ur.com",
     "date": "2026-04-23T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE95eUZUbGx1VmppdTRPZ2tpOE1oX0d3enJ2dWMwZnl0MURMcFROclpxd0ZCQmxRb1o5SWU0TWJOX25ETWhXUFBsTDh5Nm10QW9SczZNWDZmbXk1QVdvRnBLcVoyUlZUWXFSb0ZYYjJoOHVMUkhxcnMyVFFMTQ?oc=5",
-    "outlets": 1,
-    "match": "headline names \"kanin\""
-   },
-   {
-    "title": "Nova kaninska žičnica bi imela dva dela, razpis predvidoma kmalu",
-    "source": "Siol.net",
-    "date": "2026-03-04T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWS1uVmJMbWI1WkJVVGlKSzhjX1k5MHNGNm1BZDdYSm1hLWdIN0ZUeF9Ic3dYMkFNdDdyVFRib1AwYzZuM1VkZGRzNzZlaWFGaEduU25zTGNvNkJOY3BLRnR4VWpFYkpZWlVfS1psMUFNQUE5dURJbEF5NmdDbV9HaTJwS1d6YkxFandiMmZjVFE5TE9tOEI1cjgzS3ZzMzZsWjE0d1JTZw?oc=5",
     "outlets": 1,
     "match": "headline names \"kanin\""
    },
