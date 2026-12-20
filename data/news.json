@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T16:41:12.616Z",
+ "updated": "2026-12-20T17:43:59.537Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -211,7 +211,7 @@
   "sentvid": [
    {
     "title": "Predor Šentvid bo nocoj zaprt v obe smeri: preverite obvoz",
-    "source": "Domžalec.si",
+    "source": "domžalec.si",
     "date": "2026-10-08T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSk9DNGY4NHE2RjR2NE50SVVDLS05T0VKUVBSOGpQOHlHSTZkdlV3eGdCMkdlYXphT0R5STlfNUFmWXo1RE84ekh2d3E1b0RiaDg1Mk84bVNwZ3d1NGEyR01TWXo2UHRHLTd4eExRV2VJbHBTZnplSEgxZENNMkxLWWN5VVVYV2xfRTRvWUo1UGVKYk9QUnJ6dWZ0UQ?oc=5",
     "outlets": 1,
@@ -222,6 +222,14 @@
     "source": "Dnevnik",
     "date": "2026-06-30T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQ3FvclpFSjVOR3hERS03QlpXSDlYYlRkQldJbUJ0Y2dXekpPWGdGNkNLaTdMbklNMERQME9HVDJfQjdta0VqYkFVSjB6VnROdzE3aWdLeHV1eHZEcWZPcURRT2JybUMzSUoxMVgwam9PQ3FXU1hDMjlWWGdqU3QteXhYX2xJeW5zcG9pTlI0ckhZQnk3TTVJZTdtQlVVSHVFNGlFcmZJUGszZnc4ZGRGdVBBaXNhRWJ1aWdKT2xsam5vLXBrOUdUUkMyQlI?oc=5",
+    "outlets": 1,
+    "match": "headline names \"sentvid\""
+   },
+   {
+    "title": "Zapora predora Šentvid zaradi vzdrževalnih del",
+    "source": "Domžalec.si",
+    "date": "2026-02-19T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVzhkRDFGNldfS0pjWkEwbFdaQWh4WmdYSGkwZE5sbUgzYzNWS2s3Nm12UWJ4eEtLeDlXbGxyUUVHdTFPNzB5TzF4Y1FwYlllaWZlMEZVR0dtU0ZmUzdWRS1lQ3ZQdHVHQ2VfYWdKdWZMdk1CVkE5TGJicFliNm1EU1hYTnB6R1pqUGw0Yw?oc=5",
     "outlets": 1,
     "match": "headline names \"sentvid\""
    },
@@ -258,7 +266,7 @@
     "source": "OBALAplus",
     "date": "2026-12-01T10:43:55.000Z",
     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOGV1aXdVN0FqdkN6WmZ0Nm5FOUVWOXFGM1JSNVVnOEM4UkxSWk52cjRXclh6VUcxUEo0dVJJY0toSTROVGUzeDNkbkxoNThEM0VkUHBsSGtCSmo1Z1FXLUVpY2lxckl3WFFDRDBXcXBURXRwSFpETnk0elVWelZzemhyeEVvdlBB?oc=5",
-    "outlets": 2,
+    "outlets": 3,
     "match": "headline names \"kastelec\""
    },
    {
@@ -772,7 +780,7 @@
     "source": "Gorenjskainfo.com",
     "date": "2026-11-21T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNak9VSXFTRnEtZTdfLVZLdXBzVVR1MTVQaEhfZVNxUExwY3JPU25MTkx6amViU2pVWUFCWlB1LXZWa2V5RXpVc2IyR1ljOHNyeTRYQWNhV1g1WTNyVFJ6ZW5TbzBET1pfRWNLTEhWVmVWaUtVSllBS1d5VlY3ZmJtRHFlZkptLUR5UjlUU0NNYnd1YXlyVU11amJuOWw0eW4zRG80UnF0QTRoVEEzWVQ2cA?oc=5",
-    "outlets": 5,
+    "outlets": 6,
     "match": "headline names \"potres\""
    },
    {
