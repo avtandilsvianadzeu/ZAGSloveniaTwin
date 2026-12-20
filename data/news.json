@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T20:49:58.514Z",
+ "updated": "2026-12-20T21:51:58.684Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -138,7 +138,7 @@
     "source": "Portal24",
     "date": "2026-12-18T04:49:16.000Z",
     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcUxBMXV6OVdobHBOWEVxcnhSMTB6alNUQWpZbzRmdzdyMVZPWV9ST2M1R3ZpbTlFX3lUTGRnWGxhNGNoaDA5SmpaTW5wbHlUSXNYMXhPazhDM0RlNUNpZjNVQUx4RHNXcWlpYmxGV181YUFMcDlBQXVhNnlDOExIdl9aYW9yd0FqLTFhbWkwUThDS0Nm?oc=5",
-    "outlets": 6,
+    "outlets": 7,
     "match": "headline names \"karavank\""
    },
    {
@@ -201,7 +201,7 @@
   "sentvid": [
    {
     "title": "Predor Šentvid bo nocoj zaprt v obe smeri: preverite obvoz",
-    "source": "domžalec.si",
+    "source": "Domžalec.si",
     "date": "2026-10-08T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSk9DNGY4NHE2RjR2NE50SVVDLS05T0VKUVBSOGpQOHlHSTZkdlV3eGdCMkdlYXphT0R5STlfNUFmWXo1RE84ekh2d3E1b0RiaDg1Mk84bVNwZ3d1NGEyR01TWXo2UHRHLTd4eExRV2VJbHBTZnplSEgxZENNMkxLWWN5VVVYV2xfRTRvWUo1UGVKYk9QUnJ6dWZ0UQ?oc=5",
     "outlets": 1,
@@ -656,23 +656,23 @@
   ],
   "sz_masts": [
    {
-    "title": "Prihaja nevarna vremenska kombinacija! Ponekod do 25 centimetrov snega, drugod grozi žled",
-    "source": "NaDlani.si",
-    "date": "2026-11-23T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdWxhYWVJdlc5bFNwcGpuWEJlT2pwZmhzRzVxb1pBQ2tLUXplOEtZZGxibjZpeXk5VkVvWGVLOUp0THhwdXpaSGNnSXQwUmpaZEtPSV9EUGt1SFZ2bUowT3NuMVp0bmF2Y0dpQW1tbDhXTWd1aTRucHA1RkdvOE5LT3JqSUQ1aGlWcHJ5TFh4N08yZndSSk4xM21xQWlzaGlFd21pYTM0cGFWUnI3RnVtWWl4T09aS1YtTnc?oc=5",
-    "outlets": 1,
-    "match": "headline names \"zled\""
-   },
-   {
-    "title": "Urgence pokajo po šivih – po snegu prihajata poledica in žled, zdravniki opozarjajo na nevarnost",
+    "title": "Prihajajo prve fotografije iz Pomurja, razmere izjemno nevarne, žled že povzroča težave (FOTO)",
     "source": "NaDlani.si",
     "date": "2026-01-09T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRlhlVnIwSUZuVXR4OG9vVWpFUEszMG4wUzdfaHJ3dnhRQl83OHVhYzNLa19Qako3TG56bWZ1UlNVbUtoZFVUeWRSZ3VMZmJ0dGtqd3duU3VINUJ0V1NPT0FHVmk0cmRpalQzTDNuVjBwUEFkdkxFQXFNRUtOMG1sYWR5U2FZcldlTUdIQ1hCRE1BcTRyMkJjN2hQaXZRWWFrQ3JsSmJZZTJVYkx6N3d4bjY2R3U1aVc4NjhqM2NUSXRIZw?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNWN0YzB4VzltSlMyZlhTZk04SUlWUDZEVEo3TEdDdzVQS0xDSmVmRW05al9EMjE1UTZXaGZBN2lvdkVrOEhCamgyLVU1WkVRS3lMc2NBcmVtaWlEMFlnNXhEbEdUZFVYN214cmFUbUZVNS1HZC1ES2FHWG5FODJaT1NVT2F2TTVvMHhJWVpmWEloSEF2MVJLZkVEQ3Qzc1NXV2JGQTF6Y18wTkl6SmtCWEZCeE1hLU4zbFFzYQ?oc=5",
     "outlets": 1,
     "match": "headline names \"zled\""
    }
   ],
   "ss_kocevje": [
+   {
+    "title": "Nekdanji ravnatelj kočevske gimnazije zavrnjen na sodišču",
+    "source": "E-utrip",
+    "date": "2026-04-24T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVGZrYU85N0lZT3Nibk5TRmNUbTllcUxPb09sdnNmZzM2QzB2RDBfbmx1ZloyNklJcU8xTU1CRFYxVENzWjFTeG5Bc0ZmeUIxV2J6d1ZEaC1CdEFDd0U0RURkZ3IxZmhHVHlsaFN0NFlZTVdrMTd2WWV3aGx6ajE3Q19iZw?oc=5",
+    "outlets": 1,
+    "match": "headline names \"gimnazij\""
+   },
    {
     "title": "Sodišče zavrnilo tožbo ravnatelja Pečana zoper Gimnazijo Kočevje",
     "source": "Dnevnik",
