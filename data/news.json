@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T14:47:55.615Z",
+ "updated": "2026-12-21T15:49:45.553Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -332,7 +332,7 @@
    {
     "title": "Zaprta bo cesta skozi predor Markovec",
     "source": "OBALAplus",
-    "date": "2026-12-09T07:13:10.000Z",
+    "date": "2026-12-09T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5zSzBKN1BWV2Q4cmJhblcwVHhSWEJBUVdzUG9qb2xTUTRUeG5vWUgtRWh2WDU0Y2w1eE9xU3FyTmZ2MG5wVFJLZUZ5WFcxX3dmUTdKY1hsOTdJSmdXY3pXVGRfMFBHMVAtZlFv?oc=5",
     "outlets": 2,
     "match": "headline names \"markovec\""
@@ -540,6 +540,14 @@
     "match": "headline names \"cerkn\""
    },
    {
+    "title": "Smučišče Cerkno, radio Veseljak in Čuki vabijo na snežno zabavo leta!",
+    "source": "Veseljak.si",
+    "date": "2026-10-09T04:47:29.000Z",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOX3Q4dDVsRWw2Z3h3Q0xYSm5xU3c3RXRwZ0x6aUVvSHltdzFtOFBIZExSTEVtcVdaMEhiQm05Rmh5S21mX3hpT3A3eTZSNktLc1R5TjRJTkYxN0ZUbFJPS2U5OENVR0lHeHhnN1pvV1FCb0M5VkRSNHU0Nzk2WjhiTVBpUld5UUktR0Z0ekd6YXNKNWhqd2VFZU93TnpjTTM2Yjk3NThETzlFcjVR?oc=5",
+    "outlets": 1,
+    "match": "headline names \"cerkn\""
+   },
+   {
     "title": "Smučišče Cerkno v nedeljo odpira še preostale proge, med novostmi otroški vrtec in sankališče",
     "source": "Radio Robin",
     "date": "2026-01-08T08:00:00.000Z",
@@ -638,14 +646,6 @@
     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1LTVJLU09uUnBhdVhpcU9vSGlKNGprRk9GWHpHb1pSRDZJcUhUdEtDdlRLOXhYTEhFMTBLU0R0bVA4OS1lRll1RUtiLUZ3aW9EQS1Zb1Z0VTMzeXdFZGhGRFdZWTllc0trZlJKVw?oc=5",
     "outlets": 1,
     "match": "headline names \"kanin\""
-   },
-   {
-    "title": "Bo Bojan Križaj vlagal v smučišče Kanin?",
-    "source": "Dnevnik",
-    "date": "2025-12-22T18:01:25.000Z",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcnNpbnh2b2ppWmdLRmZPbkp0T3E3bTNrdGhYYXlmUktLVkE0Q29PbjRaNGRqYmo4VVFTMXJmblJvR1VFUGNwMGh4bEZfcmNlNnJmeEh5S0NhTm9jTjZubF96aFJiZzRfbXR6N0FsN3YySlJaTzMwRl9Qb1lPMW1MM3BxVGVob2FHQklCTjNmQ3M0dw?oc=5",
-    "outlets": 1,
-    "match": "headline names \"kanin\""
    }
   ],
   "livarna_crnomelj": [
@@ -728,6 +728,14 @@
     "match": "headline names \"potres\""
    },
    {
+    "title": "Območje Splita stresel potres",
+    "source": "24ur.com",
+    "date": "2026-08-23T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5Xa2RZZklXdXBSQk1SVWthQzhhZXA1ZlR5bVk4NHZlWm01WDlQNzRNdG9hMXUzRmwyVXJLMmZIekRWd2szdkNfcnpKRE1FWGU1Uy1PLTVQQ25PX0NLOXBrWVZ1UTFETU45NGJtcXZiNmdpNE1xeXRfSg?oc=5",
+    "outlets": 1,
+    "match": "headline names \"potres\""
+   },
+   {
     "title": "Pri Kobaridu zmeren potresni sunek, čutili so ga tudi v Bovcu in Tolminu",
     "source": "N1 Slovenija",
     "date": "2026-08-21T07:00:00.000Z",
@@ -744,19 +752,11 @@
     "match": "headline names \"potres\""
    },
    {
-    "title": "Prizori po potresu v Italiji: Del pobočja se je zrušil na avtomobile",
-    "source": "Svet24",
-    "date": "2026-07-31T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNk1SMS04ckM0V0FPc3FaZFlyNzdkZFpoZ093U0xfaVA5M0I0N2xWQ3B2MjhXM2JTZ2xaQS1ISTd4aDVGTEI2Ti1GZlRLNHhjWWhTbzlROUpxQUN6MmxrTW5hU3RERkplQXA4bVhweEg3WGMtdXBmckliY3FSdk5nRXRoc3RPYko4UG5haC1LbmxPNm5HaXVSMg?oc=5",
-    "outlets": 1,
-    "match": "headline names \"potres\""
-   },
-   {
     "title": "Šibek potresni sunek v bližini Kobarida",
     "source": "24ur.com",
     "date": "2026-07-15T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQlpETnI5ZVhvTm1qYVlta3Z5VDRac2JGNTZQTnhOUHQ2aTJFUEtxRVAzRU9uTkZrODIzVmlha1FPSUpNaEJiandxb2RXLWZTTk5TbXRYZmpNMUh4UVlkQklWMHYwRjlQOGZYd20talpGc2V1MTZGS2V0b0tqeF9QaDIwZWV6UUYzTlE?oc=5",
-    "outlets": 3,
+    "outlets": 2,
     "match": "headline names \"potres\""
    },
    {
