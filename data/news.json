@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T07:54:10.665Z",
+ "updated": "2026-12-21T08:56:06.936Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -524,14 +524,6 @@
     "match": "headline names \"cerkn\""
    },
    {
-    "title": "Smučišče Cerkno, radio Veseljak in Čuki vabijo na snežno zabavo leta!",
-    "source": "Veseljak.si",
-    "date": "2026-10-09T04:47:29.000Z",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOX3Q4dDVsRWw2Z3h3Q0xYSm5xU3c3RXRwZ0x6aUVvSHltdzFtOFBIZExSTEVtcVdaMEhiQm05Rmh5S21mX3hpT3A3eTZSNktLc1R5TjRJTkYxN0ZUbFJPS2U5OENVR0lHeHhnN1pvV1FCb0M5VkRSNHU0Nzk2WjhiTVBpUld5UUktR0Z0ekd6YXNKNWhqd2VFZU93TnpjTTM2Yjk3NThETzlFcjVR?oc=5",
-    "outlets": 1,
-    "match": "headline names \"cerkn\""
-   },
-   {
     "title": "Smučišče Cerkno v nedeljo odpira še preostale proge, med novostmi otroški vrtec in sankališče",
     "source": "Radio Robin",
     "date": "2026-01-08T08:00:00.000Z",
@@ -728,14 +720,6 @@
     "match": "headline names \"potres\""
    },
    {
-    "title": "Pri Kobaridu zmeren potresni sunek, čutili so ga tudi v Bovcu in Tolminu",
-    "source": "N1 Slovenija",
-    "date": "2026-08-21T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbW9fMzNXRW5Ea0dBWGhsWDFUdGw2SHFuV0N5ckxGNXROZEozX1M0anIxbWxaaDFkQV8weS1yNEdKUW9uLTF6czdqQnJLUFF6b2lCaUkwT01FTE5qeFY2eXpLYm9YWlZVQTVIU3psdGZhVjZmRHJNM2dnX0JOS1R3d2tLRTBLMjg2QUZN?oc=5",
-    "outlets": 1,
-    "match": "headline names \"potres\""
-   },
-   {
     "title": "V Sloveniji zaznali potres: ste čutili tresenje tal?",
     "source": "SLO24",
     "date": "2026-08-21T07:00:00.000Z",
@@ -780,6 +764,14 @@
     "source": "Regional Obala",
     "date": "2026-05-10T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMWttajY0QmhPaEk0NV9PNmI3NUxYU0NrY0xTUHNYOHBBanc5TzZYb1dEa1VCUTNmRlM2VzdJM2ZpTnFoc1A1OEFUTHU5QVN2OVo2d24zSlc1RVVNd3M0NlFpeGlWd1FRZTMtZENyNlV6TEhWU20yTkhla0Q4MVNxbktHNG5hbUpiajNrMTd3?oc=5",
+    "outlets": 1,
+    "match": "headline names \"potres\""
+   },
+   {
+    "title": "50. obletnica rušilnega potresa v Posočju in Furlaniji",
+    "source": "MojaObčina.si",
+    "date": "2026-05-07T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdnh2VmpXd0RORGEzSmkxM3RTTF9vTF9tbWtiYms5NV9EUl82NlVLaUZQXzJac3RmVnBsczg5aWFYV0U0RXZkQzRUN3hUT0p5STk3VFpibzhuR3NGb2tqVS12UXRGSUpHWjF0R3NIay1zMWF6X0l6NDVqdF8tV05pd0R4UVZueDZnLWlKZDVRb3JhQlFKTXlXSmIycTVrTlly?oc=5",
     "outlets": 1,
     "match": "headline names \"potres\""
    }
