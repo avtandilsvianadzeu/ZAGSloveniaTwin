@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T16:51:45.041Z",
+ "updated": "2026-12-21T17:53:48.836Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -10,16 +10,6 @@
     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQYkM3c0V4SkRZQS1RUU54SzF6cEUxcHctSDV2bGtNSmdtcDYxdU9TbFd6Wkh1dFUtR3BxRmE5c3BrSkpUZjJ6ekNFemh5SWZmcVp6bFBoYUZRckhBbUN0QUJveGxGUl9FeGhuak44cHJRbThHZWlTUmgzUmwzVTEwWUJkOS1FMjhYTVdiX1ItcVVobUtJRnFJaThRTXVuLVV1dDZmOGJoT0R3QWdabTFmZVNBYUJQTEI1em1JYS00SlVsUEdqUW1ybzhESS1aRTRreW0yUHBlcTdQOXU2VV9RUA?oc=5",
     "outlets": 1,
     "match": "headline names \"ravbarkomand\""
-   }
-  ],
-  "verd": [
-   {
-    "title": "Manipulator / Neznosen hrup pod viaduktom Verd",
-    "source": "Mladina",
-    "date": "2026-10-21T14:55:39.000Z",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5NRGEyelozdS1Zd085cjdzLWFRaTNjajhwV1N4MExLWEVrcEY3Z3VxeHZncG5hM3BDZ2dtWDAxWkFEY0FEOXRHSFBxN09lb29rSW9FNlE5VkRVSm5ZMGFaYndGblR0RndXd3BFNGg3VQ?oc=5",
-    "outlets": 1,
-    "match": "headline names \"verd\""
    }
   ],
   "strunjan": [
@@ -66,14 +56,6 @@
     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMlhiUk5DMU9IdmZzN0s1SFZzOHlYTm5rcHlobGttQ29uMjgzVERyM1VjLUdpTTIwNFQ0dDY3Yk9SeDZNTkNiaGQ5UVh1Uy1CRlk4YTZwdWNCZUJkcmVFWnVSNUlremJxQ2NObDNMbnBtdDF0V0tyeHgyWkZ4MkpiMmlxSExWN3ZLcmw5ZWd5d3Q4dGNnc0RhOU5KRVdDMXRWNTZzcFZDT2huU0xSZXRma2hmcDM?oc=5",
     "outlets": 1,
     "match": "headline names \"zavod za gradbenistvo\""
-   },
-   {
-    "title": "Požarni laboratorij Zavoda za gradbeništvo Slovenije postal raziskovalna postaja Evropske vesoljske agencije",
-    "source": "Nova24TV",
-    "date": "2026-02-26T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZUY0Um43NkF3MUJDNk96bDk0MWZxNkgyekg5ekZ5d0Y3ZDVKalE3MVg1SWJrbW94LUx4V2tLcFl1TUItVS1OMkw4SVZJaUFIVktNaWswVjJmMWtYa0IwTXZDNnBfd0R2TWlhX0xka3MzNnVmTEVtN2NuMURXRzExV3A1UDZROFREeWMyVmwxVmNNR3p5U1IyX3dVaFFTRm5US2NDbVhHQm9PdjhWSkljcWU4dHFGdUFYbVZzSnpIVTlDNzdkdFE4cFR0WEY?oc=5",
-    "outlets": 1,
-    "match": "headline names \"zavoda za gradbenistvo\""
    }
   ],
   "innorenew": [
@@ -150,7 +132,7 @@
     "source": "Portal24",
     "date": "2026-12-18T04:49:16.000Z",
     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcUxBMXV6OVdobHBOWEVxcnhSMTB6alNUQWpZbzRmdzdyMVZPWV9ST2M1R3ZpbTlFX3lUTGRnWGxhNGNoaDA5SmpaTW5wbHlUSXNYMXhPazhDM0RlNUNpZjNVQUx4RHNXcWlpYmxGV181YUFMcDlBQXVhNnlDOExIdl9aYW9yd0FqLTFhbWkwUThDS0Nm?oc=5",
-    "outlets": 7,
+    "outlets": 6,
     "match": "headline names \"karavank\""
    },
    {
@@ -158,7 +140,7 @@
     "source": "Dnevnik",
     "date": "2026-12-03T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLThpQnd6YzYtVEMzaDBqbkVNV1dRQkFQQ3BQTVN4VGdvMk1TWUI5MXRxZWI5RVFHaWxSMW40YXl2WjRJUVF4dmVLTzJETVBfLUdaUnROZTRlbzA2OFpiOENIZWtGa0tMMHFNZjFzSklzdExVd0l4VFRuOWxacnBOdFBRTVdrZE5wODdaSXhXcDhHWUwwRW1QWnFKR0tPRzhoT3VQVXlOczJmQQ?oc=5",
-    "outlets": 5,
+    "outlets": 6,
     "match": "headline names \"karavank\""
    },
    {
@@ -178,10 +160,10 @@
     "match": "headline names \"karavansk\""
    },
    {
-    "title": "Predor Karavanke ponovno odprt, na drugih cestah ostaja več težav",
-    "source": "N1 Slovenija",
+    "title": "Predor Karavanke ponovno odprt",
+    "source": "24ur.com",
     "date": "2026-09-12T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRWlWX1hKZURJdThYZE9Rc0cxMU9Md2pic2NWZGlsbFJPS0NrSEdPSnlYbm5TSEZLbU1VWWtsMFEySzVDSnVpWWZwTU05MElQbjJrTG04RWN3T0JBUzdWMjBmbEdoemR3RmlJRG9QajJrVnQ3RnF0TVFjY0NuSllQbURORm9tbWw2OHJIZllmYTVJY25FdU1HWmNWYWFxQk9hYXhnZU1wWXg4aVJvV0RQUFhR?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZWlENnQxSTh2aDdlYUUyVzRIOENka3I0Z2tVclVJSjEwZjE1MmpRRGdDWVRVVXNlMVBfTlFBX3Q5T0F5dGRnREpERmw2dWlnSmRIT2gwdFpJbXFSWEIxRHlRUEtRQjg1eTgzemFieXZ1WDhHMU5BT3FMS2RqWmVqSmU2dU5kZkU?oc=5",
     "outlets": 5,
     "match": "headline names \"karavank\""
    },
@@ -224,7 +206,7 @@
     "source": "Dnevnik",
     "date": "2026-06-30T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQ3FvclpFSjVOR3hERS03QlpXSDlYYlRkQldJbUJ0Y2dXekpPWGdGNkNLaTdMbklNMERQME9HVDJfQjdta0VqYkFVSjB6VnROdzE3aWdLeHV1eHZEcWZPcURRT2JybUMzSUoxMVgwam9PQ3FXU1hDMjlWWGdqU3QteXhYX2xJeW5zcG9pTlI0ckhZQnk3TTVJZTdtQlVVSHVFNGlFcmZJUGszZnc4ZGRGdVBBaXNhRWJ1aWdKT2xsam5vLXBrOUdUUkMyQlI?oc=5",
-    "outlets": 2,
+    "outlets": 1,
     "match": "headline names \"sentvid\""
    },
    {
@@ -456,6 +438,14 @@
   ],
   "grad_vzpenjaca": [
    {
+    "title": "Grajska vzpenjača pred 20. obletnico prepeljala 7,5 milijona potnikov",
+    "source": "Stadion SI",
+    "date": "2026-12-21T17:06:02.000Z",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZVVDenVScXpSQkVhWkVwY1dpYW8xdEJhM3o3bGFPNGdINGVWeW5QVFR3Zkx5cGNlVThrNEswNWNLSGZXQkNzcEkzUGFyUzRUR2lNU1FseU1CREZfZWhvS0Z3VnozVlprSVNZMzBDNS1YQi1pY3c1SWNyeXRJTjIxYVNGdElKZzdZbmIwdlZ1LW9iYnlzelFTamxFZkR0V2c?oc=5",
+    "outlets": 1,
+    "match": "headline names \"vzpenjac\""
+   },
+   {
     "title": "Tirna vzpenjača na Grad vozi že 20 let",
     "source": "Mestna občina Ljubljana",
     "date": "2026-12-18T11:35:43.000Z",
@@ -659,6 +649,14 @@
    }
   ],
   "sz_masts": [
+   {
+    "title": "Prihaja nevarna vremenska kombinacija! Ponekod do 25 centimetrov snega, drugod grozi žled",
+    "source": "NaDlani.si",
+    "date": "2026-11-23T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdWxhYWVJdlc5bFNwcGpuWEJlT2pwZmhzRzVxb1pBQ2tLUXplOEtZZGxibjZpeXk5VkVvWGVLOUp0THhwdXpaSGNnSXQwUmpaZEtPSV9EUGt1SFZ2bUowT3NuMVp0bmF2Y0dpQW1tbDhXTWd1aTRucHA1RkdvOE5LT3JqSUQ1aGlWcHJ5TFh4N08yZndSSk4xM21xQWlzaGlFd21pYTM0cGFWUnI3RnVtWWl4T09aS1YtTnc?oc=5",
+    "outlets": 1,
+    "match": "headline names \"zled\""
+   },
    {
     "title": "Urgence pokajo po šivih – po snegu prihajata poledica in žled, zdravniki opozarjajo na nevarnost",
     "source": "NaDlani.si",
