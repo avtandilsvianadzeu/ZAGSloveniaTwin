@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T03:44:54.971Z",
+ "updated": "2026-12-21T06:52:18.141Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -10,6 +10,16 @@
     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQYkM3c0V4SkRZQS1RUU54SzF6cEUxcHctSDV2bGtNSmdtcDYxdU9TbFd6Wkh1dFUtR3BxRmE5c3BrSkpUZjJ6ekNFemh5SWZmcVp6bFBoYUZRckhBbUN0QUJveGxGUl9FeGhuak44cHJRbThHZWlTUmgzUmwzVTEwWUJkOS1FMjhYTVdiX1ItcVVobUtJRnFJaThRTXVuLVV1dDZmOGJoT0R3QWdabTFmZVNBYUJQTEI1em1JYS00SlVsUEdqUW1ybzhESS1aRTRreW0yUHBlcTdQOXU2VV9RUA?oc=5",
     "outlets": 1,
     "match": "headline names \"ravbarkomand\""
+   }
+  ],
+  "verd": [
+   {
+    "title": "Manipulator / Neznosen hrup pod viaduktom Verd",
+    "source": "Mladina",
+    "date": "2026-10-21T14:55:39.000Z",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5NRGEyelozdS1Zd085cjdzLWFRaTNjajhwV1N4MExLWEVrcEY3Z3VxeHZncG5hM3BDZ2dtWDAxWkFEY0FEOXRHSFBxN09lb29rSW9FNlE5VkRVSm5ZMGFaYndGblR0RndXd3BFNGg3VQ?oc=5",
+    "outlets": 1,
+    "match": "headline names \"verd\""
    }
   ],
   "strunjan": [
@@ -522,14 +532,6 @@
     "match": "headline names \"cerkn\""
    },
    {
-    "title": "Smučišče Cerkno, radio Veseljak in Čuki vabijo na snežno zabavo leta!",
-    "source": "Veseljak.si",
-    "date": "2026-10-09T04:47:29.000Z",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOX3Q4dDVsRWw2Z3h3Q0xYSm5xU3c3RXRwZ0x6aUVvSHltdzFtOFBIZExSTEVtcVdaMEhiQm05Rmh5S21mX3hpT3A3eTZSNktLc1R5TjRJTkYxN0ZUbFJPS2U5OENVR0lHeHhnN1pvV1FCb0M5VkRSNHU0Nzk2WjhiTVBpUld5UUktR0Z0ekd6YXNKNWhqd2VFZU93TnpjTTM2Yjk3NThETzlFcjVR?oc=5",
-    "outlets": 1,
-    "match": "headline names \"cerkn\""
-   },
-   {
     "title": "Smučišče Cerkno v nedeljo odpira še preostale proge, med novostmi otroški vrtec in sankališče",
     "source": "Radio Robin",
     "date": "2026-01-08T08:00:00.000Z",
@@ -670,14 +672,6 @@
     "source": "NaDlani.si",
     "date": "2026-01-09T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRlhlVnIwSUZuVXR4OG9vVWpFUEszMG4wUzdfaHJ3dnhRQl83OHVhYzNLa19Qako3TG56bWZ1UlNVbUtoZFVUeWRSZ3VMZmJ0dGtqd3duU3VINUJ0V1NPT0FHVmk0cmRpalQzTDNuVjBwUEFkdkxFQXFNRUtOMG1sYWR5U2FZcldlTUdIQ1hCRE1BcTRyMkJjN2hQaXZRWWFrQ3JsSmJZZTJVYkx6N3d4bjY2R3U1aVc4NjhqM2NUSXRIZw?oc=5",
-    "outlets": 1,
-    "match": "headline names \"zled\""
-   },
-   {
-    "title": "Prihajajo prve fotografije iz Pomurja, razmere izjemno nevarne, žled že povzroča težave (FOTO)",
-    "source": "NaDlani.si",
-    "date": "2026-01-09T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNWN0YzB4VzltSlMyZlhTZk04SUlWUDZEVEo3TEdDdzVQS0xDSmVmRW05al9EMjE1UTZXaGZBN2lvdkVrOEhCamgyLVU1WkVRS3lMc2NBcmVtaWlEMFlnNXhEbEdUZFVYN214cmFUbUZVNS1HZC1ES2FHWG5FODJaT1NVT2F2TTVvMHhJWVpmWEloSEF2MVJLZkVEQ3Qzc1NXV2JGQTF6Y18wTkl6SmtCWEZCeE1hLU4zbFFzYQ?oc=5",
     "outlets": 1,
     "match": "headline names \"zled\""
    }
