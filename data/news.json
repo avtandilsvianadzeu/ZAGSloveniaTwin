@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T18:55:38.722Z",
+ "updated": "2026-12-21T19:57:34.391Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -10,6 +10,16 @@
     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQYkM3c0V4SkRZQS1RUU54SzF6cEUxcHctSDV2bGtNSmdtcDYxdU9TbFd6Wkh1dFUtR3BxRmE5c3BrSkpUZjJ6ekNFemh5SWZmcVp6bFBoYUZRckhBbUN0QUJveGxGUl9FeGhuak44cHJRbThHZWlTUmgzUmwzVTEwWUJkOS1FMjhYTVdiX1ItcVVobUtJRnFJaThRTXVuLVV1dDZmOGJoT0R3QWdabTFmZVNBYUJQTEI1em1JYS00SlVsUEdqUW1ybzhESS1aRTRreW0yUHBlcTdQOXU2VV9RUA?oc=5",
     "outlets": 1,
     "match": "headline names \"ravbarkomand\""
+   }
+  ],
+  "verd": [
+   {
+    "title": "Manipulator / Neznosen hrup pod viaduktom Verd",
+    "source": "Mladina",
+    "date": "2026-10-21T14:55:39.000Z",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5NRGEyelozdS1Zd085cjdzLWFRaTNjajhwV1N4MExLWEVrcEY3Z3VxeHZncG5hM3BDZ2dtWDAxWkFEY0FEOXRHSFBxN09lb29rSW9FNlE5VkRVSm5ZMGFaYndGblR0RndXd3BFNGg3VQ?oc=5",
+    "outlets": 1,
+    "match": "headline names \"verd\""
    }
   ],
   "strunjan": [
@@ -88,6 +98,14 @@
     "source": "Primorske novice",
     "date": "2026-09-15T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPalMwRmcwaU5Hdjd3MXM0VUZrTDJDa3dJOXVKRVk5RTJfcjQ5Nmh3dGlKdWtxZElQQkZ5WVhvRVNTTEIzUktUdUh6UXYwRmJna3BUcVYxY0RjaEJqeDNoME1ZdUdQQzktVkpZenpUZmt5TXJ6VG90aGtHUzdyRkFCNm1kQ1NIOTk4MElOQjlTV2QwSEY3My00SldYd2p3NmwxUTdWbU5iTEM?oc=5",
+    "outlets": 1,
+    "match": "headline names \"innorenew\""
+   },
+   {
+    "title": "Raziskava o zaščiti lesa na biološki osnovi raziskovalcev UP IAM, InnoRenew CoE, prejela priznanje Editor’s Choice revije Forests",
+    "source": "Primorske novice",
+    "date": "2026-08-08T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQNXFfVjNyZi14WHV5VGNXOGNPZDUwQTZmbGFPT2FVZnk0Z19KTGdNejRkaVFYWWRnMGhta0tKQlAwZ1loWGlmWHJTX3NOZWxONEpfcm1QNWJCT2haVndZbXMtNFZPSjZYdEN3ZU90aWtpeUFhWEpSR2UwWFkxVG5naWdxdy1jME5mcVlQLTJJcklnX2RVVElqZldUaXl1ODAwQld3bVg4d1N3MFhiQ2FydXFGbVdsQ1VJZC1KUGV3YWVnUDhBTnhNZ0dEXzgzWVBFNjNXZ2hWUGdyT1RzbTl6eWZOVEdXd0ZZNnZ3b285WWtTR010NmZIajB5Qm0tbjlnNUE?oc=5",
     "outlets": 1,
     "match": "headline names \"innorenew\""
    },
