@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T10:37:32.497Z",
+ "updated": "2026-12-21T11:39:23.784Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -659,14 +659,6 @@
    }
   ],
   "sz_masts": [
-   {
-    "title": "Prihaja nevarna vremenska kombinacija! Ponekod do 25 centimetrov snega, drugod grozi žled",
-    "source": "NaDlani.si",
-    "date": "2026-11-23T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdWxhYWVJdlc5bFNwcGpuWEJlT2pwZmhzRzVxb1pBQ2tLUXplOEtZZGxibjZpeXk5VkVvWGVLOUp0THhwdXpaSGNnSXQwUmpaZEtPSV9EUGt1SFZ2bUowT3NuMVp0bmF2Y0dpQW1tbDhXTWd1aTRucHA1RkdvOE5LT3JqSUQ1aGlWcHJ5TFh4N08yZndSSk4xM21xQWlzaGlFd21pYTM0cGFWUnI3RnVtWWl4T09aS1YtTnc?oc=5",
-    "outlets": 1,
-    "match": "headline names \"zled\""
-   },
    {
     "title": "Urgence pokajo po šivih – po snegu prihajata poledica in žled, zdravniki opozarjajo na nevarnost",
     "source": "NaDlani.si",
