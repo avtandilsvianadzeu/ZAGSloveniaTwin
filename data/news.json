@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T15:49:45.553Z",
+ "updated": "2026-12-21T16:51:45.041Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -106,14 +106,6 @@
     "source": "Primorske novice",
     "date": "2026-09-15T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPalMwRmcwaU5Hdjd3MXM0VUZrTDJDa3dJOXVKRVk5RTJfcjQ5Nmh3dGlKdWtxZElQQkZ5WVhvRVNTTEIzUktUdUh6UXYwRmJna3BUcVYxY0RjaEJqeDNoME1ZdUdQQzktVkpZenpUZmt5TXJ6VG90aGtHUzdyRkFCNm1kQ1NIOTk4MElOQjlTV2QwSEY3My00SldYd2p3NmwxUTdWbU5iTEM?oc=5",
-    "outlets": 1,
-    "match": "headline names \"innorenew\""
-   },
-   {
-    "title": "Raziskava o zaščiti lesa na biološki osnovi raziskovalcev UP IAM, InnoRenew CoE, prejela priznanje Editor’s Choice revije Forests",
-    "source": "Primorske novice",
-    "date": "2026-08-08T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQNXFfVjNyZi14WHV5VGNXOGNPZDUwQTZmbGFPT2FVZnk0Z19KTGdNejRkaVFYWWRnMGhta0tKQlAwZ1loWGlmWHJTX3NOZWxONEpfcm1QNWJCT2haVndZbXMtNFZPSjZYdEN3ZU90aWtpeUFhWEpSR2UwWFkxVG5naWdxdy1jME5mcVlQLTJJcklnX2RVVElqZldUaXl1ODAwQld3bVg4d1N3MFhiQ2FydXFGbVdsQ1VJZC1KUGV3YWVnUDhBTnhNZ0dEXzgzWVBFNjNXZ2hWUGdyT1RzbTl6eWZOVEdXd0ZZNnZ3b285WWtTR010NmZIajB5Qm0tbjlnNUE?oc=5",
     "outlets": 1,
     "match": "headline names \"innorenew\""
    },
@@ -232,7 +224,7 @@
     "source": "Dnevnik",
     "date": "2026-06-30T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQ3FvclpFSjVOR3hERS03QlpXSDlYYlRkQldJbUJ0Y2dXekpPWGdGNkNLaTdMbklNMERQME9HVDJfQjdta0VqYkFVSjB6VnROdzE3aWdLeHV1eHZEcWZPcURRT2JybUMzSUoxMVgwam9PQ3FXU1hDMjlWWGdqU3QteXhYX2xJeW5zcG9pTlI0ckhZQnk3TTVJZTdtQlVVSHVFNGlFcmZJUGszZnc4ZGRGdVBBaXNhRWJ1aWdKT2xsam5vLXBrOUdUUkMyQlI?oc=5",
-    "outlets": 1,
+    "outlets": 2,
     "match": "headline names \"sentvid\""
    },
    {
@@ -332,7 +324,7 @@
    {
     "title": "Zaprta bo cesta skozi predor Markovec",
     "source": "OBALAplus",
-    "date": "2026-12-09T08:00:00.000Z",
+    "date": "2026-12-09T07:13:10.000Z",
     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5zSzBKN1BWV2Q4cmJhblcwVHhSWEJBUVdzUG9qb2xTUTRUeG5vWUgtRWh2WDU0Y2w1eE9xU3FyTmZ2MG5wVFJLZUZ5WFcxX3dmUTdKY1hsOTdJSmdXY3pXVGRfMFBHMVAtZlFv?oc=5",
     "outlets": 2,
     "match": "headline names \"markovec\""
@@ -536,14 +528,6 @@
     "source": "www.primorski.eu",
     "date": "2026-10-28T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbUk3bnM3TnNGLWh1Wk9pUGdZQUd3SVU2U0ZfR2lQdXBsVnJ1MDRvSGtzLUtPSGZqTlQ4WUpfQzl0em1oQS1IZG1QMGxqOHdRTWxDTXo0UFBVdkd1V25ZcUJHc1dVT2xrRXh0dHFhT09naVVpWHdPMy12NDBXNzJJYU9tYWFTNEVuTzZEU1doYjRrSDBaOG42b0FKMW9ETHRqUXRvUjdGa254c291?oc=5",
-    "outlets": 1,
-    "match": "headline names \"cerkn\""
-   },
-   {
-    "title": "Smučišče Cerkno, radio Veseljak in Čuki vabijo na snežno zabavo leta!",
-    "source": "Veseljak.si",
-    "date": "2026-10-09T04:47:29.000Z",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOX3Q4dDVsRWw2Z3h3Q0xYSm5xU3c3RXRwZ0x6aUVvSHltdzFtOFBIZExSTEVtcVdaMEhiQm05Rmh5S21mX3hpT3A3eTZSNktLc1R5TjRJTkYxN0ZUbFJPS2U5OENVR0lHeHhnN1pvV1FCb0M5VkRSNHU0Nzk2WjhiTVBpUld5UUktR0Z0ekd6YXNKNWhqd2VFZU93TnpjTTM2Yjk3NThETzlFcjVR?oc=5",
     "outlets": 1,
     "match": "headline names \"cerkn\""
    },
