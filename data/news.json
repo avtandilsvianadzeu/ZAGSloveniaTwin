@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T21:51:58.684Z",
+ "updated": "2026-12-21T03:44:54.971Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -132,6 +132,16 @@
     "match": "headline names \"innorenew\""
    }
   ],
+  "ulfgg": [
+   {
+    "title": "IZS študentom ljubljanske fakultete za gradbeništvo in geodezijo podelil najvišja priznanja",
+    "source": "Finance.si",
+    "date": "2026-06-17T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxONllRclhtYzJ3RkRYb1FROTNOTmpVVnozSHNTS2VaNWtQdGxCbExkV1RDR2xhTXZlYjdCRUtxRm01aGVOb1NOQ2xDZlg2MXcwVkxobzl6SU9zc3NxZFJudGl1VmVST214SmJFZkxxY3dUUVc0QkxPMUtyNTNkalB6a2RGQUo0YlgyaTRXeVh4UjNfRXNWQzk3TFBGNXdUMmhkZU5VRVhadWxETVZpMU10clV1ZmdKYWRzMHZnNEZ2TUFIQ2thSUMtdVNwTmFHb3hucXZsUUVlSE0?oc=5",
+    "outlets": 1,
+    "match": "headline names \"gradbenistvo in geodezijo\""
+   }
+  ],
   "karavanke_c": [
    {
     "title": "Vožnja skozi predor Karavanke bo dražja: toliko boste plačali po novem ~",
@@ -146,7 +156,7 @@
     "source": "Dnevnik",
     "date": "2026-12-03T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLThpQnd6YzYtVEMzaDBqbkVNV1dRQkFQQ3BQTVN4VGdvMk1TWUI5MXRxZWI5RVFHaWxSMW40YXl2WjRJUVF4dmVLTzJETVBfLUdaUnROZTRlbzA2OFpiOENIZWtGa0tMMHFNZjFzSklzdExVd0l4VFRuOWxacnBOdFBRTVdrZE5wODdaSXhXcDhHWUwwRW1QWnFKR0tPRzhoT3VQVXlOczJmQQ?oc=5",
-    "outlets": 6,
+    "outlets": 5,
     "match": "headline names \"karavank\""
    },
    {
@@ -166,10 +176,10 @@
     "match": "headline names \"karavansk\""
    },
    {
-    "title": "Predor Karavanke ponovno odprt",
-    "source": "24ur.com",
+    "title": "Predor Karavanke ponovno odprt, na drugih cestah ostaja več težav",
+    "source": "N1 Slovenija",
     "date": "2026-09-12T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZWlENnQxSTh2aDdlYUUyVzRIOENka3I0Z2tVclVJSjEwZjE1MmpRRGdDWVRVVXNlMVBfTlFBX3Q5T0F5dGRnREpERmw2dWlnSmRIT2gwdFpJbXFSWEIxRHlRUEtRQjg1eTgzemFieXZ1WDhHMU5BT3FMS2RqWmVqSmU2dU5kZkU?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRWlWX1hKZURJdThYZE9Rc0cxMU9Md2pic2NWZGlsbFJPS0NrSEdPSnlYbm5TSEZLbU1VWWtsMFEySzVDSnVpWWZwTU05MElQbjJrTG04RWN3T0JBUzdWMjBmbEdoemR3RmlJRG9QajJrVnQ3RnF0TVFjY0NuSllQbURORm9tbWw2OHJIZllmYTVJY25FdU1HWmNWYWFxQk9hYXhnZU1wWXg4aVJvV0RQUFhR?oc=5",
     "outlets": 5,
     "match": "headline names \"karavank\""
    },
@@ -201,7 +211,7 @@
   "sentvid": [
    {
     "title": "Predor Šentvid bo nocoj zaprt v obe smeri: preverite obvoz",
-    "source": "Domžalec.si",
+    "source": "domžalec.si",
     "date": "2026-10-08T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSk9DNGY4NHE2RjR2NE50SVVDLS05T0VKUVBSOGpQOHlHSTZkdlV3eGdCMkdlYXphT0R5STlfNUFmWXo1RE84ekh2d3E1b0RiaDg1Mk84bVNwZ3d1NGEyR01TWXo2UHRHLTd4eExRV2VJbHBTZnplSEgxZENNMkxLWWN5VVVYV2xfRTRvWUo1UGVKYk9QUnJ6dWZ0UQ?oc=5",
     "outlets": 1,
@@ -618,14 +628,6 @@
     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1LTVJLU09uUnBhdVhpcU9vSGlKNGprRk9GWHpHb1pSRDZJcUhUdEtDdlRLOXhYTEhFMTBLU0R0bVA4OS1lRll1RUtiLUZ3aW9EQS1Zb1Z0VTMzeXdFZGhGRFdZWTllc0trZlJKVw?oc=5",
     "outlets": 1,
     "match": "headline names \"kanin\""
-   },
-   {
-    "title": "Bo Bojan Križaj vlagal v smučišče Kanin?",
-    "source": "Dnevnik",
-    "date": "2025-12-22T18:01:25.000Z",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcnNpbnh2b2ppWmdLRmZPbkp0T3E3bTNrdGhYYXlmUktLVkE0Q29PbjRaNGRqYmo4VVFTMXJmblJvR1VFUGNwMGh4bEZfcmNlNnJmeEh5S0NhTm9jTjZubF96aFJiZzRfbXR6N0FsN3YySlJaTzMwRl9Qb1lPMW1MM3BxVGVob2FHQklCTjNmQ3M0dw?oc=5",
-    "outlets": 1,
-    "match": "headline names \"kanin\""
    }
   ],
   "livarna_crnomelj": [
@@ -655,6 +657,22 @@
    }
   ],
   "sz_masts": [
+   {
+    "title": "Prihaja nevarna vremenska kombinacija! Ponekod do 25 centimetrov snega, drugod grozi žled",
+    "source": "NaDlani.si",
+    "date": "2026-11-23T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdWxhYWVJdlc5bFNwcGpuWEJlT2pwZmhzRzVxb1pBQ2tLUXplOEtZZGxibjZpeXk5VkVvWGVLOUp0THhwdXpaSGNnSXQwUmpaZEtPSV9EUGt1SFZ2bUowT3NuMVp0bmF2Y0dpQW1tbDhXTWd1aTRucHA1RkdvOE5LT3JqSUQ1aGlWcHJ5TFh4N08yZndSSk4xM21xQWlzaGlFd21pYTM0cGFWUnI3RnVtWWl4T09aS1YtTnc?oc=5",
+    "outlets": 1,
+    "match": "headline names \"zled\""
+   },
+   {
+    "title": "Urgence pokajo po šivih – po snegu prihajata poledica in žled, zdravniki opozarjajo na nevarnost",
+    "source": "NaDlani.si",
+    "date": "2026-01-09T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRlhlVnIwSUZuVXR4OG9vVWpFUEszMG4wUzdfaHJ3dnhRQl83OHVhYzNLa19Qako3TG56bWZ1UlNVbUtoZFVUeWRSZ3VMZmJ0dGtqd3duU3VINUJ0V1NPT0FHVmk0cmRpalQzTDNuVjBwUEFkdkxFQXFNRUtOMG1sYWR5U2FZcldlTUdIQ1hCRE1BcTRyMkJjN2hQaXZRWWFrQ3JsSmJZZTJVYkx6N3d4bjY2R3U1aVc4NjhqM2NUSXRIZw?oc=5",
+    "outlets": 1,
+    "match": "headline names \"zled\""
+   },
    {
     "title": "Prihajajo prve fotografije iz Pomurja, razmere izjemno nevarne, žled že povzroča težave (FOTO)",
     "source": "NaDlani.si",
@@ -697,14 +715,6 @@
     "date": "2026-11-21T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeVkwZUtqajRZSHp5cmxCa3ZIMkdKV1ZZWUtRRy1FenVBQkVISVBDZ2xwWkU2Q3hPcDRPZGJTN0dsaFpFYl9yU0xfd213NWVzNjZmcHgydWh4TnNQZWlURkVFTjVfMHFCaTRsV2YtS01PT2VJSWFTTTFwUGRFMHNpcmZzdXFLS00?oc=5",
     "outlets": 3,
-    "match": "headline names \"potres\""
-   },
-   {
-    "title": "Območje Splita stresel potres",
-    "source": "24ur.com",
-    "date": "2026-08-23T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5Xa2RZZklXdXBSQk1SVWthQzhhZXA1ZlR5bVk4NHZlWm01WDlQNzRNdG9hMXUzRmwyVXJLMmZIekRWd2szdkNfcnpKRE1FWGU1Uy1PLTVQQ25PX0NLOXBrWVZ1UTFETU45NGJtcXZiNmdpNE1xeXRfSg?oc=5",
-    "outlets": 1,
     "match": "headline names \"potres\""
    },
    {
@@ -752,6 +762,14 @@
     "source": "Regional Obala",
     "date": "2026-05-10T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMWttajY0QmhPaEk0NV9PNmI3NUxYU0NrY0xTUHNYOHBBanc5TzZYb1dEa1VCUTNmRlM2VzdJM2ZpTnFoc1A1OEFUTHU5QVN2OVo2d24zSlc1RVVNd3M0NlFpeGlWd1FRZTMtZENyNlV6TEhWU20yTkhla0Q4MVNxbktHNG5hbUpiajNrMTd3?oc=5",
+    "outlets": 1,
+    "match": "headline names \"potres\""
+   },
+   {
+    "title": "50. obletnica rušilnega potresa v Posočju in Furlaniji",
+    "source": "MojaObčina.si",
+    "date": "2026-05-07T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdnh2VmpXd0RORGEzSmkxM3RTTF9vTF9tbWtiYms5NV9EUl82NlVLaUZQXzJac3RmVnBsczg5aWFYV0U0RXZkQzRUN3hUT0p5STk3VFpibzhuR3NGb2tqVS12UXRGSUpHWjF0R3NIay1zMWF6X0l6NDVqdF8tV05pd0R4UVZueDZnLWlKZDVRb3JhQlFKTXlXSmIycTVrTlly?oc=5",
     "outlets": 1,
     "match": "headline names \"potres\""
    }
