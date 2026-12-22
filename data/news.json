@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T01:12:21.891Z",
+ "updated": "2026-12-22T02:14:14.393Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -216,7 +216,7 @@
     "source": "Dnevnik",
     "date": "2026-06-30T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQ3FvclpFSjVOR3hERS03QlpXSDlYYlRkQldJbUJ0Y2dXekpPWGdGNkNLaTdMbklNMERQME9HVDJfQjdta0VqYkFVSjB6VnROdzE3aWdLeHV1eHZEcWZPcURRT2JybUMzSUoxMVgwam9PQ3FXU1hDMjlWWGdqU3QteXhYX2xJeW5zcG9pTlI0ckhZQnk3TTVJZTdtQlVVSHVFNGlFcmZJUGszZnc4ZGRGdVBBaXNhRWJ1aWdKT2xsam5vLXBrOUdUUkMyQlI?oc=5",
-    "outlets": 1,
+    "outlets": 2,
     "match": "headline names \"sentvid\""
    },
    {
@@ -690,6 +690,14 @@
     "source": "Dnevnik",
     "date": "2026-04-23T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNjlGakxBTlQxWlRNblU2RVFiTmFyUEI1cFFlMUNjTGVxNEVoV3pWUnVZdWxrWU1IUHM5cVFxQmtZSTNzaGhfSWo1VTVFOWhjR3hKZVYwOUw2dXFWcWh5Rm5KeUlXSmhOMG9yS1VSbno0Wkl5WkRmcTMwaUV4LUJMb0Y2T3hSWDBzdzJEckRwaHJuYVljTXRLV3I2ZkRoVm5iQlNNdjl1NWFUVVpTYjdqLXRjOA?oc=5",
+    "outlets": 1,
+    "match": "headline names \"gimnazij\""
+   },
+   {
+    "title": "»Leta, ki ti dajo zaleta« Gimnazija in srednja šola Kočevje",
+    "source": "E-utrip",
+    "date": "2026-02-03T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSVRXVW1ULVU4SHJPR2tuOWFqV2VWNmpfRWw2Vy1CVGFFRzc0c3YtbTVWcExqWUF4cndPVEdvX0ZaOEprVXN4OU5YN0pXRDJNaG54clM1cTJvcTFmN3puc2R3REtINHZVd3Y4OXlJM3AwNEstS2c3VGtLT3NHRXhza3RR?oc=5",
     "outlets": 1,
     "match": "headline names \"gimnazij\""
    }
