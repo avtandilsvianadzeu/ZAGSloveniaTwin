@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T06:22:02.355Z",
+ "updated": "2026-12-22T06:24:08.933Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -316,7 +316,7 @@
    {
     "title": "Zaprta bo cesta skozi predor Markovec",
     "source": "OBALAplus",
-    "date": "2026-12-09T07:13:10.000Z",
+    "date": "2026-12-09T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5zSzBKN1BWV2Q4cmJhblcwVHhSWEJBUVdzUG9qb2xTUTRUeG5vWUgtRWh2WDU0Y2w1eE9xU3FyTmZ2MG5wVFJLZUZ5WFcxX3dmUTdKY1hsOTdJSmdXY3pXVGRfMFBHMVAtZlFv?oc=5",
     "outlets": 2,
     "match": "headline names \"markovec\""
@@ -704,19 +704,11 @@
     "match": "headline names \"potres\""
    },
    {
-    "title": "Pri Kobaridu zmeren potresni sunek, čutili so ga tudi v Bovcu in Tolminu",
-    "source": "N1 Slovenija",
+    "title": "Goriško streslo še drugič: tokrat precej močneje, potres čutili tudi v Tolminu in Bovcu",
+    "source": "NaDlani.si",
     "date": "2026-08-21T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbW9fMzNXRW5Ea0dBWGhsWDFUdGw2SHFuV0N5ckxGNXROZEozX1M0anIxbWxaaDFkQV8weS1yNEdKUW9uLTF6czdqQnJLUFF6b2lCaUkwT01FTE5qeFY2eXpLYm9YWlZVQTVIU3psdGZhVjZmRHJNM2dnX0JOS1R3d2tLRTBLMjg2QUZN?oc=5",
-    "outlets": 1,
-    "match": "headline names \"potres\""
-   },
-   {
-    "title": "V Sloveniji zaznali potres: ste čutili tresenje tal?",
-    "source": "SLO24",
-    "date": "2026-08-21T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1YVnh4SVB4ZXF2WXI0VllpTng0Y21ZaEtwRnNpM1dDOW5aUzRRY28yWEJXaW1EWGw3elgxQ0lWZU1VWHZpMGh3c2RLVXVha0REdjBfVDNjWF9WRk5saVRBVUFha1B1NzloeDFCUFVIcHdPN1JZc3hN?oc=5",
-    "outlets": 1,
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdVFVZG1QZ1hxWTJVdndneTlNQWF1RnJWVXptYWJkS3BvdGtCS3BWd3NhbE5VNWxYM01mQXZrN1pHN085SF95ZTV2ekNtWEZxSDdkbFNRbUI5T0VWRGJQRzVnYnBCQTg5cExCanFVblBXSmpPTlo4SnFteUxIdE11ektJQTNncGlubjRUVHhIRGVBX0R6WEdPWi05QlhhZW84QW1RcWkzY1lZNlNsTktnN0hfRWlZcFk?oc=5",
+    "outlets": 3,
     "match": "headline names \"potres\""
    },
    {
@@ -756,6 +748,14 @@
     "source": "MojaObčina.si",
     "date": "2026-05-07T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdnh2VmpXd0RORGEzSmkxM3RTTF9vTF9tbWtiYms5NV9EUl82NlVLaUZQXzJac3RmVnBsczg5aWFYV0U0RXZkQzRUN3hUT0p5STk3VFpibzhuR3NGb2tqVS12UXRGSUpHWjF0R3NIay1zMWF6X0l6NDVqdF8tV05pd0R4UVZueDZnLWlKZDVRb3JhQlFKTXlXSmIycTVrTlly?oc=5",
+    "outlets": 1,
+    "match": "headline names \"potres\""
+   },
+   {
+    "title": "50 let pozneje: spomin na potres, ki je pretresel Furlanijo in Posočje",
+    "source": "24ur.com",
+    "date": "2026-05-06T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYkZMaVd1Y2U3T290NThUU1FDc19Vcmw0MjlYNHZuVzBJTllKMG91SHRMR1U0Uy1hVEhoUGZGVWl1TnV5VTczWHdpaVhhaXZxY2JFYURZTkNnWkxkeWk4TU9ma04zV3FkXzRYaE9tWV82TUExSi1uZXN3OGdxMmE4bWlEdEVQZk5FY3BsLXJ6TzRIemFXX294WlNvYWVJNHdrZ3BjTVJhV2hmVjQyTUtjVg?oc=5",
     "outlets": 1,
     "match": "headline names \"potres\""
    }
