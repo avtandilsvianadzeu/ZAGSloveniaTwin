@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T22:01:18.572Z",
+ "updated": "2026-12-22T23:04:03.358Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -244,7 +244,7 @@
     "source": "OBALAplus",
     "date": "2026-12-01T10:43:55.000Z",
     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOGV1aXdVN0FqdkN6WmZ0Nm5FOUVWOXFGM1JSNVVnOEM4UkxSWk52cjRXclh6VUcxUEo0dVJJY0toSTROVGUzeDNkbkxoNThEM0VkUHBsSGtCSmo1Z1FXLUVpY2lxckl3WFFDRDBXcXBURXRwSFpETnk0elVWelZzemhyeEVvdlBB?oc=5",
-    "outlets": 3,
+    "outlets": 2,
     "match": "headline names \"kastelec\""
    },
    {
@@ -642,6 +642,24 @@
     "match": "headline names \"livar\""
    }
   ],
+  "sz_masts": [
+   {
+    "title": "Urgence pokajo po šivih – po snegu prihajata poledica in žled, zdravniki opozarjajo na nevarnost",
+    "source": "NaDlani.si",
+    "date": "2026-01-09T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRlhlVnIwSUZuVXR4OG9vVWpFUEszMG4wUzdfaHJ3dnhRQl83OHVhYzNLa19Qako3TG56bWZ1UlNVbUtoZFVUeWRSZ3VMZmJ0dGtqd3duU3VINUJ0V1NPT0FHVmk0cmRpalQzTDNuVjBwUEFkdkxFQXFNRUtOMG1sYWR5U2FZcldlTUdIQ1hCRE1BcTRyMkJjN2hQaXZRWWFrQ3JsSmJZZTJVYkx6N3d4bjY2R3U1aVc4NjhqM2NUSXRIZw?oc=5",
+    "outlets": 1,
+    "match": "headline names \"zled\""
+   },
+   {
+    "title": "Prihajajo prve fotografije iz Pomurja, razmere izjemno nevarne, žled že povzroča težave (FOTO)",
+    "source": "NaDlani.si",
+    "date": "2026-01-09T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNWN0YzB4VzltSlMyZlhTZk04SUlWUDZEVEo3TEdDdzVQS0xDSmVmRW05al9EMjE1UTZXaGZBN2lvdkVrOEhCamgyLVU1WkVRS3lMc2NBcmVtaWlEMFlnNXhEbEdUZFVYN214cmFUbUZVNS1HZC1ES2FHWG5FODJaT1NVT2F2TTVvMHhJWVpmWEloSEF2MVJLZkVEQ3Qzc1NXV2JGQTF6Y18wTkl6SmtCWEZCeE1hLU4zbFFzYQ?oc=5",
+    "outlets": 1,
+    "match": "headline names \"zled\""
+   }
+  ],
   "ss_kocevje": [
    {
     "title": "Nekdanji ravnatelj kočevske gimnazije zavrnjen na sodišču",
@@ -674,15 +692,15 @@
     "source": "Radio Robin",
     "date": "2026-11-21T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeVkwZUtqajRZSHp5cmxCa3ZIMkdKV1ZZWUtRRy1FenVBQkVISVBDZ2xwWkU2Q3hPcDRPZGJTN0dsaFpFYl9yU0xfd213NWVzNjZmcHgydWh4TnNQZWlURkVFTjVfMHFCaTRsV2YtS01PT2VJSWFTTTFwUGRFMHNpcmZzdXFLS00?oc=5",
-    "outlets": 3,
+    "outlets": 4,
     "match": "headline names \"potres\""
    },
    {
-    "title": "Goriško streslo še drugič: tokrat precej močneje, potres čutili tudi v Tolminu in Bovcu",
-    "source": "NaDlani.si",
+    "title": "V Sloveniji zaznali potres: ste čutili tresenje tal?",
+    "source": "SLO24",
     "date": "2026-08-21T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdVFVZG1QZ1hxWTJVdndneTlNQWF1RnJWVXptYWJkS3BvdGtCS3BWd3NhbE5VNWxYM01mQXZrN1pHN085SF95ZTV2ekNtWEZxSDdkbFNRbUI5T0VWRGJQRzVnYnBCQTg5cExCanFVblBXSmpPTlo4SnFteUxIdE11ektJQTNncGlubjRUVHhIRGVBX0R6WEdPWi05QlhhZW84QW1RcWkzY1lZNlNsTktnN0hfRWlZcFk?oc=5",
-    "outlets": 2,
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1YVnh4SVB4ZXF2WXI0VllpTng0Y21ZaEtwRnNpM1dDOW5aUzRRY28yWEJXaW1EWGw3elgxQ0lWZU1VWHZpMGh3c2RLVXVha0REdjBfVDNjWF9WRk5saVRBVUFha1B1NzloeDFCUFVIcHdPN1JZc3hN?oc=5",
+    "outlets": 1,
     "match": "headline names \"potres\""
    },
    {
