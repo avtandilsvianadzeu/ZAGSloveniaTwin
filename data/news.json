@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T17:50:22.031Z",
+ "updated": "2026-12-23T19:54:13.507Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -464,11 +464,11 @@
     "match": "headline names \"vzpenjac\""
    },
    {
-    "title": "Vzpenjača na Ljubljanski grad od danes ne obratuje",
-    "source": "Ljubljanainfo.com",
-    "date": "2026-03-02T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUDFST2xRMjJic0d0UEE3eEpFaW10d2FFMlJvT0RWVjllOFFoTWtJTnZaMmRZMVJkaXFfdUVxWk91cGg1U3pOTi1PMFQ5eWhSYmFYOWFwT0k3eW1rWWxHS002RElta3BBX1c4QTJoQkI4OFg1ZHRXOVdVaDY5V04yUU1PcWFSN3FFREhpWUFZejVHb3cwa01HVWJTWG1NWUk?oc=5",
-    "outlets": 1,
+    "title": "Vzpenjača na ljubljanski grad začasno ne bo obratovala",
+    "source": "Si21",
+    "date": "2026-04-04T10:49:12.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOa1MxdFZQVlJfajNZZks3eE5zWnc2RGdIY25IRE80T2Y3NEZ4MjAzdEdnYUFkMlBGMWgzMFhXUmFVdEtYdE8yWlMzU1FsUEJBbW96dGwzdXExOUVUSmh2bnVfUE1MTG9TcVY5Snh5SWtMdVNWd0pxLUk1ZjJ1S2FDRDNKaHVGblQtUHpOdDZGcEFiRnBZdWF5bFoySTZFbEd3VVIyQVVGb0pQdGMtaHlJTG45MA?oc=5",
+    "outlets": 2,
     "match": "headline names \"vzpenjac\""
    },
    {
@@ -674,15 +674,15 @@
     "source": "Radio Robin",
     "date": "2026-11-21T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeVkwZUtqajRZSHp5cmxCa3ZIMkdKV1ZZWUtRRy1FenVBQkVISVBDZ2xwWkU2Q3hPcDRPZGJTN0dsaFpFYl9yU0xfd213NWVzNjZmcHgydWh4TnNQZWlURkVFTjVfMHFCaTRsV2YtS01PT2VJSWFTTTFwUGRFMHNpcmZzdXFLS00?oc=5",
-    "outlets": 4,
+    "outlets": 3,
     "match": "headline names \"potres\""
    },
    {
-    "title": "V Sloveniji zaznali potres: ste čutili tresenje tal?",
-    "source": "SLO24",
+    "title": "Pri Kobaridu zmeren potresni sunek, čutili so ga tudi v Bovcu in Tolminu",
+    "source": "N1 Slovenija",
     "date": "2026-08-21T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1YVnh4SVB4ZXF2WXI0VllpTng0Y21ZaEtwRnNpM1dDOW5aUzRRY28yWEJXaW1EWGw3elgxQ0lWZU1VWHZpMGh3c2RLVXVha0REdjBfVDNjWF9WRk5saVRBVUFha1B1NzloeDFCUFVIcHdPN1JZc3hN?oc=5",
-    "outlets": 1,
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbW9fMzNXRW5Ea0dBWGhsWDFUdGw2SHFuV0N5ckxGNXROZEozX1M0anIxbWxaaDFkQV8weS1yNEdKUW9uLTF6czdqQnJLUFF6b2lCaUkwT01FTE5qeFY2eXpLYm9YWlZVQTVIU3psdGZhVjZmRHJNM2dnX0JOS1R3d2tLRTBLMjg2QUZN?oc=5",
+    "outlets": 3,
     "match": "headline names \"potres\""
    },
    {
