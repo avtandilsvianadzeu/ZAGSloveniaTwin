@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T19:54:13.507Z",
+ "updated": "2026-12-23T21:56:35.600Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -608,6 +608,14 @@
     "match": "headline names \"kanin\""
    },
    {
+    "title": "Slovensko stran smučišča Kanin-Sella Nevea čaka svetlejša prihodnost",
+    "source": "RTV SLO",
+    "date": "2026-03-03T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWlBWREFkbjNaMHpQRk9ZX2JWbUhIUHk5cElnM1IyWWx1WXdKaHZZeEdkNExYTE5XejZURHljMy1MUUZCcXdBWGFnYVVGNllFLTU2d3YyYUV1ZUJHLV9OeENfNGhoemthd2JKR3RVRGhnZklGeWQ5eUtwX0p2TTBldU81MVhCUTJsb24zVmZFUWZXSWk4RFNtNUF1R1U4aU1XVk91TGVnb1RMbWVuM045MFE2eldiRGlGd0h1RllyNXYxT3Nq?oc=5",
+    "outlets": 1,
+    "match": "headline names \"kanin\""
+   },
+   {
     "title": "Na mizi nove rešitve za smučišče Kanin",
     "source": "OBALAplus",
     "date": "2026-02-26T08:00:00.000Z",
@@ -643,14 +651,6 @@
    }
   ],
   "ss_kocevje": [
-   {
-    "title": "Nekdanji ravnatelj kočevske gimnazije zavrnjen na sodišču",
-    "source": "E-utrip",
-    "date": "2026-04-24T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVGZrYU85N0lZT3Nibk5TRmNUbTllcUxPb09sdnNmZzM2QzB2RDBfbmx1ZloyNklJcU8xTU1CRFYxVENzWjFTeG5Bc0ZmeUIxV2J6d1ZEaC1CdEFDd0U0RURkZ3IxZmhHVHlsaFN0NFlZTVdrMTd2WWV3aGx6ajE3Q19iZw?oc=5",
-    "outlets": 1,
-    "match": "headline names \"gimnazij\""
-   },
    {
     "title": "Sodišče zavrnilo tožbo ravnatelja Pečana zoper Gimnazijo Kočevje",
     "source": "Dnevnik",
