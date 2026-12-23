@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T07:48:56.109Z",
+ "updated": "2026-12-23T08:56:59.630Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -130,11 +130,11 @@
   ],
   "karavanke_c": [
    {
-    "title": "Z novim letom višja cestnina za predor Karavanke",
-    "source": "24ur.com",
-    "date": "2026-12-17T13:58:10.000Z",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQd3hXTE1MSUw3NFdyNmQ5RDByaUY4cW1rMEsyWUFERTUxOS1RUjR2ektIbUxpYUFmWS1RX0YwbWc1V0dSQnhDUXM5Rmd4NldEcG01czhQbGJvdGhGV2dQdHRuM195QnJVUEgwRmt4bV92NlRaQS1Fem5nb182SFUtRUFteU00TDVpZkJrNkFKWDJYbjFDRFE?oc=5",
-    "outlets": 5,
+    "title": "Vožnja skozi predor Karavanke bo dražja: toliko boste plačali po novem ~",
+    "source": "Portal24",
+    "date": "2026-12-18T04:49:16.000Z",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcUxBMXV6OVdobHBOWEVxcnhSMTB6alNUQWpZbzRmdzdyMVZPWV9ST2M1R3ZpbTlFX3lUTGRnWGxhNGNoaDA5SmpaTW5wbHlUSXNYMXhPazhDM0RlNUNpZjNVQUx4RHNXcWlpYmxGV181YUFMcDlBQXVhNnlDOExIdl9aYW9yd0FqLTFhbWkwUThDS0Nm?oc=5",
+    "outlets": 6,
     "match": "headline names \"karavank\""
    },
    {
@@ -166,7 +166,7 @@
     "source": "24ur.com",
     "date": "2026-09-12T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZWlENnQxSTh2aDdlYUUyVzRIOENka3I0Z2tVclVJSjEwZjE1MmpRRGdDWVRVVXNlMVBfTlFBX3Q5T0F5dGRnREpERmw2dWlnSmRIT2gwdFpJbXFSWEIxRHlRUEtRQjg1eTgzemFieXZ1WDhHMU5BT3FMS2RqWmVqSmU2dU5kZkU?oc=5",
-    "outlets": 4,
+    "outlets": 5,
     "match": "headline names \"karavank\""
    },
    {
@@ -174,7 +174,7 @@
     "source": "Delo.si",
     "date": "2026-08-15T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdURWdFlIRXZfMGlZSFM1cjVMWmZUVjR4WklsXzVScG04ZzN0N1FCaktWLVBrckNkSFRwajAxVm1KNkEzMllDeXRkT3QyRl85eHpXN1hnY2wtOHcyUmV2YklxT3dVbGZDTTZ0S0h2YmJyLTlZWjBkTlV5cm9CRmZoOEFxTQ?oc=5",
-    "outlets": 1,
+    "outlets": 2,
     "match": "headline names \"karavank\""
    },
    {
@@ -244,7 +244,7 @@
     "source": "OBALAplus",
     "date": "2026-12-01T10:43:55.000Z",
     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOGV1aXdVN0FqdkN6WmZ0Nm5FOUVWOXFGM1JSNVVnOEM4UkxSWk52cjRXclh6VUcxUEo0dVJJY0toSTROVGUzeDNkbkxoNThEM0VkUHBsSGtCSmo1Z1FXLUVpY2lxckl3WFFDRDBXcXBURXRwSFpETnk0elVWelZzemhyeEVvdlBB?oc=5",
-    "outlets": 2,
+    "outlets": 3,
     "match": "headline names \"kastelec\""
    },
    {
@@ -406,6 +406,14 @@
     "source": "nas-stik.si",
     "date": "2026-08-31T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5zbFYyeDJRbU9XQnpnRnpDZllTTjRQMmpzNnhaMVFyYnhBN2puSHAteGl0QVpUMTJ3MHlQUmhFTFk0U0NEYk1nRzB3a2MwamRyUVBXVHg5S1VWVl8y?oc=5",
+    "outlets": 1,
+    "match": "headline names \"avce\""
+   },
+   {
+    "title": "Podpisana pogodba za drugi remont ČHE Avče",
+    "source": "nas-stik.si",
+    "date": "2026-01-22T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOa19CMDNLVVNyMU4zeXpOZkFiWFZfU282VzczYTY2eWxOWUJXa2RIMjFybDl5a0hGMUNrUE1kX2ZIQWxrVlJBOUs4T1FOd0U4M1J5bUt4ck5JUkFPTG9mN3JUVWR1bVNjX3ZHUm5NYUlhbF90OFhIUUNiSjA4SWhTejluMkRNUUg3bTYyWUxidHNoS1FXMktF?oc=5",
     "outlets": 1,
     "match": "headline names \"avce\""
    }
@@ -806,14 +814,6 @@
     "source": "Student.si",
     "date": "2025-12-30T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQY2dpVmJwMEVaM2lLdy10SXNEVzRCVTlhSXBUaVp3MTdqbTlOa09JM053REJsT0JJbDktaDd2OE91SzZ2c2kwY2ItVFpIUmJ3a2tNMTVfWjFYN280Tm1XZGZPbUFZOVNzVXkwelpPTHhsVXBUWmtHMXd1QzRhb2p2U3JvenNOa1RuWUhwb1d5VHVkYzVuMThUa1Vtc0pNT2U5VW14ZTE5MEE0UQ?oc=5",
-    "outlets": 1,
-    "match": "headline names \"nuk\""
-   },
-   {
-    "title": "Zaščita Plečnikove mojstrovine: zakaj je obnova fasade NUK poseben izziv?",
-    "source": "Dnevnik",
-    "date": "2025-12-23T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUVhrUDlUeXI3ejBnbmZKZkhPZWRLY1pIdGZvVG5ycUFaNmxqVmk5NE5kRnVfOFFwaGM1aXk1R2R2d0hzajluX2NRMkFNUmF5anNKajVId09ZTVFpMExSQmtaVkdvNGxjcFpJbi1DSGpIWTlQZFg0S19NYW5mYUEyeVpBUkhEODZlZFowYjJBcw?oc=5",
     "outlets": 1,
     "match": "headline names \"nuk\""
    }
