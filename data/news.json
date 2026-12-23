@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T14:42:14.095Z",
+ "updated": "2026-12-23T14:44:13.408Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -130,11 +130,11 @@
   ],
   "karavanke_c": [
    {
-    "title": "Z novim letom višja cestnina za predor Karavanke",
-    "source": "24ur.com",
-    "date": "2026-12-17T13:58:10.000Z",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQd3hXTE1MSUw3NFdyNmQ5RDByaUY4cW1rMEsyWUFERTUxOS1RUjR2ektIbUxpYUFmWS1RX0YwbWc1V0dSQnhDUXM5Rmd4NldEcG01czhQbGJvdGhGV2dQdHRuM195QnJVUEgwRmt4bV92NlRaQS1Fem5nb182SFUtRUFteU00TDVpZkJrNkFKWDJYbjFDRFE?oc=5",
-    "outlets": 5,
+    "title": "Vožnja skozi predor Karavanke bo dražja: toliko boste plačali po novem ~",
+    "source": "Portal24",
+    "date": "2026-12-18T04:49:16.000Z",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcUxBMXV6OVdobHBOWEVxcnhSMTB6alNUQWpZbzRmdzdyMVZPWV9ST2M1R3ZpbTlFX3lUTGRnWGxhNGNoaDA5SmpaTW5wbHlUSXNYMXhPazhDM0RlNUNpZjNVQUx4RHNXcWlpYmxGV181YUFMcDlBQXVhNnlDOExIdl9aYW9yd0FqLTFhbWkwUThDS0Nm?oc=5",
+    "outlets": 6,
     "match": "headline names \"karavank\""
    },
    {
@@ -678,11 +678,19 @@
     "match": "headline names \"potres\""
    },
    {
-    "title": "Goriško streslo še drugič: tokrat precej močneje, potres čutili tudi v Tolminu in Bovcu",
-    "source": "NaDlani.si",
+    "title": "Pri Kobaridu zmeren potresni sunek, čutili so ga tudi v Bovcu in Tolminu",
+    "source": "N1 Slovenija",
     "date": "2026-08-21T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdVFVZG1QZ1hxWTJVdndneTlNQWF1RnJWVXptYWJkS3BvdGtCS3BWd3NhbE5VNWxYM01mQXZrN1pHN085SF95ZTV2ekNtWEZxSDdkbFNRbUI5T0VWRGJQRzVnYnBCQTg5cExCanFVblBXSmpPTlo4SnFteUxIdE11ektJQTNncGlubjRUVHhIRGVBX0R6WEdPWi05QlhhZW84QW1RcWkzY1lZNlNsTktnN0hfRWlZcFk?oc=5",
-    "outlets": 3,
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbW9fMzNXRW5Ea0dBWGhsWDFUdGw2SHFuV0N5ckxGNXROZEozX1M0anIxbWxaaDFkQV8weS1yNEdKUW9uLTF6czdqQnJLUFF6b2lCaUkwT01FTE5qeFY2eXpLYm9YWlZVQTVIU3psdGZhVjZmRHJNM2dnX0JOS1R3d2tLRTBLMjg2QUZN?oc=5",
+    "outlets": 2,
+    "match": "headline names \"potres\""
+   },
+   {
+    "title": "V Sloveniji zaznali potres: ste čutili tresenje tal?",
+    "source": "SLO24",
+    "date": "2026-08-21T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1YVnh4SVB4ZXF2WXI0VllpTng0Y21ZaEtwRnNpM1dDOW5aUzRRY28yWEJXaW1EWGw3elgxQ0lWZU1VWHZpMGh3c2RLVXVha0REdjBfVDNjWF9WRk5saVRBVUFha1B1NzloeDFCUFVIcHdPN1JZc3hN?oc=5",
+    "outlets": 1,
     "match": "headline names \"potres\""
    },
    {
