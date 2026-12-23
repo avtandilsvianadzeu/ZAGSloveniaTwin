@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T16:48:27.647Z",
+ "updated": "2026-12-23T17:50:22.031Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -130,11 +130,11 @@
   ],
   "karavanke_c": [
    {
-    "title": "Vožnja skozi predor Karavanke bo dražja: toliko boste plačali po novem ~",
-    "source": "Portal24",
-    "date": "2026-12-18T04:49:16.000Z",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcUxBMXV6OVdobHBOWEVxcnhSMTB6alNUQWpZbzRmdzdyMVZPWV9ST2M1R3ZpbTlFX3lUTGRnWGxhNGNoaDA5SmpaTW5wbHlUSXNYMXhPazhDM0RlNUNpZjNVQUx4RHNXcWlpYmxGV181YUFMcDlBQXVhNnlDOExIdl9aYW9yd0FqLTFhbWkwUThDS0Nm?oc=5",
-    "outlets": 6,
+    "title": "Z novim letom višja cestnina za predor Karavanke",
+    "source": "24ur.com",
+    "date": "2026-12-17T13:58:10.000Z",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQd3hXTE1MSUw3NFdyNmQ5RDByaUY4cW1rMEsyWUFERTUxOS1RUjR2ektIbUxpYUFmWS1RX0YwbWc1V0dSQnhDUXM5Rmd4NldEcG01czhQbGJvdGhGV2dQdHRuM195QnJVUEgwRmt4bV92NlRaQS1Fem5nb182SFUtRUFteU00TDVpZkJrNkFKWDJYbjFDRFE?oc=5",
+    "outlets": 5,
     "match": "headline names \"karavank\""
    },
    {
@@ -166,7 +166,7 @@
     "source": "24ur.com",
     "date": "2026-09-12T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZWlENnQxSTh2aDdlYUUyVzRIOENka3I0Z2tVclVJSjEwZjE1MmpRRGdDWVRVVXNlMVBfTlFBX3Q5T0F5dGRnREpERmw2dWlnSmRIT2gwdFpJbXFSWEIxRHlRUEtRQjg1eTgzemFieXZ1WDhHMU5BT3FMS2RqWmVqSmU2dU5kZkU?oc=5",
-    "outlets": 5,
+    "outlets": 4,
     "match": "headline names \"karavank\""
    },
    {
@@ -174,7 +174,7 @@
     "source": "Delo.si",
     "date": "2026-08-15T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdURWdFlIRXZfMGlZSFM1cjVMWmZUVjR4WklsXzVScG04ZzN0N1FCaktWLVBrckNkSFRwajAxVm1KNkEzMllDeXRkT3QyRl85eHpXN1hnY2wtOHcyUmV2YklxT3dVbGZDTTZ0S0h2YmJyLTlZWjBkTlV5cm9CRmZoOEFxTQ?oc=5",
-    "outlets": 2,
+    "outlets": 1,
     "match": "headline names \"karavank\""
    },
    {
@@ -674,15 +674,15 @@
     "source": "Radio Robin",
     "date": "2026-11-21T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeVkwZUtqajRZSHp5cmxCa3ZIMkdKV1ZZWUtRRy1FenVBQkVISVBDZ2xwWkU2Q3hPcDRPZGJTN0dsaFpFYl9yU0xfd213NWVzNjZmcHgydWh4TnNQZWlURkVFTjVfMHFCaTRsV2YtS01PT2VJSWFTTTFwUGRFMHNpcmZzdXFLS00?oc=5",
-    "outlets": 3,
+    "outlets": 4,
     "match": "headline names \"potres\""
    },
    {
-    "title": "Pri Kobaridu zmeren potresni sunek, čutili so ga tudi v Bovcu in Tolminu",
-    "source": "N1 Slovenija",
+    "title": "V Sloveniji zaznali potres: ste čutili tresenje tal?",
+    "source": "SLO24",
     "date": "2026-08-21T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbW9fMzNXRW5Ea0dBWGhsWDFUdGw2SHFuV0N5ckxGNXROZEozX1M0anIxbWxaaDFkQV8weS1yNEdKUW9uLTF6czdqQnJLUFF6b2lCaUkwT01FTE5qeFY2eXpLYm9YWlZVQTVIU3psdGZhVjZmRHJNM2dnX0JOS1R3d2tLRTBLMjg2QUZN?oc=5",
-    "outlets": 3,
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1YVnh4SVB4ZXF2WXI0VllpTng0Y21ZaEtwRnNpM1dDOW5aUzRRY28yWEJXaW1EWGw3elgxQ0lWZU1VWHZpMGh3c2RLVXVha0REdjBfVDNjWF9WRk5saVRBVUFha1B1NzloeDFCUFVIcHdPN1JZc3hN?oc=5",
+    "outlets": 1,
     "match": "headline names \"potres\""
    },
    {
