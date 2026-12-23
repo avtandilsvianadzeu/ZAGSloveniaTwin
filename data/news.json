@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T09:01:38.161Z",
+ "updated": "2026-12-23T10:09:35.067Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -130,11 +130,11 @@
   ],
   "karavanke_c": [
    {
-    "title": "Vožnja skozi predor Karavanke bo dražja: toliko boste plačali po novem ~",
-    "source": "Portal24",
-    "date": "2026-12-18T04:49:16.000Z",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcUxBMXV6OVdobHBOWEVxcnhSMTB6alNUQWpZbzRmdzdyMVZPWV9ST2M1R3ZpbTlFX3lUTGRnWGxhNGNoaDA5SmpaTW5wbHlUSXNYMXhPazhDM0RlNUNpZjNVQUx4RHNXcWlpYmxGV181YUFMcDlBQXVhNnlDOExIdl9aYW9yd0FqLTFhbWkwUThDS0Nm?oc=5",
-    "outlets": 6,
+    "title": "Z novim letom višja cestnina za predor Karavanke",
+    "source": "24ur.com",
+    "date": "2026-12-17T13:58:10.000Z",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQd3hXTE1MSUw3NFdyNmQ5RDByaUY4cW1rMEsyWUFERTUxOS1RUjR2ektIbUxpYUFmWS1RX0YwbWc1V0dSQnhDUXM5Rmd4NldEcG01czhQbGJvdGhGV2dQdHRuM195QnJVUEgwRmt4bV92NlRaQS1Fem5nb182SFUtRUFteU00TDVpZkJrNkFKWDJYbjFDRFE?oc=5",
+    "outlets": 5,
     "match": "headline names \"karavank\""
    },
    {
@@ -432,18 +432,18 @@
   ],
   "grad_vzpenjaca": [
    {
-    "title": "Tirna vzpenjača na Grad vozi že 20 let",
-    "source": "MojaObčina.si",
-    "date": "2026-12-22T11:36:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQOTJpMW5ZT0tURG9nVW8wQkJ0WWtNMEJzeVFpMElxQ0dVNzFRXzJXSVNFYUVhWTFXWjhLQnhESmo1TkxwcGVLNF94bjVjUUxRcUg4dEVMa3BWdEZBUkJUdEdpR0dfbVBXdVRjcU1MbmNtMjBKRkViRFE1ekg5LU5FWUtQeUdUR0haWThHZG1vSQ?oc=5",
-    "outlets": 1,
-    "match": "headline names \"vzpenjac\""
-   },
-   {
     "title": "Grajska vzpenjača pred 20. obletnico prepeljala 7,5 milijona potnikov",
     "source": "Stadion SI",
     "date": "2026-12-21T17:06:02.000Z",
     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZVVDenVScXpSQkVhWkVwY1dpYW8xdEJhM3o3bGFPNGdINGVWeW5QVFR3Zkx5cGNlVThrNEswNWNLSGZXQkNzcEkzUGFyUzRUR2lNU1FseU1CREZfZWhvS0Z3VnozVlprSVNZMzBDNS1YQi1pY3c1SWNyeXRJTjIxYVNGdElKZzdZbmIwdlZ1LW9iYnlzelFTamxFZkR0V2c?oc=5",
+    "outlets": 1,
+    "match": "headline names \"vzpenjac\""
+   },
+   {
+    "title": "Tirna vzpenjača na Grad vozi že 20 let",
+    "source": "Mestna občina Ljubljana",
+    "date": "2026-12-18T11:35:43.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNW9Wa0JxaDVMUmdLZ3Y5N3VSajVoVU9Lbkx4QjNmeXVocVctdjdiOTNQQVpFYXFhMWhfSEpZWEt1MEdHZDVPeXBPUG1WdzRGSEYxd0Vtcmd0RVMwRng4X1pnUThzb0g1ZWNNRUpib0YxajRyWHhVNm4tR1dBNDRfN0F2dDFZcV8xaWc?oc=5",
     "outlets": 1,
     "match": "headline names \"vzpenjac\""
    },
@@ -464,11 +464,11 @@
     "match": "headline names \"vzpenjac\""
    },
    {
-    "title": "Vzpenjača na Ljubljanski grad od danes ne obratuje",
-    "source": "Ljubljanainfo.com",
-    "date": "2026-03-02T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUDFST2xRMjJic0d0UEE3eEpFaW10d2FFMlJvT0RWVjllOFFoTWtJTnZaMmRZMVJkaXFfdUVxWk91cGg1U3pOTi1PMFQ5eWhSYmFYOWFwT0k3eW1rWWxHS002RElta3BBX1c4QTJoQkI4OFg1ZHRXOVdVaDY5V04yUU1PcWFSN3FFREhpWUFZejVHb3cwa01HVWJTWG1NWUk?oc=5",
-    "outlets": 1,
+    "title": "Vzpenjača na ljubljanski grad začasno ne bo obratovala",
+    "source": "Si21",
+    "date": "2026-04-04T10:49:12.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOa1MxdFZQVlJfajNZZks3eE5zWnc2RGdIY25IRE80T2Y3NEZ4MjAzdEdnYUFkMlBGMWgzMFhXUmFVdEtYdE8yWlMzU1FsUEJBbW96dGwzdXExOUVUSmh2bnVfUE1MTG9TcVY5Snh5SWtMdVNWd0pxLUk1ZjJ1S2FDRDNKaHVGblQtUHpOdDZGcEFiRnBZdWF5bFoySTZFbEd3VVIyQVVGb0pQdGMtaHlJTG45MA?oc=5",
+    "outlets": 2,
     "match": "headline names \"vzpenjac\""
    },
    {
@@ -643,14 +643,6 @@
    }
   ],
   "ss_kocevje": [
-   {
-    "title": "Nekdanji ravnatelj kočevske gimnazije zavrnjen na sodišču",
-    "source": "E-utrip",
-    "date": "2026-04-24T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVGZrYU85N0lZT3Nibk5TRmNUbTllcUxPb09sdnNmZzM2QzB2RDBfbmx1ZloyNklJcU8xTU1CRFYxVENzWjFTeG5Bc0ZmeUIxV2J6d1ZEaC1CdEFDd0U0RURkZ3IxZmhHVHlsaFN0NFlZTVdrMTd2WWV3aGx6ajE3Q19iZw?oc=5",
-    "outlets": 1,
-    "match": "headline names \"gimnazij\""
-   },
    {
     "title": "Sodišče zavrnilo tožbo ravnatelja Pečana zoper Gimnazijo Kočevje",
     "source": "Dnevnik",
