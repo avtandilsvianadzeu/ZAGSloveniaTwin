@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T16:53:38.877Z",
+ "updated": "2026-12-24T17:55:27.292Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -436,14 +436,6 @@
     "source": "MojaObčina.si",
     "date": "2026-12-22T11:36:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQOTJpMW5ZT0tURG9nVW8wQkJ0WWtNMEJzeVFpMElxQ0dVNzFRXzJXSVNFYUVhWTFXWjhLQnhESmo1TkxwcGVLNF94bjVjUUxRcUg4dEVMa3BWdEZBUkJUdEdpR0dfbVBXdVRjcU1MbmNtMjBKRkViRFE1ekg5LU5FWUtQeUdUR0haWThHZG1vSQ?oc=5",
-    "outlets": 1,
-    "match": "headline names \"vzpenjac\""
-   },
-   {
-    "title": "Grajska vzpenjača pred 20. obletnico prepeljala 7,5 milijona potnikov",
-    "source": "Stadion SI",
-    "date": "2026-12-21T17:06:02.000Z",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZVVDenVScXpSQkVhWkVwY1dpYW8xdEJhM3o3bGFPNGdINGVWeW5QVFR3Zkx5cGNlVThrNEswNWNLSGZXQkNzcEkzUGFyUzRUR2lNU1FseU1CREZfZWhvS0Z3VnozVlprSVNZMzBDNS1YQi1pY3c1SWNyeXRJTjIxYVNGdElKZzdZbmIwdlZ1LW9iYnlzelFTamxFZkR0V2c?oc=5",
     "outlets": 1,
     "match": "headline names \"vzpenjac\""
    },
