@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T13:15:02.376Z",
+ "updated": "2026-12-24T15:51:43.508Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -166,7 +166,7 @@
     "source": "24ur.com",
     "date": "2026-09-12T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZWlENnQxSTh2aDdlYUUyVzRIOENka3I0Z2tVclVJSjEwZjE1MmpRRGdDWVRVVXNlMVBfTlFBX3Q5T0F5dGRnREpERmw2dWlnSmRIT2gwdFpJbXFSWEIxRHlRUEtRQjg1eTgzemFieXZ1WDhHMU5BT3FMS2RqWmVqSmU2dU5kZkU?oc=5",
-    "outlets": 4,
+    "outlets": 5,
     "match": "headline names \"karavank\""
    },
    {
@@ -182,7 +182,7 @@
     "source": "Delo.si",
     "date": "2026-08-15T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdURWdFlIRXZfMGlZSFM1cjVMWmZUVjR4WklsXzVScG04ZzN0N1FCaktWLVBrckNkSFRwajAxVm1KNkEzMllDeXRkT3QyRl85eHpXN1hnY2wtOHcyUmV2YklxT3dVbGZDTTZ0S0h2YmJyLTlZWjBkTlV5cm9CRmZoOEFxTQ?oc=5",
-    "outlets": 1,
+    "outlets": 2,
     "match": "headline names \"karavank\""
    },
    {
@@ -432,18 +432,18 @@
   ],
   "grad_vzpenjaca": [
    {
-    "title": "Grajska vzpenjača pred 20. obletnico prepeljala 7,5 milijona potnikov",
-    "source": "Stadion SI",
-    "date": "2026-12-21T17:06:02.000Z",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZVVDenVScXpSQkVhWkVwY1dpYW8xdEJhM3o3bGFPNGdINGVWeW5QVFR3Zkx5cGNlVThrNEswNWNLSGZXQkNzcEkzUGFyUzRUR2lNU1FseU1CREZfZWhvS0Z3VnozVlprSVNZMzBDNS1YQi1pY3c1SWNyeXRJTjIxYVNGdElKZzdZbmIwdlZ1LW9iYnlzelFTamxFZkR0V2c?oc=5",
+    "title": "Tirna vzpenjača na Grad vozi že 20 let | Občina Ljubljana",
+    "source": "MojaObčina.si",
+    "date": "2026-12-22T11:36:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQOTJpMW5ZT0tURG9nVW8wQkJ0WWtNMEJzeVFpMElxQ0dVNzFRXzJXSVNFYUVhWTFXWjhLQnhESmo1TkxwcGVLNF94bjVjUUxRcUg4dEVMa3BWdEZBUkJUdEdpR0dfbVBXdVRjcU1MbmNtMjBKRkViRFE1ekg5LU5FWUtQeUdUR0haWThHZG1vSQ?oc=5",
     "outlets": 1,
     "match": "headline names \"vzpenjac\""
    },
    {
-    "title": "Tirna vzpenjača na Grad vozi že 20 let",
-    "source": "Mestna občina Ljubljana",
-    "date": "2026-12-18T11:35:43.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNW9Wa0JxaDVMUmdLZ3Y5N3VSajVoVU9Lbkx4QjNmeXVocVctdjdiOTNQQVpFYXFhMWhfSEpZWEt1MEdHZDVPeXBPUG1WdzRGSEYxd0Vtcmd0RVMwRng4X1pnUThzb0g1ZWNNRUpib0YxajRyWHhVNm4tR1dBNDRfN0F2dDFZcV8xaWc?oc=5",
+    "title": "Grajska vzpenjača pred 20. obletnico prepeljala 7,5 milijona potnikov",
+    "source": "Stadion SI",
+    "date": "2026-12-21T17:06:02.000Z",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZVVDenVScXpSQkVhWkVwY1dpYW8xdEJhM3o3bGFPNGdINGVWeW5QVFR3Zkx5cGNlVThrNEswNWNLSGZXQkNzcEkzUGFyUzRUR2lNU1FseU1CREZfZWhvS0Z3VnozVlprSVNZMzBDNS1YQi1pY3c1SWNyeXRJTjIxYVNGdElKZzdZbmIwdlZ1LW9iYnlzelFTamxFZkR0V2c?oc=5",
     "outlets": 1,
     "match": "headline names \"vzpenjac\""
    },
@@ -620,14 +620,6 @@
     "source": "24ur.com",
     "date": "2026-04-23T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE95eUZUbGx1VmppdTRPZ2tpOE1oX0d3enJ2dWMwZnl0MURMcFROclpxd0ZCQmxRb1o5SWU0TWJOX25ETWhXUFBsTDh5Nm10QW9SczZNWDZmbXk1QVdvRnBLcVoyUlZUWXFSb0ZYYjJoOHVMUkhxcnMyVFFMTQ?oc=5",
-    "outlets": 1,
-    "match": "headline names \"kanin\""
-   },
-   {
-    "title": "Slovensko stran smučišča Kanin-Sella Nevea čaka svetlejša prihodnost",
-    "source": "RTV SLO",
-    "date": "2026-03-03T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWlBWREFkbjNaMHpQRk9ZX2JWbUhIUHk5cElnM1IyWWx1WXdKaHZZeEdkNExYTE5XejZURHljMy1MUUZCcXdBWGFnYVVGNllFLTU2d3YyYUV1ZUJHLV9OeENfNGhoemthd2JKR3RVRGhnZklGeWQ5eUtwX0p2TTBldU81MVhCUTJsb24zVmZFUWZXSWk4RFNtNUF1R1U4aU1XVk91TGVnb1RMbWVuM045MFE2eldiRGlGd0h1RllyNXYxT3Nq?oc=5",
     "outlets": 1,
     "match": "headline names \"kanin\""
    }
