@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T10:06:46.450Z",
+ "updated": "2026-12-24T11:08:53.403Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -508,11 +508,11 @@
   ],
   "cerkno_z": [
    {
-    "title": "Na smučišču Cerkno za božič uradno odpirajo smučarsko sezono",
-    "source": "Dnevnik",
-    "date": "2026-12-24T08:17:52.000Z",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUkd1aFcyQ2d0QlRma1R6emNLNFgxZkZ0RDdxc0tWWUYyVVJzRkVVM0ZWVFVKMUFvNzBkZ1hGN21tV1A4QXd3VGM2cE1LNHo3U2Z2SVRsY1MtZWQxdm1DWjlyTnd2ejNRSkVNRmdta3kzSXlWVFA0TzRoYmdlckd3cUpRT3Z6VEg2by1NWDl2eE1ub2FMS0pwTWpObC1jemJVM3VOd0xzd2VGUFI0R0E?oc=5",
-    "outlets": 2,
+    "title": "Smučarski center Cerkno bo za božič odprl vrata",
+    "source": "krizisce.si",
+    "date": "2026-12-24T08:37:32.000Z",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWWhuWGxSaC14X081bzlBV3pUNHc4VWdXSnpzek5oQ2ItNVA4VUNmV0NPSTk5anAwNXd4bkVBOE9aMjBHVXRGTEgzQlBQbWRodkZNUUhnTEZjY05QYWJYa043a2FyMzBoclJXcG81dkplUURmWEJIeXhVYnZ1NU1Ja3lSeG8tVHF0bXZiOW1XcHpPOTBoZ1E?oc=5",
+    "outlets": 3,
     "match": "headline names \"cerkn\""
    },
    {
@@ -543,9 +543,9 @@
   "golte": [
    {
     "title": "Na Golteh pripravljeni na zimsko sezono",
-    "source": "Svet24",
+    "source": "Naš čas",
     "date": "2026-10-27T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBmTjM2cW9kSHFYXzU5Q3R2MW9GQXZHY1M4WTdTT292QXpHTUlEbl9kZ0xKdzFTMV95d0VqQklQbHdIS3RJdWptQVVjVlI2LUdnZUdXa2JnQ0tqNjNTSG1oM2dWbVlqa21HSkFyMzJ2dy1aUXByR2tHWXFFN0w?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQlFYamY3dzV4cExtbUJrVnJYRERjVXVyT0ZGZ05Pci1UN1NGaXp1NEpLdWpLZzczZlVDNUtUTlI0ZkFEWVNqZXl1Z21ndjkwaUdrWjE5bzhaWTZFWWE4eWx5Qmp4WjBsNXBOQWpVc3Rmb21XaDdPVDV2VG1TYV9ZMUFyZzRGQQ?oc=5",
     "outlets": 1,
     "match": "headline names \"golte\""
    },
@@ -722,14 +722,6 @@
     "source": "MojaObčina.si",
     "date": "2026-05-07T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdnh2VmpXd0RORGEzSmkxM3RTTF9vTF9tbWtiYms5NV9EUl82NlVLaUZQXzJac3RmVnBsczg5aWFYV0U0RXZkQzRUN3hUT0p5STk3VFpibzhuR3NGb2tqVS12UXRGSUpHWjF0R3NIay1zMWF6X0l6NDVqdF8tV05pd0R4UVZueDZnLWlKZDVRb3JhQlFKTXlXSmIycTVrTlly?oc=5",
-    "outlets": 1,
-    "match": "headline names \"potres\""
-   },
-   {
-    "title": "50 let pozneje: spomin na potres, ki je pretresel Furlanijo in Posočje",
-    "source": "24ur.com",
-    "date": "2026-05-06T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYkZMaVd1Y2U3T290NThUU1FDc19Vcmw0MjlYNHZuVzBJTllKMG91SHRMR1U0Uy1hVEhoUGZGVWl1TnV5VTczWHdpaVhhaXZxY2JFYURZTkNnWkxkeWk4TU9ma04zV3FkXzRYaE9tWV82TUExSi1uZXN3OGdxMmE4bWlEdEVQZk5FY3BsLXJ6TzRIemFXX294WlNvYWVJNHdrZ3BjTVJhV2hmVjQyTUtjVg?oc=5",
     "outlets": 1,
     "match": "headline names \"potres\""
    }
