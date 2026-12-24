@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T12:13:13.758Z",
+ "updated": "2026-12-24T13:15:02.376Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -508,11 +508,19 @@
   ],
   "cerkno_z": [
    {
+    "title": "Na Cerknem smučarsko sezono uradno odpirajo za božič",
+    "source": "Primorske novice",
+    "date": "2026-12-24T09:39:45.000Z",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcWJTY2FIWWFZXy1vQnQxS2cxVzdqTjZXdEtZTlZPVTdDVFFlMzc2R0l6THgzT1FxWmQ4MTFId2hXVnkyY1d5M2NhNXNEMkk0aHVUclFoeDNfZnVFV2tBM1poVkFuUUFVTmNaakR6eTdjckJaRVNpQ052Vi12b0VnUVBEclRhemNHc05mWFhFVXJRWlVpM3IwQWZfRW1uQ3IxZVVTSg?oc=5",
+    "outlets": 3,
+    "match": "headline names \"cerkn\""
+   },
+   {
     "title": "Smučarski center Cerkno bo za božič odprl vrata",
     "source": "krizisce.si",
     "date": "2026-12-24T08:37:32.000Z",
     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWWhuWGxSaC14X081bzlBV3pUNHc4VWdXSnpzek5oQ2ItNVA4VUNmV0NPSTk5anAwNXd4bkVBOE9aMjBHVXRGTEgzQlBQbWRodkZNUUhnTEZjY05QYWJYa043a2FyMzBoclJXcG81dkplUURmWEJIeXhVYnZ1NU1Ja3lSeG8tVHF0bXZiOW1XcHpPOTBoZ1E?oc=5",
-    "outlets": 3,
+    "outlets": 1,
     "match": "headline names \"cerkn\""
    },
    {
