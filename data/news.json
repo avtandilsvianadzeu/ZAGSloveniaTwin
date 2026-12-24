@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T09:04:44.277Z",
+ "updated": "2026-12-24T10:06:46.450Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -508,7 +508,7 @@
   ],
   "cerkno_z": [
    {
-    "title": "Na smučišču Cerkno za Božič uradno odpirajo smučarsko sezono",
+    "title": "Na smučišču Cerkno za božič uradno odpirajo smučarsko sezono",
     "source": "Dnevnik",
     "date": "2026-12-24T08:17:52.000Z",
     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUkd1aFcyQ2d0QlRma1R6emNLNFgxZkZ0RDdxc0tWWUYyVVJzRkVVM0ZWVFVKMUFvNzBkZ1hGN21tV1A4QXd3VGM2cE1LNHo3U2Z2SVRsY1MtZWQxdm1DWjlyTnd2ejNRSkVNRmdta3kzSXlWVFA0TzRoYmdlckd3cUpRT3Z6VEg2by1NWDl2eE1ub2FMS0pwTWpObC1jemJVM3VOd0xzd2VGUFI0R0E?oc=5",
@@ -543,9 +543,9 @@
   "golte": [
    {
     "title": "Na Golteh pripravljeni na zimsko sezono",
-    "source": "Naš čas",
+    "source": "Svet24",
     "date": "2026-10-27T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQlFYamY3dzV4cExtbUJrVnJYRERjVXVyT0ZGZ05Pci1UN1NGaXp1NEpLdWpLZzczZlVDNUtUTlI0ZkFEWVNqZXl1Z21ndjkwaUdrWjE5bzhaWTZFWWE4eWx5Qmp4WjBsNXBOQWpVc3Rmb21XaDdPVDV2VG1TYV9ZMUFyZzRGQQ?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBmTjM2cW9kSHFYXzU5Q3R2MW9GQXZHY1M4WTdTT292QXpHTUlEbl9kZ0xKdzFTMV95d0VqQklQbHdIS3RJdWptQVVjVlI2LUdnZUdXa2JnQ0tqNjNTSG1oM2dWbVlqa21HSkFyMzJ2dy1aUXByR2tHWXFFN0w?oc=5",
     "outlets": 1,
     "match": "headline names \"golte\""
    },
