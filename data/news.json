@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T06:57:53.288Z",
+ "updated": "2026-12-24T06:59:56.420Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -166,7 +166,15 @@
     "source": "24ur.com",
     "date": "2026-09-12T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZWlENnQxSTh2aDdlYUUyVzRIOENka3I0Z2tVclVJSjEwZjE1MmpRRGdDWVRVVXNlMVBfTlFBX3Q5T0F5dGRnREpERmw2dWlnSmRIT2gwdFpJbXFSWEIxRHlRUEtRQjg1eTgzemFieXZ1WDhHMU5BT3FMS2RqWmVqSmU2dU5kZkU?oc=5",
-    "outlets": 4,
+    "outlets": 5,
+    "match": "headline names \"karavank\""
+   },
+   {
+    "title": "Promet na avtocestah se normalizira, kolona pred Karavankami se krajša",
+    "source": "Delo.si",
+    "date": "2026-08-29T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOGQ3NXczcTBEZEdyZnVEZXJZWEZhS01Hc3hoNmFXWkZScDc5QTJmUHNFTGZQSnBWZU9BaDhVbXhZRXExV2s5QUtybTl6WlRPdGg2ci1lTzRTaE8wZk5YN29Cd2VaNzJIS1R6a3EwWGZ1N050VHY1ZEJneTFoWk1ZTF9MZzZidTRBRE9Ga1FGQldtOVJMZy1IbFJuRGh6YUZLMG9waGl6MVE2SzQ?oc=5",
+    "outlets": 1,
     "match": "headline names \"karavank\""
    },
    {
@@ -174,7 +182,7 @@
     "source": "Delo.si",
     "date": "2026-08-15T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdURWdFlIRXZfMGlZSFM1cjVMWmZUVjR4WklsXzVScG04ZzN0N1FCaktWLVBrckNkSFRwajAxVm1KNkEzMllDeXRkT3QyRl85eHpXN1hnY2wtOHcyUmV2YklxT3dVbGZDTTZ0S0h2YmJyLTlZWjBkTlV5cm9CRmZoOEFxTQ?oc=5",
-    "outlets": 1,
+    "outlets": 2,
     "match": "headline names \"karavank\""
    },
    {
@@ -183,14 +191,6 @@
     "date": "2026-08-10T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMEJoMjduLWZZYkd6MnJhVllYNWV0NFNfd0pMWG9sRUM4eVA4bTlQMDVwcTZLVGo0QkVwRGJ3c0IwUDgyY0ExRzIxTWpmU0hTelQ3R0NadEVEaGtSemlMdGdqUF85eTZLUk9RWWJ1c1NHbUxpYWppNVJvOURIbmEwM2ZMN01sWlVKT0JoeDVBMnRiMWs?oc=5",
     "outlets": 2,
-    "match": "headline names \"karavank\""
-   },
-   {
-    "title": "Na avtocestah tudi danes kolone pločevine, predor Karavanke občasno zapirajo",
-    "source": "Dnevnik",
-    "date": "2026-08-02T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTXl3ZTdDbm9CUl94S1VaZWJjX2lnS1VwVHRoR3NQRzZ5Wk03VEg5WVlDWkpCMXhzOU1fclRLVHVURGh5a0Y1TWxyM25PMk8teW9ubnRGWEVRd1l1Z2FOTDN5bnBwTFNKMXU5UnM2cGlmZXhpaHBjbUMxY1Z0a3lod2tIY1otZ2F5UUpsd0tYemNxeGc2SHRvUl9SOXllMDU2V3pfZ3Z1cXRPMl9KSlFEZ0xqc0kwbmRtYVZz?oc=5",
-    "outlets": 1,
     "match": "headline names \"karavank\""
    }
   ],
@@ -234,7 +234,7 @@
    {
     "title": "NAJPREJ 60, NATO 40, POTEM OBVOZ: Zaščita predora Kastelec pred burjo je še na papirju",
     "source": "Regional Obala",
-    "date": "2026-12-02T08:00:00.000Z",
+    "date": "2026-12-02T07:15:49.000Z",
     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZk4wODhwdlRLT3c4RjdUWjdhdzZ1VDEwSzBuUXZ1SGNnTVRRLXN0cGtRUDJ5QmhyMmdYdEZQcThvWk5kc0RrOHpKSVVKRDNtcmxXZzN3bUVpdl81SzVnUEJHcXYyTF9rVVFSN05IQ0hVdnd3UzZEQm41T2ppbXZoUFNia296clh6REl4eVl1Q0JpX0hCTTA0T1Vrem9WYXBYMXV2eHVMcU5XTmxBTFpnVGptbDlhRkhScXBv?oc=5",
     "outlets": 1,
     "match": "headline names \"kastelec\""
@@ -714,6 +714,14 @@
     "source": "MojaObčina.si",
     "date": "2026-05-07T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdnh2VmpXd0RORGEzSmkxM3RTTF9vTF9tbWtiYms5NV9EUl82NlVLaUZQXzJac3RmVnBsczg5aWFYV0U0RXZkQzRUN3hUT0p5STk3VFpibzhuR3NGb2tqVS12UXRGSUpHWjF0R3NIay1zMWF6X0l6NDVqdF8tV05pd0R4UVZueDZnLWlKZDVRb3JhQlFKTXlXSmIycTVrTlly?oc=5",
+    "outlets": 1,
+    "match": "headline names \"potres\""
+   },
+   {
+    "title": "50 let pozneje: spomin na potres, ki je pretresel Furlanijo in Posočje",
+    "source": "24ur.com",
+    "date": "2026-05-06T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYkZMaVd1Y2U3T290NThUU1FDc19Vcmw0MjlYNHZuVzBJTllKMG91SHRMR1U0Uy1hVEhoUGZGVWl1TnV5VTczWHdpaVhhaXZxY2JFYURZTkNnWkxkeWk4TU9ma04zV3FkXzRYaE9tWV82TUExSi1uZXN3OGdxMmE4bWlEdEVQZk5FY3BsLXJ6TzRIemFXX294WlNvYWVJNHdrZ3BjTVJhV2hmVjQyTUtjVg?oc=5",
     "outlets": 1,
     "match": "headline names \"potres\""
    }
