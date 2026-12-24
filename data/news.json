@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T20:02:04.004Z",
+ "updated": "2026-12-24T21:04:03.963Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -166,7 +166,15 @@
     "source": "24ur.com",
     "date": "2026-09-12T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZWlENnQxSTh2aDdlYUUyVzRIOENka3I0Z2tVclVJSjEwZjE1MmpRRGdDWVRVVXNlMVBfTlFBX3Q5T0F5dGRnREpERmw2dWlnSmRIT2gwdFpJbXFSWEIxRHlRUEtRQjg1eTgzemFieXZ1WDhHMU5BT3FMS2RqWmVqSmU2dU5kZkU?oc=5",
-    "outlets": 4,
+    "outlets": 5,
+    "match": "headline names \"karavank\""
+   },
+   {
+    "title": "Promet na avtocestah se normalizira, kolona pred Karavankami se krajša",
+    "source": "Delo.si",
+    "date": "2026-08-29T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOGQ3NXczcTBEZEdyZnVEZXJZWEZhS01Hc3hoNmFXWkZScDc5QTJmUHNFTGZQSnBWZU9BaDhVbXhZRXExV2s5QUtybTl6WlRPdGg2ci1lTzRTaE8wZk5YN29Cd2VaNzJIS1R6a3EwWGZ1N050VHY1ZEJneTFoWk1ZTF9MZzZidTRBRE9Ga1FGQldtOVJMZy1IbFJuRGh6YUZLMG9waGl6MVE2SzQ?oc=5",
+    "outlets": 1,
     "match": "headline names \"karavank\""
    },
    {
@@ -174,7 +182,7 @@
     "source": "Delo.si",
     "date": "2026-08-15T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdURWdFlIRXZfMGlZSFM1cjVMWmZUVjR4WklsXzVScG04ZzN0N1FCaktWLVBrckNkSFRwajAxVm1KNkEzMllDeXRkT3QyRl85eHpXN1hnY2wtOHcyUmV2YklxT3dVbGZDTTZ0S0h2YmJyLTlZWjBkTlV5cm9CRmZoOEFxTQ?oc=5",
-    "outlets": 1,
+    "outlets": 2,
     "match": "headline names \"karavank\""
    },
    {
@@ -183,14 +191,6 @@
     "date": "2026-08-10T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMEJoMjduLWZZYkd6MnJhVllYNWV0NFNfd0pMWG9sRUM4eVA4bTlQMDVwcTZLVGo0QkVwRGJ3c0IwUDgyY0ExRzIxTWpmU0hTelQ3R0NadEVEaGtSemlMdGdqUF85eTZLUk9RWWJ1c1NHbUxpYWppNVJvOURIbmEwM2ZMN01sWlVKT0JoeDVBMnRiMWs?oc=5",
     "outlets": 2,
-    "match": "headline names \"karavank\""
-   },
-   {
-    "title": "Na avtocestah tudi danes kolone pločevine, predor Karavanke občasno zapirajo",
-    "source": "Dnevnik",
-    "date": "2026-08-02T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTXl3ZTdDbm9CUl94S1VaZWJjX2lnS1VwVHRoR3NQRzZ5Wk03VEg5WVlDWkpCMXhzOU1fclRLVHVURGh5a0Y1TWxyM25PMk8teW9ubnRGWEVRd1l1Z2FOTDN5bnBwTFNKMXU5UnM2cGlmZXhpaHBjbUMxY1Z0a3lod2tIY1otZ2F5UUpsd0tYemNxeGc2SHRvUl9SOXllMDU2V3pfZ3Z1cXRPMl9KSlFEZ0xqc0kwbmRtYVZz?oc=5",
-    "outlets": 1,
     "match": "headline names \"karavank\""
    }
   ],
@@ -518,7 +518,7 @@
    {
     "title": "Smučarski center Cerkno bo za božič odprl vrata",
     "source": "krizisce.si",
-    "date": "2026-12-24T08:37:32.000Z",
+    "date": "2026-12-24T08:42:39.000Z",
     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWWhuWGxSaC14X081bzlBV3pUNHc4VWdXSnpzek5oQ2ItNVA4VUNmV0NPSTk5anAwNXd4bkVBOE9aMjBHVXRGTEgzQlBQbWRodkZNUUhnTEZjY05QYWJYa043a2FyMzBoclJXcG81dkplUURmWEJIeXhVYnZ1NU1Ja3lSeG8tVHF0bXZiOW1XcHpPOTBoZ1E?oc=5",
     "outlets": 1,
     "match": "headline names \"cerkn\""
