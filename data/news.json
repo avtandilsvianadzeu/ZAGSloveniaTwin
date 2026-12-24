@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T06:59:56.420Z",
+ "updated": "2026-12-24T08:02:38.939Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -508,6 +508,14 @@
   ],
   "cerkno_z": [
    {
+    "title": "Smučarski center Cerkno na božič začenja novo sezono",
+    "source": "tv3m.si",
+    "date": "2026-12-24T07:31:08.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRnlldVFwYXZKYWlFOVNPbWJsUUs1YmZ4VXptS2JjeHJfbk1wa0Q2Umt6TzdncHpFRHZmMXFUejh4Y2ozeFBUMEtrRmtrSmdPWWI2cVNyQ2ZEZHMyRVVmMGtJcWh5UHdiTXlNVmtMbDdrS0JpbkdkSUd6bUhJZDl1VHN3?oc=5",
+    "outlets": 1,
+    "match": "headline names \"cerkn\""
+   },
+   {
     "title": "Na Smučišču Cerkno prve smučarje pričakujejo v drugi polovici decembra",
     "source": "www.primorski.eu",
     "date": "2026-10-28T07:00:00.000Z",
@@ -612,6 +620,14 @@
     "source": "RTV SLO",
     "date": "2026-03-03T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWlBWREFkbjNaMHpQRk9ZX2JWbUhIUHk5cElnM1IyWWx1WXdKaHZZeEdkNExYTE5XejZURHljMy1MUUZCcXdBWGFnYVVGNllFLTU2d3YyYUV1ZUJHLV9OeENfNGhoemthd2JKR3RVRGhnZklGeWQ5eUtwX0p2TTBldU81MVhCUTJsb24zVmZFUWZXSWk4RFNtNUF1R1U4aU1XVk91TGVnb1RMbWVuM045MFE2eldiRGlGd0h1RllyNXYxT3Nq?oc=5",
+    "outlets": 1,
+    "match": "headline names \"kanin\""
+   },
+   {
+    "title": "Na mizi nove rešitve za smučišče Kanin",
+    "source": "OBALAplus",
+    "date": "2026-02-26T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1LTVJLU09uUnBhdVhpcU9vSGlKNGprRk9GWHpHb1pSRDZJcUhUdEtDdlRLOXhYTEhFMTBLU0R0bVA4OS1lRll1RUtiLUZ3aW9EQS1Zb1Z0VTMzeXdFZGhGRFdZWTllc0trZlJKVw?oc=5",
     "outlets": 1,
     "match": "headline names \"kanin\""
    }
