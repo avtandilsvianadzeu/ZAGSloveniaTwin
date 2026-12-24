@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T15:51:43.508Z",
+ "updated": "2026-12-24T16:53:38.877Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -678,11 +678,11 @@
     "match": "headline names \"potres\""
    },
    {
-    "title": "Pri Kobaridu zmeren potresni sunek, čutili so ga tudi v Bovcu in Tolminu",
-    "source": "N1 Slovenija",
+    "title": "Goriško streslo še drugič: tokrat precej močneje, potres čutili tudi v Tolminu in Bovcu",
+    "source": "NaDlani.si",
     "date": "2026-08-21T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbW9fMzNXRW5Ea0dBWGhsWDFUdGw2SHFuV0N5ckxGNXROZEozX1M0anIxbWxaaDFkQV8weS1yNEdKUW9uLTF6czdqQnJLUFF6b2lCaUkwT01FTE5qeFY2eXpLYm9YWlZVQTVIU3psdGZhVjZmRHJNM2dnX0JOS1R3d2tLRTBLMjg2QUZN?oc=5",
-    "outlets": 3,
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdVFVZG1QZ1hxWTJVdndneTlNQWF1RnJWVXptYWJkS3BvdGtCS3BWd3NhbE5VNWxYM01mQXZrN1pHN085SF95ZTV2ekNtWEZxSDdkbFNRbUI5T0VWRGJQRzVnYnBCQTg5cExCanFVblBXSmpPTlo4SnFteUxIdE11ektJQTNncGlubjRUVHhIRGVBX0R6WEdPWi05QlhhZW84QW1RcWkzY1lZNlNsTktnN0hfRWlZcFk?oc=5",
+    "outlets": 2,
     "match": "headline names \"potres\""
    },
    {
