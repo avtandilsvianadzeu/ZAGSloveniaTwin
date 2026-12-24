@@ -1,19 +1,26 @@
 {
  "source": "https://www.zag.si/",
- "updated": "2026-12-23T16:26:35.657Z",
+ "updated": "2026-12-24T10:26:48.431Z",
  "items": {
   "sl": [
    {
     "title": "Srečno 2027",
     "url": "https://www.zag.si/srecno-2027/",
-    "date": "2026-12-23T14:35:05.000Z",
+    "date": "2026-12-24T08:35:05.000Z",
     "summary": "Spoštovani, ob zaključku leta se vam zahvaljujemo za uspešno sodelovanje. Želimo vam prijetne in mirne praznike. Novo leto 2027 pa naj bo v znamenju poslovnih in osebnih uspehov, sreče, zdravja in razumevanja.",
+    "category": "Aktualno"
+   },
+   {
+    "title": "Obvestilo o delovnem času med prazniki",
+    "url": "https://www.zag.si/obvestilo-o-delovnem-casu-med-prazniki/",
+    "date": "2026-12-23T10:01:25.000Z",
+    "summary": "Spoštovani. Obveščamo vas, da imamo zaposleni ZAG-a v času prihajajočih praznikov kolektivni dopust. ZAG bo zaprt od četrtka, 25. 12. 2026, do petka, 1. 1. 2027. Hvala za razumevanje.",
     "category": "Aktualno"
    },
    {
     "title": "Pomagajte odkriti in ohraniti lesene skulpture na prostem",
     "url": "https://www.zag.si/pomagajte-odkriti-in-ohraniti-lesene-skulpture-na-prostem/",
-    "date": "2026-12-23T14:13:27.000Z",
+    "date": "2026-12-23T09:13:27.000Z",
     "summary": "V okviru Centra odličnosti GreenHer in doktorske raziskave Pie Miklič na Biotehniški fakulteti Univerze v Ljubljani poteka raziskava, namenjena kartiranju in ohranjanju lesenih skulptur na prostem ter iskanju najstarejšega primerka v Sloveniji. K sodelovanju",
     "category": "Aktualno"
    },
@@ -71,16 +78,6 @@
     "url": "https://www.zag.si/delegacija-iz-egipta-obiskala-zag/",
     "date": "2026-11-25T14:03:54.000Z",
     "summary": "ZAG je v ponedeljek obiskala delegacija iz Egipta, ki je Slovenijo prišla v okviru mednarodnega projekta EUROMED4SB, ki pospešuje prehod gradbenega sektorja v evro-sredozemski regiji k trajnosti, krožnemu gospodarstvu in digitalizaciji. Obiskovalcem smo",
-    "category": "Aktualno",
-    "records": [
-     "maribor_pilots"
-    ]
-   },
-   {
-    "title": "Gradbeništvo prihodnosti je digitalno in krožno , vabilo na delavnico",
-    "url": "https://www.zag.si/gradbenistvo-prihodnosti-je-digitalno-in-krozno-vabilo-na-delavnico/",
-    "date": "2026-11-23T08:58:03.000Z",
-    "summary": "Vabljeni na strokovno delavnico „Gradbeništvo prihodnosti je digitalno in krožno” iz ciklusa Priložnosti za učinkovit in lažji prehod v krožno in trajnostno gradbeništvo, ki bo potekala v sredo, 2. 12. 2026, (11h-12h) prek spletne povezave MS Teams.",
     "category": "Aktualno",
     "records": [
      "maribor_pilots"
@@ -163,15 +160,23 @@
    {
     "title": "Srečno 2027",
     "url": "https://www.zag.si/srecno-2027/",
-    "date": "2026-12-23T14:35:05.000Z",
+    "date": "2026-12-24T08:35:05.000Z",
     "summary": "Spoštovani, ob zaključku leta se vam zahvaljujemo za uspešno sodelovanje. Želimo vam prijetne in mirne praznike. Novo leto 2027 pa naj bo v znamenju poslovnih in osebnih uspehov, sreče, zdravja in razumevanja.",
+    "category": "Aktualno",
+    "lang": "sl"
+   },
+   {
+    "title": "Obvestilo o delovnem času med prazniki",
+    "url": "https://www.zag.si/obvestilo-o-delovnem-casu-med-prazniki/",
+    "date": "2026-12-23T10:01:25.000Z",
+    "summary": "Spoštovani. Obveščamo vas, da imamo zaposleni ZAG-a v času prihajajočih praznikov kolektivni dopust. ZAG bo zaprt od četrtka, 25. 12. 2026, do petka, 1. 1. 2027. Hvala za razumevanje.",
     "category": "Aktualno",
     "lang": "sl"
    },
    {
     "title": "Pomagajte odkriti in ohraniti lesene skulpture na prostem",
     "url": "https://www.zag.si/pomagajte-odkriti-in-ohraniti-lesene-skulpture-na-prostem/",
-    "date": "2026-12-23T14:13:27.000Z",
+    "date": "2026-12-23T09:13:27.000Z",
     "summary": "V okviru Centra odličnosti GreenHer in doktorske raziskave Pie Miklič na Biotehniški fakulteti Univerze v Ljubljani poteka raziskava, namenjena kartiranju in ohranjanju lesenih skulptur na prostem ter iskanju najstarejšega primerka v Sloveniji. K sodelovanju",
     "category": "Aktualno",
     "lang": "sl"
@@ -238,17 +243,6 @@
     "summary": "On Monday, ZAG welcomed a delegation from Egypt visiting Slovenia as part of the international project EUROMED4SB, which promotes the transition of the construction sector in the Euro-Mediterranean region towards sustainability, the circular economy and",
     "category": "Latest news",
     "lang": "en"
-   },
-   {
-    "title": "Delegacija iz Egipta obiskala ZAG",
-    "url": "https://www.zag.si/delegacija-iz-egipta-obiskala-zag/",
-    "date": "2026-11-25T14:03:54.000Z",
-    "summary": "ZAG je v ponedeljek obiskala delegacija iz Egipta, ki je Slovenijo prišla v okviru mednarodnega projekta EUROMED4SB, ki pospešuje prehod gradbenega sektorja v evro-sredozemski regiji k trajnosti, krožnemu gospodarstvu in digitalizaciji. Obiskovalcem smo",
-    "category": "Aktualno",
-    "lang": "sl",
-    "records": [
-     "maribor_pilots"
-    ]
    }
   ],
   "media": [
