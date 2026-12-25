@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T00:12:18.137Z",
+ "updated": "2026-12-25T01:14:07.324Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -170,6 +170,14 @@
     "match": "headline names \"karavank\""
    },
    {
+    "title": "Promet na avtocestah se normalizira, kolona pred Karavankami se krajša",
+    "source": "Delo.si",
+    "date": "2026-08-29T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOGQ3NXczcTBEZEdyZnVEZXJZWEZhS01Hc3hoNmFXWkZScDc5QTJmUHNFTGZQSnBWZU9BaDhVbXhZRXExV2s5QUtybTl6WlRPdGg2ci1lTzRTaE8wZk5YN29Cd2VaNzJIS1R6a3EwWGZ1N050VHY1ZEJneTFoWk1ZTF9MZzZidTRBRE9Ga1FGQldtOVJMZy1IbFJuRGh6YUZLMG9waGl6MVE2SzQ?oc=5",
+    "outlets": 1,
+    "match": "headline names \"karavank\""
+   },
+   {
     "title": "Predor Karavanke: na avstrijski strani se kolona krajša, na slovenski daljša",
     "source": "Delo.si",
     "date": "2026-08-15T07:00:00.000Z",
@@ -183,14 +191,6 @@
     "date": "2026-08-10T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMEJoMjduLWZZYkd6MnJhVllYNWV0NFNfd0pMWG9sRUM4eVA4bTlQMDVwcTZLVGo0QkVwRGJ3c0IwUDgyY0ExRzIxTWpmU0hTelQ3R0NadEVEaGtSemlMdGdqUF85eTZLUk9RWWJ1c1NHbUxpYWppNVJvOURIbmEwM2ZMN01sWlVKT0JoeDVBMnRiMWs?oc=5",
     "outlets": 2,
-    "match": "headline names \"karavank\""
-   },
-   {
-    "title": "Na avtocestah tudi danes kolone pločevine, predor Karavanke občasno zapirajo",
-    "source": "Dnevnik",
-    "date": "2026-08-02T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTXl3ZTdDbm9CUl94S1VaZWJjX2lnS1VwVHRoR3NQRzZ5Wk03VEg5WVlDWkpCMXhzOU1fclRLVHVURGh5a0Y1TWxyM25PMk8teW9ubnRGWEVRd1l1Z2FOTDN5bnBwTFNKMXU5UnM2cGlmZXhpaHBjbUMxY1Z0a3lod2tIY1otZ2F5UUpsd0tYemNxeGc2SHRvUl9SOXllMDU2V3pfZ3Z1cXRPMl9KSlFEZ0xqc0kwbmRtYVZz?oc=5",
-    "outlets": 1,
     "match": "headline names \"karavank\""
    }
   ],
