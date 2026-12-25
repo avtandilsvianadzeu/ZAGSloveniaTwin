@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T23:08:07.167Z",
+ "updated": "2026-12-25T00:12:18.137Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -170,14 +170,6 @@
     "match": "headline names \"karavank\""
    },
    {
-    "title": "Promet na avtocestah se normalizira, kolona pred Karavankami se krajša",
-    "source": "Delo.si",
-    "date": "2026-08-29T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOGQ3NXczcTBEZEdyZnVEZXJZWEZhS01Hc3hoNmFXWkZScDc5QTJmUHNFTGZQSnBWZU9BaDhVbXhZRXExV2s5QUtybTl6WlRPdGg2ci1lTzRTaE8wZk5YN29Cd2VaNzJIS1R6a3EwWGZ1N050VHY1ZEJneTFoWk1ZTF9MZzZidTRBRE9Ga1FGQldtOVJMZy1IbFJuRGh6YUZLMG9waGl6MVE2SzQ?oc=5",
-    "outlets": 1,
-    "match": "headline names \"karavank\""
-   },
-   {
     "title": "Predor Karavanke: na avstrijski strani se kolona krajša, na slovenski daljša",
     "source": "Delo.si",
     "date": "2026-08-15T07:00:00.000Z",
@@ -191,6 +183,14 @@
     "date": "2026-08-10T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMEJoMjduLWZZYkd6MnJhVllYNWV0NFNfd0pMWG9sRUM4eVA4bTlQMDVwcTZLVGo0QkVwRGJ3c0IwUDgyY0ExRzIxTWpmU0hTelQ3R0NadEVEaGtSemlMdGdqUF85eTZLUk9RWWJ1c1NHbUxpYWppNVJvOURIbmEwM2ZMN01sWlVKT0JoeDVBMnRiMWs?oc=5",
     "outlets": 2,
+    "match": "headline names \"karavank\""
+   },
+   {
+    "title": "Na avtocestah tudi danes kolone pločevine, predor Karavanke občasno zapirajo",
+    "source": "Dnevnik",
+    "date": "2026-08-02T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTXl3ZTdDbm9CUl94S1VaZWJjX2lnS1VwVHRoR3NQRzZ5Wk03VEg5WVlDWkpCMXhzOU1fclRLVHVURGh5a0Y1TWxyM25PMk8teW9ubnRGWEVRd1l1Z2FOTDN5bnBwTFNKMXU5UnM2cGlmZXhpaHBjbUMxY1Z0a3lod2tIY1otZ2F5UUpsd0tYemNxeGc2SHRvUl9SOXllMDU2V3pfZ3Z1cXRPMl9KSlFEZ0xqc0kwbmRtYVZz?oc=5",
+    "outlets": 1,
     "match": "headline names \"karavank\""
    }
   ],
@@ -234,7 +234,7 @@
    {
     "title": "NAJPREJ 60, NATO 40, POTEM OBVOZ: Zaščita predora Kastelec pred burjo je še na papirju",
     "source": "Regional Obala",
-    "date": "2026-12-02T07:15:49.000Z",
+    "date": "2026-12-02T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZk4wODhwdlRLT3c4RjdUWjdhdzZ1VDEwSzBuUXZ1SGNnTVRRLXN0cGtRUDJ5QmhyMmdYdEZQcThvWk5kc0RrOHpKSVVKRDNtcmxXZzN3bUVpdl81SzVnUEJHcXYyTF9rVVFSN05IQ0hVdnd3UzZEQm41T2ppbXZoUFNia296clh6REl4eVl1Q0JpX0hCTTA0T1Vrem9WYXBYMXV2eHVMcU5XTmxBTFpnVGptbDlhRkhScXBv?oc=5",
     "outlets": 1,
     "match": "headline names \"kastelec\""
@@ -244,7 +244,7 @@
     "source": "OBALAplus",
     "date": "2026-12-01T10:43:55.000Z",
     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOGV1aXdVN0FqdkN6WmZ0Nm5FOUVWOXFGM1JSNVVnOEM4UkxSWk52cjRXclh6VUcxUEo0dVJJY0toSTROVGUzeDNkbkxoNThEM0VkUHBsSGtCSmo1Z1FXLUVpY2lxckl3WFFDRDBXcXBURXRwSFpETnk0elVWelZzemhyeEVvdlBB?oc=5",
-    "outlets": 3,
+    "outlets": 2,
     "match": "headline names \"kastelec\""
    },
    {
@@ -620,14 +620,6 @@
     "source": "24ur.com",
     "date": "2026-04-23T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE95eUZUbGx1VmppdTRPZ2tpOE1oX0d3enJ2dWMwZnl0MURMcFROclpxd0ZCQmxRb1o5SWU0TWJOX25ETWhXUFBsTDh5Nm10QW9SczZNWDZmbXk1QVdvRnBLcVoyUlZUWXFSb0ZYYjJoOHVMUkhxcnMyVFFMTQ?oc=5",
-    "outlets": 1,
-    "match": "headline names \"kanin\""
-   },
-   {
-    "title": "Slovensko stran smučišča Kanin-Sella Nevea čaka svetlejša prihodnost",
-    "source": "RTV SLO",
-    "date": "2026-03-03T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWlBWREFkbjNaMHpQRk9ZX2JWbUhIUHk5cElnM1IyWWx1WXdKaHZZeEdkNExYTE5XejZURHljMy1MUUZCcXdBWGFnYVVGNllFLTU2d3YyYUV1ZUJHLV9OeENfNGhoemthd2JKR3RVRGhnZklGeWQ5eUtwX0p2TTBldU81MVhCUTJsb24zVmZFUWZXSWk4RFNtNUF1R1U4aU1XVk91TGVnb1RMbWVuM045MFE2eldiRGlGd0h1RllyNXYxT3Nq?oc=5",
     "outlets": 1,
     "match": "headline names \"kanin\""
    }
