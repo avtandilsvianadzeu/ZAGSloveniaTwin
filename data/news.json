@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T01:14:07.324Z",
+ "updated": "2026-12-25T02:15:58.064Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -244,7 +244,7 @@
     "source": "OBALAplus",
     "date": "2026-12-01T10:43:55.000Z",
     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOGV1aXdVN0FqdkN6WmZ0Nm5FOUVWOXFGM1JSNVVnOEM4UkxSWk52cjRXclh6VUcxUEo0dVJJY0toSTROVGUzeDNkbkxoNThEM0VkUHBsSGtCSmo1Z1FXLUVpY2lxckl3WFFDRDBXcXBURXRwSFpETnk0elVWelZzemhyeEVvdlBB?oc=5",
-    "outlets": 2,
+    "outlets": 3,
     "match": "headline names \"kastelec\""
    },
    {
