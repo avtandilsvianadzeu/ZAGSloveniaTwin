@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T09:28:25.185Z",
+ "updated": "2026-12-26T10:30:17.551Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -166,7 +166,7 @@
     "source": "24ur.com",
     "date": "2026-09-12T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZWlENnQxSTh2aDdlYUUyVzRIOENka3I0Z2tVclVJSjEwZjE1MmpRRGdDWVRVVXNlMVBfTlFBX3Q5T0F5dGRnREpERmw2dWlnSmRIT2gwdFpJbXFSWEIxRHlRUEtRQjg1eTgzemFieXZ1WDhHMU5BT3FMS2RqWmVqSmU2dU5kZkU?oc=5",
-    "outlets": 5,
+    "outlets": 4,
     "match": "headline names \"karavank\""
    },
    {
@@ -439,6 +439,14 @@
    }
   ],
   "grad_vzpenjaca": [
+   {
+    "title": "Ljubljanska vzpenjača v 20 letih prepeljala 7,5 milijona ljudi",
+    "source": "tv3m.si",
+    "date": "2026-12-26T10:11:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeUt6dGZpcUNMc3RZTVR5ZmoycjFiWHp3bHljMGpWdmZZZXdHdnZub3BmaUJaTlp1WHo3azcyVktINzFtdWdtMVlaMms4LTJ3RlZRRVhLZl96dVRmR2VXanBfVTZUbGVOMWdtbmpkT2VUSktGNFd0UzJFOVl3R3FFQllOT1hkOGJtbU9vUE53?oc=5",
+    "outlets": 1,
+    "match": "headline names \"vzpenjac\""
+   },
    {
     "title": "Tirna vzpenjača na Grad vozi že 20 let",
     "source": "MojaObčina.si",
