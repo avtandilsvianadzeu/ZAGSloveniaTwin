@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T15:42:10.293Z",
+ "updated": "2026-12-26T17:24:57.134Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -130,10 +130,10 @@
   ],
   "karavanke_c": [
    {
-    "title": "Vožnja skozi predor Karavanke bo dražja",
-    "source": "Svet24",
-    "date": "2026-12-17T13:51:09.000Z",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5zTndjenJWeFM2eUdsOVljajhKNko2eWNWMzNzdUkyUkJKVlJuYThNRG1uNlBrb3VOejF6LXQ5V08zekdpU2FyZGhUMTFxSE1faDV0NG54dGxUcldYdVhKY2wxcmw1YXBHVERRN3UzRGZaREpEcWR6dEwzdjBMdw?oc=5",
+    "title": "Januarja višje cestnine za prehod skozi predor Karavanke",
+    "source": "https://tv3m.si/",
+    "date": "2026-12-17T13:44:41.000Z",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSkJQTjlUZlZMeEZPVTFzYm9PT3hzTzJ1OGdVRWtfeXRkRWE2dWVTZU42TllxZFNYUHRXQVdST1ViU1U2UnBCNW5qajhndVRQRVpOWl9yTXAtcWxHanFLSklPUVl2a3N5UTlfUDYzQjAyZ2lwM3BiUjdlNnFEVlh6OWVESnlCT2c?oc=5",
     "outlets": 5,
     "match": "headline names \"karavank\""
    },
@@ -288,11 +288,11 @@
     "match": "headline names \"kastelec\""
    },
    {
-    "title": "Predor Kastelec na primorski avtocesti ponovno odprli",
-    "source": "Delo.si",
+    "title": "Po večurni zapori je predor Kastelec znova prevozen",
+    "source": "OBALAplus",
     "date": "2026-07-31T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbmRsdXpVZk9QMUNxZGRvOXg1RzdqUWhtX2twcTIxLXlTZ2ZqSV9Gc2NOOHN0M3ZqLThzM2F1Rm5sVV9pMXdhOWVnZEF5VXRXV05BYTctUVJLME1NWEtkWmNLTHpDcXZUNnpPdVMyWE9KWkFXYTR3VTFlSC0zRVhhbmU2eUE0RVA5ZHRuU0REdm5EU2R6RlN1Uk9nak91bFVm?oc=5",
-    "outlets": 2,
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBBT2VyT2kzbjlMS1ZuUWtENzJONDZCVVJlYXdVd2lnTjhxb0VRVFI3VGdpc05xRzY1ZEx0cWRXNEZudWY1SlZsOFVYdnVIZ1JIRVZBcEhjS0FkTy1pa3pWY25sOElFUFRTa253QkhnZnNIUUVDWmZkTExtMmRwZw?oc=5",
+    "outlets": 1,
     "match": "headline names \"kastelec\""
    }
   ],
@@ -416,16 +416,6 @@
     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOa19CMDNLVVNyMU4zeXpOZkFiWFZfU282VzczYTY2eWxOWUJXa2RIMjFybDl5a0hGMUNrUE1kX2ZIQWxrVlJBOUs4T1FOd0U4M1J5bUt4ck5JUkFPTG9mN3JUVWR1bVNjX3ZHUm5NYUlhbF90OFhIUUNiSjA4SWhTejluMkRNUUg3bTYyWUxidHNoS1FXMktF?oc=5",
     "outlets": 1,
     "match": "headline names \"avce\""
-   }
-  ],
-  "krvavec": [
-   {
-    "title": "Garažna hiša Krvavec: Edina rešitev za nered?",
-    "source": "Dnevnik",
-    "date": "2026-06-23T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPYVVwYkNhM1lQT1BmY3JGUGNmNjZVZ3huS1RXNUJHVmNhVEhYTjBkODF6b1E5dHYtQWdZbWJSNmJFLUFCTmxUMHgxdGlwNEtaUE9XcmNEOF96UVhmTXNZTlNaaUhUbFprTWxZWkhRbzVfcEJGY3Fvd3JWUVppUTJkNF8yYjRQeklDMU5iUXlBcEpDMWdZ?oc=5",
-    "outlets": 1,
-    "match": "headline names \"krvavec\""
    }
   ],
   "velikaplanina": [
