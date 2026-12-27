@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T19:23:42.917Z",
+ "updated": "2026-12-27T20:25:41.024Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -20,6 +20,16 @@
     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5NRGEyelozdS1Zd085cjdzLWFRaTNjajhwV1N4MExLWEVrcEY3Z3VxeHZncG5hM3BDZ2dtWDAxWkFEY0FEOXRHSFBxN09lb29rSW9FNlE5VkRVSm5ZMGFaYndGblR0RndXd3BFNGg3VQ?oc=5",
     "outlets": 1,
     "match": "headline names \"verd\""
+   }
+  ],
+  "strunjan": [
+   {
+    "title": "Mesečev zaliv: Skriti biser slovenske obale, ki ga morate videti",
+    "source": "Najdi.si novice",
+    "date": "2026-08-25T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPa2JzbW5ZU3VXRzYyZGNyTDBZaFhKUEtoZnNnanVFSkZUMW1iSzVPQ2tfTjM1b2hOU3kzNF9iRlBESlczVVJ4SlljTW9aTFV1ZUxJYXJaMzVFM0l6MVljamc0dFdhRTFfOTZENURFM0o1TkFSU2tBTUp6UUhMS2pSdGc0Z2otaVZmOVRjTTBMZC1ORkp0YUo1TnhOUlgyM2tRWHdUY2tjSVoyWm9XRERDX1ZLSTZNY2lpSkRiN3NOVjdXUFFGZlBsdWpFYzdwOGZQWUpHREFFM1BPc3VwRjdjZFhLZVJoTjlCSWc?oc=5",
+    "outlets": 1,
+    "match": "headline names \"mesecev\""
    }
   ],
   "sitarjevec": [
@@ -429,7 +439,7 @@
   "grad_vzpenjaca": [
    {
     "title": "Ljubljanska vzpenjača v 20 letih prepeljala 7,5 milijona ljudi",
-    "source": "https://tv3m.si/",
+    "source": "tv3m.si",
     "date": "2026-12-26T10:11:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeUt6dGZpcUNMc3RZTVR5ZmoycjFiWHp3bHljMGpWdmZZZXdHdnZub3BmaUJaTlp1WHo3azcyVktINzFtdWdtMVlaMms4LTJ3RlZRRVhLZl96dVRmR2VXanBfVTZUbGVOMWdtbmpkT2VUSktGNFd0UzJFOVl3R3FFQllOT1hkOGJtbU9vUE53?oc=5",
     "outlets": 1,
