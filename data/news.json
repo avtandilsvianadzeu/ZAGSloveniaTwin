@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T03:45:51.683Z",
+ "updated": "2026-12-27T04:49:55.754Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -166,7 +166,7 @@
     "source": "24ur.com",
     "date": "2026-09-12T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZWlENnQxSTh2aDdlYUUyVzRIOENka3I0Z2tVclVJSjEwZjE1MmpRRGdDWVRVVXNlMVBfTlFBX3Q5T0F5dGRnREpERmw2dWlnSmRIT2gwdFpJbXFSWEIxRHlRUEtRQjg1eTgzemFieXZ1WDhHMU5BT3FMS2RqWmVqSmU2dU5kZkU?oc=5",
-    "outlets": 3,
+    "outlets": 4,
     "match": "headline names \"karavank\""
    },
    {
@@ -182,7 +182,7 @@
     "source": "Delo.si",
     "date": "2026-08-15T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdURWdFlIRXZfMGlZSFM1cjVMWmZUVjR4WklsXzVScG04ZzN0N1FCaktWLVBrckNkSFRwajAxVm1KNkEzMllDeXRkT3QyRl85eHpXN1hnY2wtOHcyUmV2YklxT3dVbGZDTTZ0S0h2YmJyLTlZWjBkTlV5cm9CRmZoOEFxTQ?oc=5",
-    "outlets": 1,
+    "outlets": 2,
     "match": "headline names \"karavank\""
    },
    {
