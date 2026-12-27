@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T08:58:06.167Z",
+ "updated": "2026-12-27T10:02:32.784Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -33,6 +33,14 @@
    }
   ],
   "sitarjevec": [
+   {
+    "title": "Jaslice v rudniku Sitarjevec: brezplačen ogled le še do srede",
+    "source": "SLO24",
+    "date": "2026-12-27T09:10:17.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5jREFKa0hmaDVxWFZxVlhUVmp4OVMyQnpKTHVpMjh1ZTRQM2JPU3VUYzB6enBkMlN6NE5MU1JkVHhHMDdoZlhMb2J5cENLdG55ZUZ5Y2JqUDR2U1h2SUhoOFhYOTJYQi1yVmc?oc=5",
+    "outlets": 1,
+    "match": "headline names \"sitarjev\""
+   },
    {
     "title": "Nekdanji rudnik Sitarjevec bodo spremenili v nov tematski park",
     "source": "Svet24",
@@ -130,6 +138,14 @@
   ],
   "karavanke_c": [
    {
+    "title": "Popolna zapora predora Karavanke v obe smeri, težave tudi na štajerski avtocesti",
+    "source": "Maribor24.si",
+    "date": "2026-12-27T09:42:40.000Z",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQ2txaW4ycjJmNEx5Q2pLOHB5S0V3Zm9YZUJSV3E5ZnVBSVhIMjU4Zk03ZmdVdjB3ZVhMNEdWTW9ONUxWbHFfUmJXcjI5UzJiaUpfeXB3b1g1ZU5nbUs4emo3V21jQ1NqVFQwSDcyZFg5aW0wX1RzT19xdF9TQnRkNm9mNXZaVDdiSnN6OXcyOVpGcndzRTRJbGdzT0R2aDhZdUlmUkgwLUdfWjRaRUpDbQ?oc=5",
+    "outlets": 2,
+    "match": "headline names \"karavank\""
+   },
+   {
     "title": "Januarja višje cestnine za prehod skozi predor Karavanke",
     "source": "https://tv3m.si/",
     "date": "2026-12-17T13:44:41.000Z",
@@ -146,14 +162,6 @@
     "match": "headline names \"karavank\""
    },
    {
-    "title": "Nočna zapora predora Karavanke",
-    "source": "Gorenjski glas",
-    "date": "2026-12-01T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE95TlkwYWJUaExBX29zUENnNXlRODY0UzNBcWlMTHB6ZFlIYUJudV9Xa0ZWQ2hBOGJfODFRQXk4dGI3VmU1Z2pQaEREaWFycE5hd3I0ZE9DY0pkVnhuaTdXZDJZTUlKMUhCcUR6RGN0WFdTeHZQRk9HY3cwYlU?oc=5",
-    "outlets": 2,
-    "match": "headline names \"karavank\""
-   },
-   {
     "title": "Karavanški predor po 35 letih dobiva novo podobo, tovornjake pa bo pred vstopom nadzoroval termoskener",
     "source": "Gorenjskainfo.com",
     "date": "2026-11-23T08:00:00.000Z",
@@ -162,10 +170,10 @@
     "match": "headline names \"karavansk\""
    },
    {
-    "title": "Predor Karavanke ponovno odprt, na drugih cestah ostaja več težav",
-    "source": "N1 Slovenija",
+    "title": "Predor Karavanke ponovno odprt",
+    "source": "24ur.com",
     "date": "2026-09-12T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRWlWX1hKZURJdThYZE9Rc0cxMU9Md2pic2NWZGlsbFJPS0NrSEdPSnlYbm5TSEZLbU1VWWtsMFEySzVDSnVpWWZwTU05MElQbjJrTG04RWN3T0JBUzdWMjBmbEdoemR3RmlJRG9QajJrVnQ3RnF0TVFjY0NuSllQbURORm9tbWw2OHJIZllmYTVJY25FdU1HWmNWYWFxQk9hYXhnZU1wWXg4aVJvV0RQUFhR?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZWlENnQxSTh2aDdlYUUyVzRIOENka3I0Z2tVclVJSjEwZjE1MmpRRGdDWVRVVXNlMVBfTlFBX3Q5T0F5dGRnREpERmw2dWlnSmRIT2gwdFpJbXFSWEIxRHlRUEtRQjg1eTgzemFieXZ1WDhHMU5BT3FMS2RqWmVqSmU2dU5kZkU?oc=5",
     "outlets": 3,
     "match": "headline names \"karavank\""
    },
@@ -678,14 +686,6 @@
     "source": "Dnevnik",
     "date": "2026-04-23T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNjlGakxBTlQxWlRNblU2RVFiTmFyUEI1cFFlMUNjTGVxNEVoV3pWUnVZdWxrWU1IUHM5cVFxQmtZSTNzaGhfSWo1VTVFOWhjR3hKZVYwOUw2dXFWcWh5Rm5KeUlXSmhOMG9yS1VSbno0Wkl5WkRmcTMwaUV4LUJMb0Y2T3hSWDBzdzJEckRwaHJuYVljTXRLV3I2ZkRoVm5iQlNNdjl1NWFUVVpTYjdqLXRjOA?oc=5",
-    "outlets": 1,
-    "match": "headline names \"gimnazij\""
-   },
-   {
-    "title": "Razrešeni ravnatelj zoper gimnazijo: aroganten ali dosleden? Mnenja deljena",
-    "source": "Svet24",
-    "date": "2026-04-01T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQakZnV2tNcXpYMTdWdl9FUExWMk9VZUhYU0lkWFBNaWg1Y0p3RkcwNkJsU21XSEpwWWFScHNjR1dZX0pKdGp1ZUl3T0hXZlk0U0h6OGFjSnR2OE9WYU5nZXBxRE1kMEhHYlB5Q2FVVlE5dVJmelFnYk5FQ29vOVF2dkNNTUF1dk5rbEdxOG9MT09uOW9CeGdSajFLN2tPUQ?oc=5",
     "outlets": 1,
     "match": "headline names \"gimnazij\""
    },
