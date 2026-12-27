@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T15:13:55.566Z",
+ "updated": "2026-12-27T16:15:47.923Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -26,7 +26,7 @@
    {
     "title": "Jaslice v rudniku Sitarjevec: brezplačen ogled le še do srede",
     "source": "SLO24",
-    "date": "2026-12-27T09:10:17.000Z",
+    "date": "2026-12-27T09:09:48.000Z",
     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5jREFKa0hmaDVxWFZxVlhUVmp4OVMyQnpKTHVpMjh1ZTRQM2JPU3VUYzB6enBkMlN6NE5MU1JkVHhHMDdoZlhMb2J5cENLdG55ZUZ5Y2JqUDR2U1h2SUhoOFhYOTJYQi1yVmc?oc=5",
     "outlets": 1,
     "match": "headline names \"sitarjev\""
@@ -164,7 +164,7 @@
     "source": "24ur.com",
     "date": "2026-09-12T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZWlENnQxSTh2aDdlYUUyVzRIOENka3I0Z2tVclVJSjEwZjE1MmpRRGdDWVRVVXNlMVBfTlFBX3Q5T0F5dGRnREpERmw2dWlnSmRIT2gwdFpJbXFSWEIxRHlRUEtRQjg1eTgzemFieXZ1WDhHMU5BT3FMS2RqWmVqSmU2dU5kZkU?oc=5",
-    "outlets": 3,
+    "outlets": 4,
     "match": "headline names \"karavank\""
    },
    {
@@ -180,7 +180,7 @@
     "source": "Delo.si",
     "date": "2026-08-15T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdURWdFlIRXZfMGlZSFM1cjVMWmZUVjR4WklsXzVScG04ZzN0N1FCaktWLVBrckNkSFRwajAxVm1KNkEzMllDeXRkT3QyRl85eHpXN1hnY2wtOHcyUmV2YklxT3dVbGZDTTZ0S0h2YmJyLTlZWjBkTlV5cm9CRmZoOEFxTQ?oc=5",
-    "outlets": 1,
+    "outlets": 2,
     "match": "headline names \"karavank\""
    },
    {
@@ -516,7 +516,7 @@
     "source": "Primorske novice",
     "date": "2026-12-24T09:39:45.000Z",
     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcWJTY2FIWWFZXy1vQnQxS2cxVzdqTjZXdEtZTlZPVTdDVFFlMzc2R0l6THgzT1FxWmQ4MTFId2hXVnkyY1d5M2NhNXNEMkk0aHVUclFoeDNfZnVFV2tBM1poVkFuUUFVTmNaakR6eTdjckJaRVNpQ052Vi12b0VnUVBEclRhemNHc05mWFhFVXJRWlVpM3IwQWZfRW1uQ3IxZVVTSg?oc=5",
-    "outlets": 3,
+    "outlets": 2,
     "match": "headline names \"cerkn\""
    },
    {
@@ -555,9 +555,9 @@
   "golte": [
    {
     "title": "Na Golteh pripravljeni na zimsko sezono",
-    "source": "Naš čas",
+    "source": "Svet24",
     "date": "2026-10-27T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQlFYamY3dzV4cExtbUJrVnJYRERjVXVyT0ZGZ05Pci1UN1NGaXp1NEpLdWpLZzczZlVDNUtUTlI0ZkFEWVNqZXl1Z21ndjkwaUdrWjE5bzhaWTZFWWE4eWx5Qmp4WjBsNXBOQWpVc3Rmb21XaDdPVDV2VG1TYV9ZMUFyZzRGQQ?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBmTjM2cW9kSHFYXzU5Q3R2MW9GQXZHY1M4WTdTT292QXpHTUlEbl9kZ0xKdzFTMV95d0VqQklQbHdIS3RJdWptQVVjVlI2LUdnZUdXa2JnQ0tqNjNTSG1oM2dWbVlqa21HSkFyMzJ2dy1aUXByR2tHWXFFN0w?oc=5",
     "outlets": 1,
     "match": "headline names \"golte\""
    },
