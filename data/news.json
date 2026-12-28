@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T15:10:20.397Z",
+ "updated": "2026-12-28T16:12:32.766Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -100,14 +100,6 @@
     "match": "headline names \"innorenew\""
    },
    {
-    "title": "InnoRenew CoE, UP IAM organizira konferenco IRIC2026",
-    "source": "Primorske novice",
-    "date": "2026-06-18T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNR1RuY0lOSHRiSnZxMlZEY2VyYmZ0RkExSDNFRnlSUzRtb1Q2el9PRGJoMXFaTlhJTlQ4RDk2eFMzYnFNYTRtbXdfQUVVM1FZN2pvVXkxUjc4dV9LWTBKam8wU2VGZFpzUzNUbmQ4dl9PYmNYR0l6ZnA2VHBwZFg1SDVTeFBvWTB0aE9SYnFJeGwyM1dpQzJJX3VSM3g?oc=5",
-    "outlets": 1,
-    "match": "headline names \"innorenew\""
-   },
-   {
     "title": "ZA BOLJ ZDRAVE IN PRIJETNE STAVBE: InnoRenew CoE in UP IAM z inovativnim projektom 'BUILDWELL'",
     "source": "Regional Obala",
     "date": "2026-01-31T08:00:00.000Z",
@@ -128,14 +120,6 @@
   ],
   "karavanke_c": [
    {
-    "title": "Popolna zapora predora Karavanke v obe smeri, težave tudi na štajerski avtocesti",
-    "source": "Maribor24.si",
-    "date": "2026-12-27T09:42:40.000Z",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQ2txaW4ycjJmNEx5Q2pLOHB5S0V3Zm9YZUJSV3E5ZnVBSVhIMjU4Zk03ZmdVdjB3ZVhMNEdWTW9ONUxWbHFfUmJXcjI5UzJiaUpfeXB3b1g1ZU5nbUs4emo3V21jQ1NqVFQwSDcyZFg5aW0wX1RzT19xdF9TQnRkNm9mNXZaVDdiSnN6OXcyOVpGcndzRTRJbGdzT0R2aDhZdUlmUkgwLUdfWjRaRUpDbQ?oc=5",
-    "outlets": 2,
-    "match": "headline names \"karavank\""
-   },
-   {
     "title": "Januarja višje cestnine za prehod skozi predor Karavanke",
     "source": "https://tv3m.si/",
     "date": "2026-12-17T13:44:41.000Z",
@@ -149,6 +133,14 @@
     "date": "2026-12-03T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLThpQnd6YzYtVEMzaDBqbkVNV1dRQkFQQ3BQTVN4VGdvMk1TWUI5MXRxZWI5RVFHaWxSMW40YXl2WjRJUVF4dmVLTzJETVBfLUdaUnROZTRlbzA2OFpiOENIZWtGa0tMMHFNZjFzSklzdExVd0l4VFRuOWxacnBOdFBRTVdrZE5wODdaSXhXcDhHWUwwRW1QWnFKR0tPRzhoT3VQVXlOczJmQQ?oc=5",
     "outlets": 5,
+    "match": "headline names \"karavank\""
+   },
+   {
+    "title": "Nočna zapora predora Karavanke",
+    "source": "Gorenjski glas",
+    "date": "2026-12-01T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE95TlkwYWJUaExBX29zUENnNXlRODY0UzNBcWlMTHB6ZFlIYUJudV9Xa0ZWQ2hBOGJfODFRQXk4dGI3VmU1Z2pQaEREaWFycE5hd3I0ZE9DY0pkVnhuaTdXZDJZTUlKMUhCcUR6RGN0WFdTeHZQRk9HY3cwYlU?oc=5",
+    "outlets": 2,
     "match": "headline names \"karavank\""
    },
    {
@@ -428,11 +420,11 @@
   ],
   "grad_vzpenjaca": [
    {
-    "title": "Nekoč tarča kritik, danes ena največjih ljubljanskih atrakcij: Grajska vzpenjača praznuje 20 let in podira rekorde",
-    "source": "Telegraf",
-    "date": "2026-12-28T12:00:27.000Z",
-    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQMEZDclR6SVZQaWRzdGhSRzNkQXBRSmZKcy1nX0I3dW1JdjZJTnh3WEdtSDhXQUgtQk5zT0NEUHZzb1VGamxKWHF2N3kxR1RoR1owXzM4UTRiS20walJnYkwyNW9YTlk1RHB6cC1veHBqOUI5c0RSTm8ybUlHOEVyaGRrLXpKY1RoQXctcWh5aXE1Nk5TYUVWcVM2MkwyX3hleWFKWXptMjBXaTg1QjluUnc1UkZMZG5YcHJMX2x6ams5OVEwbFNMWUMxVlRrUQ?oc=5",
-    "outlets": 1,
+    "title": "Ljubljanska vzpenjača praznuje 20 let: Doslej je prepeljala več kot 7,5 milijona potnikov ~",
+    "source": "Portal24",
+    "date": "2026-12-28T15:48:40.000Z",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZUJwWDFsSkd4Y2RjQndSRGRjdG5MZXNXeWNpOTJ0SjhvR1k1TUxPTDFDamktWFhYLVhTZWNEa2liZEN0a0lYSXV0TlFvZnJKcHRmYzFkVHp6WnBabWZRalk4eUo0MkZ6ZFNLamVPVmhqRTRfRzBvYTNiRThuQjJpZlRTU1NYRERFUzdwYkxFa3RjU2NGTHZHRDVkbGlYbjNOZDllTGkyeUJ3OGZ1?oc=5",
+    "outlets": 4,
     "match": "headline names \"vzpenjac\""
    },
    {
@@ -440,14 +432,6 @@
     "source": "RTV SLO",
     "date": "2026-12-28T09:51:11.000Z",
     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVkY5UDF6bE1VWUUzR0Y3aU0yNU8wbFRlb3BOT0hOZDd4cmltZHJENjB1WkloOHlVZDJObEE4azdHcmpqUTA5SFJKRG9zWmhOY3g0bm82eE1JNjFodHlWQ09EX3p5WU4zeXMwN2QyVEtwQS1PRjdvb3djbTNFNUlBWlpNY3RIT0p3NnMyenRweHp2LUNPQ25raQ?oc=5",
-    "outlets": 2,
-    "match": "headline names \"vzpenjac\""
-   },
-   {
-    "title": "Ljubljanska vzpenjača je stara natanko 20 let",
-    "source": "24ur.com",
-    "date": "2026-12-28T06:35:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdFJjWWdfaG9nNHo1S0NzQVRGZHlqOUptNHJJUlVhNUZYMkdZZmp4YlJVbVdudUNfUlVGTkxSV3dBandJelJqMjhHbjAwUEh1Z3JzVGIxSFFhRmZNU012X3RycGFfNXVVM2VWclQza2tIekl2OXRaQjhmdTNaaDV1X2h2cnRlR0FkM0JVX2J0dzY0UQ?oc=5",
     "outlets": 2,
     "match": "headline names \"vzpenjac\""
    },
