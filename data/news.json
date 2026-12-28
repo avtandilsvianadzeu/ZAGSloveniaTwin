@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T19:20:43.107Z",
+ "updated": "2026-12-28T21:25:23.828Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -420,19 +420,19 @@
   ],
   "grad_vzpenjaca": [
    {
+    "title": "20 let vožnje na Ljubljanski grad s tirno vzpenjačo",
+    "source": "RTV SLO",
+    "date": "2026-12-28T20:59:43.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWUR4LUpzX3h3QjhhWDFyd3JFaFE2aVp2WjhPMHVQbGhJQjFURndhSTUzVm5WLTFobldoWWFpUHB0ODZHeTNwZ1ktdkFFMTVmSEhqbnNtNGtxRGZHVjZCRFJNbGhHcFdxTU9IMzBmVXpHVVV5MEpHbURlc0tpN1dTekh1UkpTdE9kY0Y1aHVXRUU5U1Vpd2tVcGhOZ0JTdmY4ME1WQW55ZnZ5bHc?oc=5",
+    "outlets": 2,
+    "match": "headline names \"vzpenjac\""
+   },
+   {
     "title": "Ljubljanska vzpenjača praznuje 20 let: Doslej je prepeljala več kot 7,5 milijona potnikov ~",
     "source": "Portal24",
     "date": "2026-12-28T15:48:36.000Z",
     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZUJwWDFsSkd4Y2RjQndSRGRjdG5MZXNXeWNpOTJ0SjhvR1k1TUxPTDFDamktWFhYLVhTZWNEa2liZEN0a0lYSXV0TlFvZnJKcHRmYzFkVHp6WnBabWZRalk4eUo0MkZ6ZFNLamVPVmhqRTRfRzBvYTNiRThuQjJpZlRTU1NYRERFUzdwYkxFa3RjU2NGTHZHRDVkbGlYbjNOZDllTGkyeUJ3OGZ1?oc=5",
     "outlets": 3,
-    "match": "headline names \"vzpenjac\""
-   },
-   {
-    "title": "20 let tirne vzpenjače na Ljubljanski grad",
-    "source": "RTV SLO",
-    "date": "2026-12-28T09:51:11.000Z",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVkY5UDF6bE1VWUUzR0Y3aU0yNU8wbFRlb3BOT0hOZDd4cmltZHJENjB1WkloOHlVZDJObEE4azdHcmpqUTA5SFJKRG9zWmhOY3g0bm82eE1JNjFodHlWQ09EX3p5WU4zeXMwN2QyVEtwQS1PRjdvb3djbTNFNUlBWlpNY3RIT0p3NnMyenRweHp2LUNPQ25raQ?oc=5",
-    "outlets": 2,
     "match": "headline names \"vzpenjac\""
    },
    {
