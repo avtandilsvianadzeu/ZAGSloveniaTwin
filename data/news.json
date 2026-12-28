@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T06:51:04.325Z",
+ "updated": "2026-12-28T07:53:10.994Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -428,11 +428,19 @@
   ],
   "grad_vzpenjaca": [
    {
-    "title": "Ljubljanska vzpenjača v 20 letih prepeljala 7,5 milijona ljudi",
-    "source": "https://tv3m.si/",
-    "date": "2026-12-26T10:11:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeUt6dGZpcUNMc3RZTVR5ZmoycjFiWHp3bHljMGpWdmZZZXdHdnZub3BmaUJaTlp1WHo3azcyVktINzFtdWdtMVlaMms4LTJ3RlZRRVhLZl96dVRmR2VXanBfVTZUbGVOMWdtbmpkT2VUSktGNFd0UzJFOVl3R3FFQllOT1hkOGJtbU9vUE53?oc=5",
+    "title": "20 let vožnje na Ljubljanski grad s tirno vzpenjačo",
+    "source": "RTV SLO",
+    "date": "2026-12-28T07:31:35.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWUR4LUpzX3h3QjhhWDFyd3JFaFE2aVp2WjhPMHVQbGhJQjFURndhSTUzVm5WLTFobldoWWFpUHB0ODZHeTNwZ1ktdkFFMTVmSEhqbnNtNGtxRGZHVjZCRFJNbGhHcFdxTU9IMzBmVXpHVVV5MEpHbURlc0tpN1dTekh1UkpTdE9kY0Y1aHVXRUU5U1Vpd2tVcGhOZ0JTdmY4ME1WQW55ZnZ5bHc?oc=5",
     "outlets": 1,
+    "match": "headline names \"vzpenjac\""
+   },
+   {
+    "title": "Ljubljanska vzpenjača je stara natanko 20 let",
+    "source": "24ur.com",
+    "date": "2026-12-28T06:35:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdFJjWWdfaG9nNHo1S0NzQVRGZHlqOUptNHJJUlVhNUZYMkdZZmp4YlJVbVdudUNfUlVGTkxSV3dBandJelJqMjhHbjAwUEh1Z3JzVGIxSFFhRmZNU012X3RycGFfNXVVM2VWclQza2tIekl2OXRaQjhmdTNaaDV1X2h2cnRlR0FkM0JVX2J0dzY0UQ?oc=5",
+    "outlets": 2,
     "match": "headline names \"vzpenjac\""
    },
    {
