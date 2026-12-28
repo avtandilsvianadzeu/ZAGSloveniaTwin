@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T21:27:31.221Z",
+ "updated": "2026-12-28T22:29:23.624Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -234,7 +234,7 @@
     "source": "OBALAplus",
     "date": "2026-12-01T10:43:55.000Z",
     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOGV1aXdVN0FqdkN6WmZ0Nm5FOUVWOXFGM1JSNVVnOEM4UkxSWk52cjRXclh6VUcxUEo0dVJJY0toSTROVGUzeDNkbkxoNThEM0VkUHBsSGtCSmo1Z1FXLUVpY2lxckl3WFFDRDBXcXBURXRwSFpETnk0elVWelZzemhyeEVvdlBB?oc=5",
-    "outlets": 2,
+    "outlets": 3,
     "match": "headline names \"kastelec\""
    },
    {
@@ -424,7 +424,7 @@
     "source": "RTV SLO",
     "date": "2026-12-28T20:59:43.000Z",
     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWUR4LUpzX3h3QjhhWDFyd3JFaFE2aVp2WjhPMHVQbGhJQjFURndhSTUzVm5WLTFobldoWWFpUHB0ODZHeTNwZ1ktdkFFMTVmSEhqbnNtNGtxRGZHVjZCRFJNbGhHcFdxTU9IMzBmVXpHVVV5MEpHbURlc0tpN1dTekh1UkpTdE9kY0Y1aHVXRUU5U1Vpd2tVcGhOZ0JTdmY4ME1WQW55ZnZ5bHc?oc=5",
-    "outlets": 2,
+    "outlets": 1,
     "match": "headline names \"vzpenjac\""
    },
    {
@@ -444,11 +444,11 @@
     "match": "headline names \"vzpenjac\""
    },
    {
-    "title": "Podrobnosti prenove vzpenjače na Ljubljanski grad: kje naj bi vozila druga kabina?",
-    "source": "Dnevnik",
-    "date": "2026-05-25T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMVZTekhPazBsckJfRGowMi1CTno0SkdST2EyMFVkOXdyZ0ZFRWpLR29BZGtxalBaTDZaSm1vUXgwc1NHcXk3ay1EbHVmUE0wTHV2RzNiUkltMEU0S1VTdjQ5ZXdpX2pfcnNLNlpneVV6V1VyMHJHR1A4eFE0OUpZQ0ZkalktVS1lY3hEUTRsSzhFQkk?oc=5",
-    "outlets": 1,
+    "title": "20 let tirne vzpenjače na Ljubljanski grad [FOTO]",
+    "source": "Družina",
+    "date": "2026-12-18T04:30:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE85SjRpNkhyUE9sRExMMXVXOTV5YlFqSDhZT2pTU2xZc2lUNVFzRnpNM2NfY2FPRllHTEJvLV83S29CTE5PRE9hVTBlWEFsN0xoSHBqVWhZb0VoNE1KeGtXMU5fTGlIR0FXX3QtTVE0bmdTOXZVaEhGRERQM2w?oc=5",
+    "outlets": 2,
     "match": "headline names \"vzpenjac\""
    },
    {
@@ -706,14 +706,6 @@
     "match": "headline names \"potres\""
    },
    {
-    "title": "Zgodaj zjutraj zabeležen potres, čutili so ga v več krajih",
-    "source": "NaDlani.si",
-    "date": "2026-07-15T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOT29FbHU3YjdFSk5VU3ZnYmhBSXRDVk5DZ1dJaHgxX21SNEM0bEVzQjhMczY3dDBXRHV5clB6Y1RlT0dpaTN0VzVXektZaWtQR0JJdXZFblMwSzUtUXlHRm9GVGg2Wm5sQk4yMm5XRmtXTlNFTU9xUVBKMXYwWGF4ZFJqWkM1N2pQYWU5U0VxSUdmdw?oc=5",
-    "outlets": 1,
-    "match": "headline names \"potres\""
-   },
-   {
     "title": "Močnejši potres blizu Petrinje, čutili so ga tudi v Zagrebu",
     "source": "Siol.net",
     "date": "2026-05-27T07:00:00.000Z",
@@ -736,14 +728,6 @@
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdnh2VmpXd0RORGEzSmkxM3RTTF9vTF9tbWtiYms5NV9EUl82NlVLaUZQXzJac3RmVnBsczg5aWFYV0U0RXZkQzRUN3hUT0p5STk3VFpibzhuR3NGb2tqVS12UXRGSUpHWjF0R3NIay1zMWF6X0l6NDVqdF8tV05pd0R4UVZueDZnLWlKZDVRb3JhQlFKTXlXSmIycTVrTlly?oc=5",
     "outlets": 1,
     "match": "headline names \"potres\""
-   },
-   {
-    "title": "50 let pozneje: spomin na potres, ki je pretresel Furlanijo in Posočje",
-    "source": "24ur.com",
-    "date": "2026-05-06T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYkZMaVd1Y2U3T290NThUU1FDc19Vcmw0MjlYNHZuVzBJTllKMG91SHRMR1U0Uy1hVEhoUGZGVWl1TnV5VTczWHdpaVhhaXZxY2JFYURZTkNnWkxkeWk4TU9ma04zV3FkXzRYaE9tWV82TUExSi1uZXN3OGdxMmE4bWlEdEVQZk5FY3BsLXJ6TzRIemFXX294WlNvYWVJNHdrZ3BjTVJhV2hmVjQyTUtjVg?oc=5",
-    "outlets": 1,
-    "match": "headline names \"potres\""
    }
   ],
   "soca_quake": [
@@ -752,7 +736,7 @@
     "source": "Gorenjskainfo.com",
     "date": "2026-11-21T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNak9VSXFTRnEtZTdfLVZLdXBzVVR1MTVQaEhfZVNxUExwY3JPU25MTkx6amViU2pVWUFCWlB1LXZWa2V5RXpVc2IyR1ljOHNyeTRYQWNhV1g1WTNyVFJ6ZW5TbzBET1pfRWNLTEhWVmVWaUtVSllBS1d5VlY3ZmJtRHFlZkptLUR5UjlUU0NNYnd1YXlyVU11amJuOWw0eW4zRG80UnF0QTRoVEEzWVQ2cA?oc=5",
-    "outlets": 5,
+    "outlets": 6,
     "match": "headline names \"potres\""
    },
    {
