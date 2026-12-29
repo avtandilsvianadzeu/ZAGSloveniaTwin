@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T05:46:39.240Z",
+ "updated": "2026-12-29T06:48:35.279Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -490,7 +490,7 @@
     "source": "Primorske novice",
     "date": "2026-12-24T09:39:45.000Z",
     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcWJTY2FIWWFZXy1vQnQxS2cxVzdqTjZXdEtZTlZPVTdDVFFlMzc2R0l6THgzT1FxWmQ4MTFId2hXVnkyY1d5M2NhNXNEMkk0aHVUclFoeDNfZnVFV2tBM1poVkFuUUFVTmNaakR6eTdjckJaRVNpQ052Vi12b0VnUVBEclRhemNHc05mWFhFVXJRWlVpM3IwQWZfRW1uQ3IxZVVTSg?oc=5",
-    "outlets": 3,
+    "outlets": 2,
     "match": "headline names \"cerkn\""
    },
    {
