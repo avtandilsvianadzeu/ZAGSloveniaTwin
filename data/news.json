@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T03:42:25.245Z",
+ "updated": "2026-12-29T04:44:31.666Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -10,16 +10,6 @@
     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQYkM3c0V4SkRZQS1RUU54SzF6cEUxcHctSDV2bGtNSmdtcDYxdU9TbFd6Wkh1dFUtR3BxRmE5c3BrSkpUZjJ6ekNFemh5SWZmcVp6bFBoYUZRckhBbUN0QUJveGxGUl9FeGhuak44cHJRbThHZWlTUmgzUmwzVTEwWUJkOS1FMjhYTVdiX1ItcVVobUtJRnFJaThRTXVuLVV1dDZmOGJoT0R3QWdabTFmZVNBYUJQTEI1em1JYS00SlVsUEdqUW1ybzhESS1aRTRreW0yUHBlcTdQOXU2VV9RUA?oc=5",
     "outlets": 1,
     "match": "headline names \"ravbarkomand\""
-   }
-  ],
-  "verd": [
-   {
-    "title": "Manipulator / Neznosen hrup pod viaduktom Verd",
-    "source": "Mladina",
-    "date": "2026-10-21T14:55:39.000Z",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5NRGEyelozdS1Zd085cjdzLWFRaTNjajhwV1N4MExLWEVrcEY3Z3VxeHZncG5hM3BDZ2dtWDAxWkFEY0FEOXRHSFBxN09lb29rSW9FNlE5VkRVSm5ZMGFaYndGblR0RndXd3BFNGg3VQ?oc=5",
-    "outlets": 1,
-    "match": "headline names \"verd\""
    }
   ],
   "sitarjevec": [
@@ -500,7 +490,7 @@
     "source": "Primorske novice",
     "date": "2026-12-24T09:39:45.000Z",
     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcWJTY2FIWWFZXy1vQnQxS2cxVzdqTjZXdEtZTlZPVTdDVFFlMzc2R0l6THgzT1FxWmQ4MTFId2hXVnkyY1d5M2NhNXNEMkk0aHVUclFoeDNfZnVFV2tBM1poVkFuUUFVTmNaakR6eTdjckJaRVNpQ052Vi12b0VnUVBEclRhemNHc05mWFhFVXJRWlVpM3IwQWZfRW1uQ3IxZVVTSg?oc=5",
-    "outlets": 2,
+    "outlets": 3,
     "match": "headline names \"cerkn\""
    },
    {
