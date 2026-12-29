@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T04:44:31.666Z",
+ "updated": "2026-12-29T05:46:39.240Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -414,13 +414,13 @@
     "source": "RTV SLO",
     "date": "2026-12-28T20:59:43.000Z",
     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWUR4LUpzX3h3QjhhWDFyd3JFaFE2aVp2WjhPMHVQbGhJQjFURndhSTUzVm5WLTFobldoWWFpUHB0ODZHeTNwZ1ktdkFFMTVmSEhqbnNtNGtxRGZHVjZCRFJNbGhHcFdxTU9IMzBmVXpHVVV5MEpHbURlc0tpN1dTekh1UkpTdE9kY0Y1aHVXRUU5U1Vpd2tVcGhOZ0JTdmY4ME1WQW55ZnZ5bHc?oc=5",
-    "outlets": 2,
+    "outlets": 1,
     "match": "headline names \"vzpenjac\""
    },
    {
     "title": "Ljubljanska vzpenjača praznuje 20 let: Doslej je prepeljala več kot 7,5 milijona potnikov ~",
     "source": "Portal24",
-    "date": "2026-12-28T15:48:36.000Z",
+    "date": "2026-12-28T15:48:40.000Z",
     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZUJwWDFsSkd4Y2RjQndSRGRjdG5MZXNXeWNpOTJ0SjhvR1k1TUxPTDFDamktWFhYLVhTZWNEa2liZEN0a0lYSXV0TlFvZnJKcHRmYzFkVHp6WnBabWZRalk4eUo0MkZ6ZFNLamVPVmhqRTRfRzBvYTNiRThuQjJpZlRTU1NYRERFUzdwYkxFa3RjU2NGTHZHRDVkbGlYbjNOZDllTGkyeUJ3OGZ1?oc=5",
     "outlets": 3,
     "match": "headline names \"vzpenjac\""
@@ -434,11 +434,11 @@
     "match": "headline names \"vzpenjac\""
    },
    {
-    "title": "Podrobnosti prenove vzpenjače na Ljubljanski grad: kje naj bi vozila druga kabina?",
-    "source": "Dnevnik",
-    "date": "2026-05-25T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMVZTekhPazBsckJfRGowMi1CTno0SkdST2EyMFVkOXdyZ0ZFRWpLR29BZGtxalBaTDZaSm1vUXgwc1NHcXk3ay1EbHVmUE0wTHV2RzNiUkltMEU0S1VTdjQ5ZXdpX2pfcnNLNlpneVV6V1VyMHJHR1A4eFE0OUpZQ0ZkalktVS1lY3hEUTRsSzhFQkk?oc=5",
-    "outlets": 1,
+    "title": "20 let tirne vzpenjače na Ljubljanski grad [FOTO]",
+    "source": "Družina",
+    "date": "2026-12-18T04:30:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE85SjRpNkhyUE9sRExMMXVXOTV5YlFqSDhZT2pTU2xZc2lUNVFzRnpNM2NfY2FPRllHTEJvLV83S29CTE5PRE9hVTBlWEFsN0xoSHBqVWhZb0VoNE1KeGtXMU5fTGlIR0FXX3QtTVE0bmdTOXZVaEhGRERQM2w?oc=5",
+    "outlets": 2,
     "match": "headline names \"vzpenjac\""
    },
    {
