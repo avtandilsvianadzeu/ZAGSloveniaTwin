@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T02:40:15.488Z",
+ "updated": "2026-12-29T03:42:25.245Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -412,6 +412,14 @@
   ],
   "grad_vzpenjaca": [
    {
+    "title": "Načrtujete obisk Ljubljanskega gradu? Januarja bo tri dni zaprt, stala bo tudi vzpenjača",
+    "source": "Ljubljanainfo.com",
+    "date": "2026-12-29T03:00:56.000Z",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQaWd3VWl3YlRfNlpoUFVDc3lWeVN0OFlTOW1mYU1CdjZVVW5TX3BWYzVUOVhRTEJzNEF0RTVhRzlYWDU4c08wUXlNcXFicXhaRTViT1N2cldGeUhORnRhNmVUcTdKczd0MUFFYTBHemxxUnd0OFhPUFc4c2JUMkZHVVdSVjRIWVpzaGd0ek1kZEJKZ0UxYTV1SExqZHQ2ZzdiZzBoak1OZkhJTXcxeVIyTnJGVGpJQjVkNnRIbjlNR2JkMUd0R3dicnpHbEplckE?oc=5",
+    "outlets": 1,
+    "match": "headline names \"vzpenjac\""
+   },
+   {
     "title": "20 let vožnje na Ljubljanski grad s tirno vzpenjačo",
     "source": "RTV SLO",
     "date": "2026-12-28T20:59:43.000Z",
@@ -482,14 +490,6 @@
     "source": "Slovenske novice",
     "date": "2026-07-04T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMUxPeXpDWlpJeGVrdmtKSHFkR0F1SVFjQzltZUVXLTcxZ2JtN1E4ZEtXaF9OQ0NuNExkSG5zeG1NOWRPemhvOUpIa0RPSU5ESDhETHNMMkh3UXdzYVJBSkJhS2l5dzB1UjdGMzhYTGc4UmttalJBRnVjcXBNQVMtS3hjMTlVOHZCTHN6OEp6VjViU2VnOE14Y1NmcFh4WmEzVVRfQVc0QllrLTZ0SGdIc0RCZU9sX2l6RE5rYXgzUTZrUlgzbjV1ZEZFQQ?oc=5",
-    "outlets": 1,
-    "match": "headline names \"kranjsk\""
-   },
-   {
-    "title": "Nova sedežnica na Vitranc: Kranjska Gora želi postati celoletni gorski center",
-    "source": "Gorenjskainfo.com",
-    "date": "2026-06-25T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeTNPcVNuOWFBNkY1R3RhN2k1SV81WUNwMDM1LU50MDVqdTMxZnRzRS1qdGZMZkZMaV9sVTFrQno0MUdPX1NNcDFSUkpKcFhpZVdUUmpqVFNQY1NXcnFTRGU2MHJ5TUc0RFV5SXNfaDFqbHhnRi1DTm9oRHFMdTBKZGZtSjhMRVl5Wmpfbm9CVG5iM09EQ2NLYl9TZzU3MjZZZkJ3cE9QNHd2U1JiM05KMUVSeExWVEZpR1NUMjZVUXNkZw?oc=5",
     "outlets": 1,
     "match": "headline names \"kranjsk\""
    }
