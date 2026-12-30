@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T03:38:28.306Z",
+ "updated": "2026-12-30T04:40:27.867Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -122,7 +122,7 @@
     "source": "Gorenjski glas",
     "date": "2026-12-01T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE95TlkwYWJUaExBX29zUENnNXlRODY0UzNBcWlMTHB6ZFlIYUJudV9Xa0ZWQ2hBOGJfODFRQXk4dGI3VmU1Z2pQaEREaWFycE5hd3I0ZE9DY0pkVnhuaTdXZDJZTUlKMUhCcUR6RGN0WFdTeHZQRk9HY3cwYlU?oc=5",
-    "outlets": 1,
+    "outlets": 2,
     "match": "headline names \"karavank\""
    },
    {
@@ -134,10 +134,10 @@
     "match": "headline names \"karavansk\""
    },
    {
-    "title": "Predor Karavanke ponovno odprt",
-    "source": "24ur.com",
+    "title": "Predor Karavanke ponovno odprt, na drugih cestah ostaja več težav",
+    "source": "N1 Slovenija",
     "date": "2026-09-12T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZWlENnQxSTh2aDdlYUUyVzRIOENka3I0Z2tVclVJSjEwZjE1MmpRRGdDWVRVVXNlMVBfTlFBX3Q5T0F5dGRnREpERmw2dWlnSmRIT2gwdFpJbXFSWEIxRHlRUEtRQjg1eTgzemFieXZ1WDhHMU5BT3FMS2RqWmVqSmU2dU5kZkU?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRWlWX1hKZURJdThYZE9Rc0cxMU9Md2pic2NWZGlsbFJPS0NrSEdPSnlYbm5TSEZLbU1VWWtsMFEySzVDSnVpWWZwTU05MElQbjJrTG04RWN3T0JBUzdWMjBmbEdoemR3RmlJRG9QajJrVnQ3RnF0TVFjY0NuSllQbURORm9tbWw2OHJIZllmYTVJY25FdU1HWmNWYWFxQk9hYXhnZU1wWXg4aVJvV0RQUFhR?oc=5",
     "outlets": 4,
     "match": "headline names \"karavank\""
    },
@@ -216,7 +216,7 @@
     "source": "OBALAplus",
     "date": "2026-12-01T10:43:55.000Z",
     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOGV1aXdVN0FqdkN6WmZ0Nm5FOUVWOXFGM1JSNVVnOEM4UkxSWk52cjRXclh6VUcxUEo0dVJJY0toSTROVGUzeDNkbkxoNThEM0VkUHBsSGtCSmo1Z1FXLUVpY2lxckl3WFFDRDBXcXBURXRwSFpETnk0elVWelZzemhyeEVvdlBB?oc=5",
-    "outlets": 3,
+    "outlets": 2,
     "match": "headline names \"kastelec\""
    },
    {
@@ -430,7 +430,7 @@
     "source": "Mestna občina Ljubljana",
     "date": "2026-12-18T11:35:43.000Z",
     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNW9Wa0JxaDVMUmdLZ3Y5N3VSajVoVU9Lbkx4QjNmeXVocVctdjdiOTNQQVpFYXFhMWhfSEpZWEt1MEdHZDVPeXBPUG1WdzRGSEYxd0Vtcmd0RVMwRng4X1pnUThzb0g1ZWNNRUpib0YxajRyWHhVNm4tR1dBNDRfN0F2dDFZcV8xaWc?oc=5",
-    "outlets": 1,
+    "outlets": 4,
     "match": "headline names \"vzpenjac\""
    },
    {
@@ -447,14 +447,6 @@
     "date": "2026-05-19T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOOXA3QmYySnltMHBvXzZTVHdwaGM0YTBNQWUwbzJXZXVieUp2dHczWXpJT3RXMTctelJ6WWUwTEwybUhRMW8yU2FsWkx3aDRfbnYxdDNkTWlaNTBLc1FWd01IZHVrNkN5NElnUENOR2dSamRvRk5VcEZZdXpfLWlIeXlUc3BxYTdtNmc?oc=5",
     "outlets": 1,
-    "match": "headline names \"vzpenjac\""
-   },
-   {
-    "title": "Vzpenjača na ljubljanski grad začasno ne bo obratovala",
-    "source": "Si21",
-    "date": "2026-04-04T10:49:12.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOa1MxdFZQVlJfajNZZks3eE5zWnc2RGdIY25IRE80T2Y3NEZ4MjAzdEdnYUFkMlBGMWgzMFhXUmFVdEtYdE8yWlMzU1FsUEJBbW96dGwzdXExOUVUSmh2bnVfUE1MTG9TcVY5Snh5SWtMdVNWd0pxLUk1ZjJ1S2FDRDNKaHVGblQtUHpOdDZGcEFiRnBZdWF5bFoySTZFbEd3VVIyQVVGb0pQdGMtaHlJTG45MA?oc=5",
-    "outlets": 2,
     "match": "headline names \"vzpenjac\""
    },
    {
