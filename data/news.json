@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T21:22:26.819Z",
+ "updated": "2026-12-30T22:24:17.548Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -193,14 +193,6 @@
    }
   ],
   "sentvid": [
-   {
-    "title": "Predor Šentvid bo nocoj zaprt v obe smeri: preverite obvoz",
-    "source": "domžalec.si",
-    "date": "2026-10-08T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSk9DNGY4NHE2RjR2NE50SVVDLS05T0VKUVBSOGpQOHlHSTZkdlV3eGdCMkdlYXphT0R5STlfNUFmWXo1RE84ekh2d3E1b0RiaDg1Mk84bVNwZ3d1NGEyR01TWXo2UHRHLTd4eExRV2VJbHBTZnplSEgxZENNMkxLWWN5VVVYV2xfRTRvWUo1UGVKYk9QUnJ6dWZ0UQ?oc=5",
-    "outlets": 1,
-    "match": "headline names \"sentvid\""
-   },
    {
     "title": "Na primorki zaradi okvare vozila zaprt vozni pas. Predor Šentvid ponovno odprt",
     "source": "Dnevnik",
@@ -460,11 +452,11 @@
     "match": "headline names \"vzpenjac\""
    },
    {
-    "title": "Podrobnosti prenove vzpenjače na Ljubljanski grad: kje naj bi vozila druga kabina?",
-    "source": "Dnevnik",
-    "date": "2026-05-25T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMVZTekhPazBsckJfRGowMi1CTno0SkdST2EyMFVkOXdyZ0ZFRWpLR29BZGtxalBaTDZaSm1vUXgwc1NHcXk3ay1EbHVmUE0wTHV2RzNiUkltMEU0S1VTdjQ5ZXdpX2pfcnNLNlpneVV6V1VyMHJHR1A4eFE0OUpZQ0ZkalktVS1lY3hEUTRsSzhFQkk?oc=5",
-    "outlets": 1,
+    "title": "20 let tirne vzpenjače na Ljubljanski grad [FOTO]",
+    "source": "Družina",
+    "date": "2026-12-18T04:30:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE85SjRpNkhyUE9sRExMMXVXOTV5YlFqSDhZT2pTU2xZc2lUNVFzRnpNM2NfY2FPRllHTEJvLV83S29CTE5PRE9hVTBlWEFsN0xoSHBqVWhZb0VoNE1KeGtXMU5fTGlIR0FXX3QtTVE0bmdTOXZVaEhGRERQM2w?oc=5",
+    "outlets": 2,
     "match": "headline names \"vzpenjac\""
    },
    {
@@ -706,10 +698,10 @@
     "match": "headline names \"potres\""
    },
    {
-    "title": "Šibek jutranji potres stresel Posočje",
-    "source": "robin.si",
+    "title": "Zgodaj zjutraj zabeležen potres, čutili so ga v več krajih",
+    "source": "NaDlani.si",
     "date": "2026-07-15T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBEVkYtUG5DVEFYYzFzNGxJdmROV3pEZFN3Ul9DY1lRYTZfeFFXZXdGM0U1QXR2aXd5ellVVXh2aWJjRU9GOUF3Z3JRWE14Tk9qWnZfS1JfSDl1eHNGRTBjRDdId3JJUjJlT1F5Y290R1hYcjJDZ2c?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOT29FbHU3YjdFSk5VU3ZnYmhBSXRDVk5DZ1dJaHgxX21SNEM0bEVzQjhMczY3dDBXRHV5clB6Y1RlT0dpaTN0VzVXektZaWtQR0JJdXZFblMwSzUtUXlHRm9GVGg2Wm5sQk4yMm5XRmtXTlNFTU9xUVBKMXYwWGF4ZFJqWkM1N2pQYWU5U0VxSUdmdw?oc=5",
     "outlets": 1,
     "match": "headline names \"potres\""
    },
@@ -726,6 +718,14 @@
     "source": "Regional Obala",
     "date": "2026-05-10T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMWttajY0QmhPaEk0NV9PNmI3NUxYU0NrY0xTUHNYOHBBanc5TzZYb1dEa1VCUTNmRlM2VzdJM2ZpTnFoc1A1OEFUTHU5QVN2OVo2d24zSlc1RVVNd3M0NlFpeGlWd1FRZTMtZENyNlV6TEhWU20yTkhla0Q4MVNxbktHNG5hbUpiajNrMTd3?oc=5",
+    "outlets": 1,
+    "match": "headline names \"potres\""
+   },
+   {
+    "title": "Slovenijo stresel šibek potres",
+    "source": "Svet24",
+    "date": "2026-05-10T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9LcHVrQjJPVVBtU2R3RW9fVHlCU0Y5cGFmVlkwclhGLVR6cWNnMFpyMEN5WXZSbXIxaVlNOVpNUEUwa0dGLVJnYlU0bDdEQlNGZzFBTXhHQnFoRV80ZWpTQlQ1eWVZXzYwOU9vZ3ZGS2w5bE5qcmJR?oc=5",
     "outlets": 1,
     "match": "headline names \"potres\""
    },
