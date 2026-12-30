@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T07:48:33.043Z",
+ "updated": "2026-12-30T08:50:24.472Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -46,6 +46,14 @@
     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOS0o2TmYzalBQT25jU2VIUFZzSmRQWEYxV3E3TjZPYTZ4alNMa1R0TmFLb3JOS2lzR1FaTGI4bnJvanZWUXB0Tk8yZ3JTLThrYWt0eTlkWXdfZTZMdFdOamlUZy0zTmFCS2x2N29QdUM4c0NPQlNYTG1PdVZZZUFVaVkzV3l4eHlJZWFWRmxmM0dGUjVGTVBJZmgtOUIxcldyTm9vb01qVmRoM3Y4TmdSNHlsRnV6RTlWVzQ4Z3dB?oc=5",
     "outlets": 1,
     "match": "headline names \"zavoda za gradbenistvo\""
+   },
+   {
+    "title": "Dan odprtih vrat ZAG: Požarni laboratorij, četrtek 15. 10. 2026 ob 14.00",
+    "source": "MojaObčina.si",
+    "date": "2026-10-15T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQaWZtTHUtQkdrejVDQmtLWnJFV3FvTExxUW9qdlptTlhjQmw4NUtjUnB2amMyQnpvSVJQNWRHcnlzNE54bm5nSG5jTndEaWdKUXRjeTBSWlNEYk5sZ3ZZNlJJS1VxR3RNNmhXMGt0SjVROU4zR0hhTTdRU0o2U3NuU01naUhhVUt5N19XeE1tUVU?oc=5",
+    "outlets": 1,
+    "match": "headline names \"zag\""
    },
    {
     "title": "Zavod za gradbeništvo Slovenije odpira vrata laboratorijev: Kaj vse si boste lahko ogledali?",
@@ -794,14 +802,6 @@
     "source": "Dnevnik",
     "date": "2026-03-03T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTDJ4eTh0V1p6bzdBSG0wS2lQdUtVQTF6Ym5oaWpIa3hmcXVtLUxRZHZvRmI2dmk4aGZ3UzA2ejI5V21hNEN0SzR0QjVZWENlc01uMDZHbWxqb3puckNVTWlqZUFaSHphbGQ4YW02Z05ZMDhTYXVLMl9RTExkX1pSUFhZNUdyTVNncGJJQzlkRkhYM1hWdHNEOVRGRzQ?oc=5",
-    "outlets": 1,
-    "match": "headline names \"nuk\""
-   },
-   {
-    "title": "Super novica za študente! NUK podaljšuje odprtje čitalnice",
-    "source": "Student.si",
-    "date": "2025-12-30T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQY2dpVmJwMEVaM2lLdy10SXNEVzRCVTlhSXBUaVp3MTdqbTlOa09JM053REJsT0JJbDktaDd2OE91SzZ2c2kwY2ItVFpIUmJ3a2tNMTVfWjFYN280Tm1XZGZPbUFZOVNzVXkwelpPTHhsVXBUWmtHMXd1QzRhb2p2U3JvenNOa1RuWUhwb1d5VHVkYzVuMThUa1Vtc0pNT2U5VW14ZTE5MEE0UQ?oc=5",
     "outlets": 1,
     "match": "headline names \"nuk\""
    }
