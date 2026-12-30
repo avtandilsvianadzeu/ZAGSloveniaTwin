@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T15:08:08.954Z",
+ "updated": "2026-12-30T16:10:03.047Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -92,6 +92,14 @@
     "match": "headline names \"innorenew\""
    },
    {
+    "title": "InnoRenew CoE, UP IAM organizira konferenco IRIC2026",
+    "source": "Primorske novice",
+    "date": "2026-06-18T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNR1RuY0lOSHRiSnZxMlZEY2VyYmZ0RkExSDNFRnlSUzRtb1Q2el9PRGJoMXFaTlhJTlQ4RDk2eFMzYnFNYTRtbXdfQUVVM1FZN2pvVXkxUjc4dV9LWTBKam8wU2VGZFpzUzNUbmQ4dl9PYmNYR0l6ZnA2VHBwZFg1SDVTeFBvWTB0aE9SYnFJeGwyM1dpQzJJX3VSM3g?oc=5",
+    "outlets": 1,
+    "match": "headline names \"innorenew\""
+   },
+   {
     "title": "ZA BOLJ ZDRAVE IN PRIJETNE STAVBE: InnoRenew CoE in UP IAM z inovativnim projektom 'BUILDWELL'",
     "source": "Regional Obala",
     "date": "2026-01-31T08:00:00.000Z",
@@ -144,10 +152,10 @@
     "match": "headline names \"karavansk\""
    },
    {
-    "title": "Predor Karavanke ponovno odprt, na drugih cestah ostaja več težav",
-    "source": "N1 Slovenija",
+    "title": "Predor Karavanke ponovno odprt",
+    "source": "24ur.com",
     "date": "2026-09-12T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRWlWX1hKZURJdThYZE9Rc0cxMU9Md2pic2NWZGlsbFJPS0NrSEdPSnlYbm5TSEZLbU1VWWtsMFEySzVDSnVpWWZwTU05MElQbjJrTG04RWN3T0JBUzdWMjBmbEdoemR3RmlJRG9QajJrVnQ3RnF0TVFjY0NuSllQbURORm9tbWw2OHJIZllmYTVJY25FdU1HWmNWYWFxQk9hYXhnZU1wWXg4aVJvV0RQUFhR?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZWlENnQxSTh2aDdlYUUyVzRIOENka3I0Z2tVclVJSjEwZjE1MmpRRGdDWVRVVXNlMVBfTlFBX3Q5T0F5dGRnREpERmw2dWlnSmRIT2gwdFpJbXFSWEIxRHlRUEtRQjg1eTgzemFieXZ1WDhHMU5BT3FMS2RqWmVqSmU2dU5kZkU?oc=5",
     "outlets": 4,
     "match": "headline names \"karavank\""
    },
@@ -226,7 +234,7 @@
     "source": "OBALAplus",
     "date": "2026-12-01T10:43:55.000Z",
     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOGV1aXdVN0FqdkN6WmZ0Nm5FOUVWOXFGM1JSNVVnOEM4UkxSWk52cjRXclh6VUcxUEo0dVJJY0toSTROVGUzeDNkbkxoNThEM0VkUHBsSGtCSmo1Z1FXLUVpY2lxckl3WFFDRDBXcXBURXRwSFpETnk0elVWelZzemhyeEVvdlBB?oc=5",
-    "outlets": 3,
+    "outlets": 2,
     "match": "headline names \"kastelec\""
    },
    {
@@ -444,11 +452,11 @@
     "match": "headline names \"vzpenjac\""
    },
    {
-    "title": "20 let tirne vzpenjače na Ljubljanski grad [FOTO]",
-    "source": "Družina",
-    "date": "2026-12-18T04:30:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE85SjRpNkhyUE9sRExMMXVXOTV5YlFqSDhZT2pTU2xZc2lUNVFzRnpNM2NfY2FPRllHTEJvLV83S29CTE5PRE9hVTBlWEFsN0xoSHBqVWhZb0VoNE1KeGtXMU5fTGlIR0FXX3QtTVE0bmdTOXZVaEhGRERQM2w?oc=5",
-    "outlets": 2,
+    "title": "Podrobnosti prenove vzpenjače na Ljubljanski grad: kje naj bi vozila druga kabina?",
+    "source": "Dnevnik",
+    "date": "2026-05-25T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMVZTekhPazBsckJfRGowMi1CTno0SkdST2EyMFVkOXdyZ0ZFRWpLR29BZGtxalBaTDZaSm1vUXgwc1NHcXk3ay1EbHVmUE0wTHV2RzNiUkltMEU0S1VTdjQ5ZXdpX2pfcnNLNlpneVV6V1VyMHJHR1A4eFE0OUpZQ0ZkalktVS1lY3hEUTRsSzhFQkk?oc=5",
+    "outlets": 1,
     "match": "headline names \"vzpenjac\""
    },
    {
