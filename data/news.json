@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T22:24:17.548Z",
+ "updated": "2026-12-30T23:26:12.602Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -128,6 +128,14 @@
   ],
   "karavanke_c": [
    {
+    "title": "Popolna zapora predora Karavanke v obe smeri, težave tudi na štajerski avtocesti",
+    "source": "Maribor24.si",
+    "date": "2026-12-27T09:39:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQ2txaW4ycjJmNEx5Q2pLOHB5S0V3Zm9YZUJSV3E5ZnVBSVhIMjU4Zk03ZmdVdjB3ZVhMNEdWTW9ONUxWbHFfUmJXcjI5UzJiaUpfeXB3b1g1ZU5nbUs4emo3V21jQ1NqVFQwSDcyZFg5aW0wX1RzT19xdF9TQnRkNm9mNXZaVDdiSnN6OXcyOVpGcndzRTRJbGdzT0R2aDhZdUlmUkgwLUdfWjRaRUpDbQ?oc=5",
+    "outlets": 2,
+    "match": "headline names \"karavank\""
+   },
+   {
     "title": "Januarja višje cestnine za prehod skozi predor Karavanke",
     "source": "https://tv3m.si/",
     "date": "2026-12-17T13:44:41.000Z",
@@ -144,14 +152,6 @@
     "match": "headline names \"karavank\""
    },
    {
-    "title": "Nočna zapora predora Karavanke",
-    "source": "Gorenjski glas",
-    "date": "2026-12-01T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE95TlkwYWJUaExBX29zUENnNXlRODY0UzNBcWlMTHB6ZFlIYUJudV9Xa0ZWQ2hBOGJfODFRQXk4dGI3VmU1Z2pQaEREaWFycE5hd3I0ZE9DY0pkVnhuaTdXZDJZTUlKMUhCcUR6RGN0WFdTeHZQRk9HY3cwYlU?oc=5",
-    "outlets": 1,
-    "match": "headline names \"karavank\""
-   },
-   {
     "title": "Karavanški predor po 35 letih dobiva novo podobo, tovornjake pa bo pred vstopom nadzoroval termoskener",
     "source": "Gorenjskainfo.com",
     "date": "2026-11-23T08:00:00.000Z",
@@ -160,10 +160,10 @@
     "match": "headline names \"karavansk\""
    },
    {
-    "title": "Predor Karavanke ponovno odprt, na drugih cestah ostaja več težav",
-    "source": "N1 Slovenija",
+    "title": "Predor Karavanke ponovno odprt",
+    "source": "24ur.com",
     "date": "2026-09-12T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRWlWX1hKZURJdThYZE9Rc0cxMU9Md2pic2NWZGlsbFJPS0NrSEdPSnlYbm5TSEZLbU1VWWtsMFEySzVDSnVpWWZwTU05MElQbjJrTG04RWN3T0JBUzdWMjBmbEdoemR3RmlJRG9QajJrVnQ3RnF0TVFjY0NuSllQbURORm9tbWw2OHJIZllmYTVJY25FdU1HWmNWYWFxQk9hYXhnZU1wWXg4aVJvV0RQUFhR?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZWlENnQxSTh2aDdlYUUyVzRIOENka3I0Z2tVclVJSjEwZjE1MmpRRGdDWVRVVXNlMVBfTlFBX3Q5T0F5dGRnREpERmw2dWlnSmRIT2gwdFpJbXFSWEIxRHlRUEtRQjg1eTgzemFieXZ1WDhHMU5BT3FMS2RqWmVqSmU2dU5kZkU?oc=5",
     "outlets": 4,
     "match": "headline names \"karavank\""
    },
