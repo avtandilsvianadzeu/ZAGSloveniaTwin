@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T17:12:09.034Z",
+ "updated": "2026-12-30T19:16:00.837Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -160,10 +160,10 @@
     "match": "headline names \"karavansk\""
    },
    {
-    "title": "Predor Karavanke ponovno odprt",
-    "source": "24ur.com",
+    "title": "Predor Karavanke ponovno odprt, na drugih cestah ostaja več težav",
+    "source": "N1 Slovenija",
     "date": "2026-09-12T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZWlENnQxSTh2aDdlYUUyVzRIOENka3I0Z2tVclVJSjEwZjE1MmpRRGdDWVRVVXNlMVBfTlFBX3Q5T0F5dGRnREpERmw2dWlnSmRIT2gwdFpJbXFSWEIxRHlRUEtRQjg1eTgzemFieXZ1WDhHMU5BT3FMS2RqWmVqSmU2dU5kZkU?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRWlWX1hKZURJdThYZE9Rc0cxMU9Md2pic2NWZGlsbFJPS0NrSEdPSnlYbm5TSEZLbU1VWWtsMFEySzVDSnVpWWZwTU05MElQbjJrTG04RWN3T0JBUzdWMjBmbEdoemR3RmlJRG9QajJrVnQ3RnF0TVFjY0NuSllQbURORm9tbWw2OHJIZllmYTVJY25FdU1HWmNWYWFxQk9hYXhnZU1wWXg4aVJvV0RQUFhR?oc=5",
     "outlets": 4,
     "match": "headline names \"karavank\""
    },
@@ -448,7 +448,7 @@
     "source": "Portal24",
     "date": "2026-12-28T15:48:40.000Z",
     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZUJwWDFsSkd4Y2RjQndSRGRjdG5MZXNXeWNpOTJ0SjhvR1k1TUxPTDFDamktWFhYLVhTZWNEa2liZEN0a0lYSXV0TlFvZnJKcHRmYzFkVHp6WnBabWZRalk4eUo0MkZ6ZFNLamVPVmhqRTRfRzBvYTNiRThuQjJpZlRTU1NYRERFUzdwYkxFa3RjU2NGTHZHRDVkbGlYbjNOZDllTGkyeUJ3OGZ1?oc=5",
-    "outlets": 2,
+    "outlets": 4,
     "match": "headline names \"vzpenjac\""
    },
    {
