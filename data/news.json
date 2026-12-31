@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T14:32:34.630Z",
+ "updated": "2026-12-31T15:34:35.231Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -188,7 +188,7 @@
     "source": "Delo.si",
     "date": "2026-08-15T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdURWdFlIRXZfMGlZSFM1cjVMWmZUVjR4WklsXzVScG04ZzN0N1FCaktWLVBrckNkSFRwajAxVm1KNkEzMllDeXRkT3QyRl85eHpXN1hnY2wtOHcyUmV2YklxT3dVbGZDTTZ0S0h2YmJyLTlZWjBkTlV5cm9CRmZoOEFxTQ?oc=5",
-    "outlets": 2,
+    "outlets": 1,
     "match": "headline names \"karavank\""
    },
    {
@@ -201,6 +201,14 @@
    }
   ],
   "sentvid": [
+   {
+    "title": "Predor Šentvid bo nocoj zaprt v obe smeri: preverite obvoz",
+    "source": "domžalec.si",
+    "date": "2026-10-08T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxQblRnLWNxS08tWWFvYXBMWUFrRHMxaTFQUnhYVkdBcjVzX05ZSUtkMzdsOGJicWJENmV2YzJsclpJQlFVUkQtbnR4VHJjS0Fqamw4dkNTY0l6eDJ3T0EzV3FVYTQ4SjF5WXAyYlBwV3B2Y3pJWlAxYmRmZ3dOU3VPaHpKOGg5NDBKeWczdk9wS2pmTGx2MjJnZlNrUjgzSmlGRG5ibTlid21yMVY2X0JGWm5jeUVNbko0WVJ5ODJPc2tvYVBmWXRUX3F2dUZJcjdNcWk4SGRvQ29mZTNvcDdYY3RMOEhhNjFTMlJiSGpXcTRIbTg5eXR2V09Hd3hzbW9WZ0VVUHVkRzZUbi1ONGRmX29OT09VdTdhSjFBeVJxSGJkaHBwVy1abXQ0Q3J2elY1R3YtVWxISHhRUQ?oc=5",
+    "outlets": 1,
+    "match": "headline names \"sentvid\""
+   },
    {
     "title": "Na primorki zaradi okvare vozila zaprt vozni pas. Predor Šentvid ponovno odprt",
     "source": "Dnevnik",
