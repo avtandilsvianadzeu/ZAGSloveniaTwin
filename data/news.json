@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T00:28:13.737Z",
+ "updated": "2026-12-31T01:30:05.402Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -18,14 +18,6 @@
     "source": "SLO24",
     "date": "2026-12-27T09:09:48.000Z",
     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5jREFKa0hmaDVxWFZxVlhUVmp4OVMyQnpKTHVpMjh1ZTRQM2JPU3VUYzB6enBkMlN6NE5MU1JkVHhHMDdoZlhMb2J5cENLdG55ZUZ5Y2JqUDR2U1h2SUhoOFhYOTJYQi1yVmc?oc=5",
-    "outlets": 1,
-    "match": "headline names \"sitarjev\""
-   },
-   {
-    "title": "Nekdanji rudnik Sitarjevec bodo spremenili v nov tematski park",
-    "source": "Svet24",
-    "date": "2026-12-16T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONDBUNEdLVGZNWTVfR2NMQlJMNU1wNm5BS0ppUTluQ0JkVFlpbDNhbnR1aXR6TjAwWF85MFpUTFBWYVVDUHhSWnpTa3dvVkFDYzltQkZRZl9tQ2VPSTd6QkJfRlZERFV0OWNscXk4WXVNekFDc216RlZKTTFFWVRUSk1vT0FwT25ibFlQdGo3TEhDZ3pfblNGV1YzejlZdmdMN3BnTndDbGF5THZ6WTFBdg?oc=5",
     "outlets": 1,
     "match": "headline names \"sitarjev\""
    },
@@ -88,6 +80,14 @@
     "source": "Primorske novice",
     "date": "2026-09-15T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPalMwRmcwaU5Hdjd3MXM0VUZrTDJDa3dJOXVKRVk5RTJfcjQ5Nmh3dGlKdWtxZElQQkZ5WVhvRVNTTEIzUktUdUh6UXYwRmJna3BUcVYxY0RjaEJqeDNoME1ZdUdQQzktVkpZenpUZmt5TXJ6VG90aGtHUzdyRkFCNm1kQ1NIOTk4MElOQjlTV2QwSEY3My00SldYd2p3NmwxUTdWbU5iTEM?oc=5",
+    "outlets": 1,
+    "match": "headline names \"innorenew\""
+   },
+   {
+    "title": "Raziskava o zaščiti lesa na biološki osnovi raziskovalcev UP IAM, InnoRenew CoE, prejela priznanje Editor’s Choice revije Forests",
+    "source": "Primorske novice",
+    "date": "2026-08-08T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQNXFfVjNyZi14WHV5VGNXOGNPZDUwQTZmbGFPT2FVZnk0Z19KTGdNejRkaVFYWWRnMGhta0tKQlAwZ1loWGlmWHJTX3NOZWxONEpfcm1QNWJCT2haVndZbXMtNFZPSjZYdEN3ZU90aWtpeUFhWEpSR2UwWFkxVG5naWdxdy1jME5mcVlQLTJJcklnX2RVVElqZldUaXl1ODAwQld3bVg4d1N3MFhiQ2FydXFGbVdsQ1VJZC1KUGV3YWVnUDhBTnhNZ0dEXzgzWVBFNjNXZ2hWUGdyT1RzbTl6eWZOVEdXd0ZZNnZ3b285WWtTR010NmZIajB5Qm0tbjlnNUE?oc=5",
     "outlets": 1,
     "match": "headline names \"innorenew\""
    },
@@ -185,14 +185,6 @@
    }
   ],
   "sentvid": [
-   {
-    "title": "Predor Šentvid bo nocoj zaprt v obe smeri: preverite obvoz",
-    "source": "domžalec.si",
-    "date": "2026-10-08T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSk9DNGY4NHE2RjR2NE50SVVDLS05T0VKUVBSOGpQOHlHSTZkdlV3eGdCMkdlYXphT0R5STlfNUFmWXo1RE84ekh2d3E1b0RiaDg1Mk84bVNwZ3d1NGEyR01TWXo2UHRHLTd4eExRV2VJbHBTZnplSEgxZENNMkxLWWN5VVVYV2xfRTRvWUo1UGVKYk9QUnJ6dWZ0UQ?oc=5",
-    "outlets": 1,
-    "match": "headline names \"sentvid\""
-   },
    {
     "title": "Na primorki zaradi okvare vozila zaprt vozni pas. Predor Šentvid ponovno odprt",
     "source": "Dnevnik",
