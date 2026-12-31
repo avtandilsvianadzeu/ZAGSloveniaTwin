@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T02:42:38.880Z",
+ "updated": "2026-12-31T03:50:36.327Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -232,9 +232,9 @@
    {
     "title": "Zakaj ob burji predor Kastelec zaprejo samo proti Ljubljani?",
     "source": "OBALAplus",
-    "date": "2026-12-01T10:43:55.000Z",
+    "date": "2026-12-01T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOGV1aXdVN0FqdkN6WmZ0Nm5FOUVWOXFGM1JSNVVnOEM4UkxSWk52cjRXclh6VUcxUEo0dVJJY0toSTROVGUzeDNkbkxoNThEM0VkUHBsSGtCSmo1Z1FXLUVpY2lxckl3WFFDRDBXcXBURXRwSFpETnk0elVWelZzemhyeEVvdlBB?oc=5",
-    "outlets": 2,
+    "outlets": 3,
     "match": "headline names \"kastelec\""
    },
    {
@@ -278,11 +278,11 @@
     "match": "headline names \"kastelec\""
    },
    {
-    "title": "Predor Kastelec na primorski avtocesti ponovno odprli",
-    "source": "Delo.si",
+    "title": "Po večurni zapori je predor Kastelec znova prevozen",
+    "source": "OBALAplus",
     "date": "2026-07-31T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbmRsdXpVZk9QMUNxZGRvOXg1RzdqUWhtX2twcTIxLXlTZ2ZqSV9Gc2NOOHN0M3ZqLThzM2F1Rm5sVV9pMXdhOWVnZEF5VXRXV05BYTctUVJLME1NWEtkWmNLTHpDcXZUNnpPdVMyWE9KWkFXYTR3VTFlSC0zRVhhbmU2eUE0RVA5ZHRuU0REdm5EU2R6RlN1Uk9nak91bFVm?oc=5",
-    "outlets": 2,
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBBT2VyT2kzbjlMS1ZuUWtENzJONDZCVVJlYXdVd2lnTjhxb0VRVFI3VGdpc05xRzY1ZEx0cWRXNEZudWY1SlZsOFVYdnVIZ1JIRVZBcEhjS0FkTy1pa3pWY25sOElFUFRTa253QkhnZnNIUUVDWmZkTExtMmRwZw?oc=5",
+    "outlets": 1,
     "match": "headline names \"kastelec\""
    }
   ],
@@ -452,11 +452,11 @@
     "match": "headline names \"vzpenjac\""
    },
    {
-    "title": "20 let tirne vzpenjače na Ljubljanski grad [FOTO]",
-    "source": "Družina",
-    "date": "2026-12-18T04:30:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE85SjRpNkhyUE9sRExMMXVXOTV5YlFqSDhZT2pTU2xZc2lUNVFzRnpNM2NfY2FPRllHTEJvLV83S29CTE5PRE9hVTBlWEFsN0xoSHBqVWhZb0VoNE1KeGtXMU5fTGlIR0FXX3QtTVE0bmdTOXZVaEhGRERQM2w?oc=5",
-    "outlets": 2,
+    "title": "Podrobnosti prenove vzpenjače na Ljubljanski grad: kje naj bi vozila druga kabina?",
+    "source": "Dnevnik",
+    "date": "2026-05-25T07:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMVZTekhPazBsckJfRGowMi1CTno0SkdST2EyMFVkOXdyZ0ZFRWpLR29BZGtxalBaTDZaSm1vUXgwc1NHcXk3ay1EbHVmUE0wTHV2RzNiUkltMEU0S1VTdjQ5ZXdpX2pfcnNLNlpneVV6V1VyMHJHR1A4eFE0OUpZQ0ZkalktVS1lY3hEUTRsSzhFQkk?oc=5",
+    "outlets": 1,
     "match": "headline names \"vzpenjac\""
    },
    {
