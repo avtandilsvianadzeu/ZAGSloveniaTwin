@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T16:36:48.114Z",
+ "updated": "2026-12-31T19:45:47.059Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -510,40 +510,6 @@
     "match": "headline names \"kranjsk\""
    }
   ],
-  "cerkno_z": [
-   {
-    "title": "Na Cerknem smučarsko sezono uradno odpirajo za božič",
-    "source": "Primorske novice",
-    "date": "2026-12-24T09:39:45.000Z",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcWJTY2FIWWFZXy1vQnQxS2cxVzdqTjZXdEtZTlZPVTdDVFFlMzc2R0l6THgzT1FxWmQ4MTFId2hXVnkyY1d5M2NhNXNEMkk0aHVUclFoeDNfZnVFV2tBM1poVkFuUUFVTmNaakR6eTdjckJaRVNpQ052Vi12b0VnUVBEclRhemNHc05mWFhFVXJRWlVpM3IwQWZfRW1uQ3IxZVVTSg?oc=5",
-    "outlets": 2,
-    "match": "headline names \"cerkn\""
-   },
-   {
-    "title": "Na Smučišču Cerkno prve smučarje pričakujejo v drugi polovici decembra",
-    "source": "www.primorski.eu",
-    "date": "2026-10-28T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbUk3bnM3TnNGLWh1Wk9pUGdZQUd3SVU2U0ZfR2lQdXBsVnJ1MDRvSGtzLUtPSGZqTlQ4WUpfQzl0em1oQS1IZG1QMGxqOHdRTWxDTXo0UFBVdkd1V25ZcUJHc1dVT2xrRXh0dHFhT09naVVpWHdPMy12NDBXNzJJYU9tYWFTNEVuTzZEU1doYjRrSDBaOG42b0FKMW9ETHRqUXRvUjdGa254c291?oc=5",
-    "outlets": 1,
-    "match": "headline names \"cerkn\""
-   },
-   {
-    "title": "Smučišče Cerkno v nedeljo odpira še preostale proge, med novostmi otroški vrtec in sankališče",
-    "source": "Radio Robin",
-    "date": "2026-01-08T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOb0hkRDBscF9rQy1FRmgybDNCOEZWLTc2X0x1ZFl1Q0hoZWoyLVJyY0wxQXJZekYwSndUSUJHeldoUVJfeURSaUYtN0N5cllmRG9qR1FvZzkyRFVrSWdaN1gxMlIzVmJDODFLVl83SE10dFM0cF9IOFk3WDI1U3RyVG5tVFlicy1VeGZCRC16VFZnT1dVekRsdTRxWE5yYk80NzNIN2RUTF9vZFB6N1NPWHNGSklxRENOQ1o1QVU5NU9Za1lUV2h0Qg?oc=5",
-    "outlets": 1,
-    "match": "headline names \"cerkn\""
-   },
-   {
-    "title": "Smučišče Cerkno vabi na bele strmine: začenja se smučarska sezona 2025/26",
-    "source": "Izvozniki.si",
-    "date": "2026-01-02T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPT1dwbXhhOW84NjhCU3cxWkVOYVQ2eVRudFZZQXZ3OUlSdlV2cjN4dHRPQWpHSVYxMk5iV2RwVmZHakQ0MkFoVi1vSlBCU1gtR1dMQ2UtT2dBaUZ0MW94c1huX294ZjZfcms2cnE1VW1aRnNMMmZ2UXVLX0lqaHVwd0V0VGljenZ2b2E0QXJxbEpLM29lNWQtb05GNzd0Vl9ockI2SjduVVEzRld1ekg0dlBoNW0zY1lwR1VKdEx4VV9RNEZTX3lxZXRR?oc=5",
-    "outlets": 1,
-    "match": "headline names \"cerkn\""
-   }
-  ],
   "golte": [
    {
     "title": "Na Golteh pripravljeni na zimsko sezono",
@@ -655,14 +621,6 @@
    }
   ],
   "ss_kocevje": [
-   {
-    "title": "Nekdanji ravnatelj kočevske gimnazije zavrnjen na sodišču",
-    "source": "E-utrip",
-    "date": "2026-04-24T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVGZrYU85N0lZT3Nibk5TRmNUbTllcUxPb09sdnNmZzM2QzB2RDBfbmx1ZloyNklJcU8xTU1CRFYxVENzWjFTeG5Bc0ZmeUIxV2J6d1ZEaC1CdEFDd0U0RURkZ3IxZmhHVHlsaFN0NFlZTVdrMTd2WWV3aGx6ajE3Q19iZw?oc=5",
-    "outlets": 1,
-    "match": "headline names \"gimnazij\""
-   },
    {
     "title": "Sodišče zavrnilo tožbo ravnatelja Pečana zoper Gimnazijo Kočevje",
     "source": "Dnevnik",
