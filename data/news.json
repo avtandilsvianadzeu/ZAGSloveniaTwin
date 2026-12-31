@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T21:49:44.628Z",
+ "updated": "2026-12-31T23:55:37.361Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -250,7 +250,7 @@
     "source": "OBALAplus",
     "date": "2026-12-01T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOGV1aXdVN0FqdkN6WmZ0Nm5FOUVWOXFGM1JSNVVnOEM4UkxSWk52cjRXclh6VUcxUEo0dVJJY0toSTROVGUzeDNkbkxoNThEM0VkUHBsSGtCSmo1Z1FXLUVpY2lxckl3WFFDRDBXcXBURXRwSFpETnk0elVWelZzemhyeEVvdlBB?oc=5",
-    "outlets": 2,
+    "outlets": 3,
     "match": "headline names \"kastelec\""
    },
    {
@@ -520,6 +520,14 @@
     "match": "headline names \"cerkn\""
    },
    {
+    "title": "Smučarski center Cerkno bo za božič odprl vrata",
+    "source": "krizisce.si",
+    "date": "2026-12-24T08:42:39.000Z",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWWhuWGxSaC14X081bzlBV3pUNHc4VWdXSnpzek5oQ2ItNVA4VUNmV0NPSTk5anAwNXd4bkVBOE9aMjBHVXRGTEgzQlBQbWRodkZNUUhnTEZjY05QYWJYa043a2FyMzBoclJXcG81dkplUURmWEJIeXhVYnZ1NU1Ja3lSeG8tVHF0bXZiOW1XcHpPOTBoZ1E?oc=5",
+    "outlets": 1,
+    "match": "headline names \"cerkn\""
+   },
+   {
     "title": "Na Smučišču Cerkno prve smučarje pričakujejo v drugi polovici decembra",
     "source": "www.primorski.eu",
     "date": "2026-10-28T07:00:00.000Z",
@@ -582,7 +590,7 @@
    {
     "title": "Bo smučišče Kanin zaživelo že prihodnjo zimo?",
     "source": "RTV SLO",
-    "date": "2026-12-15T14:13:35.000Z",
+    "date": "2026-12-15T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPT0Ffa0t6UWJOTVd5T2FQbDVnNnhsMm9lc1F5OEgwWDdhMHR1VG9IeFNXa0tpSEF6SVIyLTJYeWg0bHIzZDFpTlQzUlF0dkp5X3hDXy1hSWZrX3hwLVhMWUQ2bF9WUklUVXVXZGZHSTZ0VEdxRlBOM20zMGdhX0NlUElENFFFT3o0RVZTMG1WUlJveXpNUHpsRk1pWXdETjJwbWQ3aQ?oc=5",
     "outlets": 1,
     "match": "headline names \"kanin\""
