@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T04:58:27.054Z",
+ "updated": "2026-12-31T06:06:17.650Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -703,14 +703,6 @@
     "date": "2026-07-15T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQlpETnI5ZVhvTm1qYVlta3Z5VDRac2JGNTZQTnhOUHQ2aTJFUEtxRVAzRU9uTkZrODIzVmlha1FPSUpNaEJiandxb2RXLWZTTk5TbXRYZmpNMUh4UVlkQklWMHYwRjlQOGZYd20talpGc2V1MTZGS2V0b0tqeF9QaDIwZWV6UUYzTlE?oc=5",
     "outlets": 2,
-    "match": "headline names \"potres\""
-   },
-   {
-    "title": "Zgodaj zjutraj zabeležen potres, čutili so ga v več krajih",
-    "source": "NaDlani.si",
-    "date": "2026-07-15T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOT29FbHU3YjdFSk5VU3ZnYmhBSXRDVk5DZ1dJaHgxX21SNEM0bEVzQjhMczY3dDBXRHV5clB6Y1RlT0dpaTN0VzVXektZaWtQR0JJdXZFblMwSzUtUXlHRm9GVGg2Wm5sQk4yMm5XRmtXTlNFTU9xUVBKMXYwWGF4ZFJqWkM1N2pQYWU5U0VxSUdmdw?oc=5",
-    "outlets": 1,
     "match": "headline names \"potres\""
    },
    {
