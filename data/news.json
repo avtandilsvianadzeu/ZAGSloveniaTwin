@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T08:18:40.528Z",
+ "updated": "2026-12-31T09:20:27.270Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -18,14 +18,6 @@
     "source": "SLO24",
     "date": "2026-12-27T09:09:48.000Z",
     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5jREFKa0hmaDVxWFZxVlhUVmp4OVMyQnpKTHVpMjh1ZTRQM2JPU3VUYzB6enBkMlN6NE5MU1JkVHhHMDdoZlhMb2J5cENLdG55ZUZ5Y2JqUDR2U1h2SUhoOFhYOTJYQi1yVmc?oc=5",
-    "outlets": 1,
-    "match": "headline names \"sitarjev\""
-   },
-   {
-    "title": "Nekdanji rudnik Sitarjevec bodo spremenili v nov tematski park",
-    "source": "Svet24",
-    "date": "2026-12-16T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONDBUNEdLVGZNWTVfR2NMQlJMNU1wNm5BS0ppUTluQ0JkVFlpbDNhbnR1aXR6TjAwWF85MFpUTFBWYVVDUHhSWnpTa3dvVkFDYzltQkZRZl9tQ2VPSTd6QkJfRlZERFV0OWNscXk4WXVNekFDc216RlZKTTFFWVRUSk1vT0FwT25ibFlQdGo3TEhDZ3pfblNGV1YzejlZdmdMN3BnTndDbGF5THZ6WTFBdg?oc=5",
     "outlets": 1,
     "match": "headline names \"sitarjev\""
    },
