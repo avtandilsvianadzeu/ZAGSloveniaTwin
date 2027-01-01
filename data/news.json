@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T07:11:26.479Z",
+ "updated": "2027-01-01T08:14:03.152Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -76,6 +76,14 @@
   ],
   "innorenew": [
    {
+    "title": "InnoRenew CoE, UP IAM izvedel izobraževanje o Novem evropskem Bauhausu v okviru mikrodokazil",
+    "source": "Primorske novice",
+    "date": "2026-12-15T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRlkteGNQSk5zYXNfc0ZkSVhVemlRVUVHa3BsR3JvXzVKcnVSNWcyNy1VME02QkNKczd4bWxaYWVVdXhaZ29YQ1k4WTBza29OdURmeG5iZkRfV0tOZFFnT3R5XzRQcG9uS2ljWWxYR2NqN2JBLVpkajdkMmJCSm5GYmFEXzRXUV9wQzVqbmdvQmI3dHRodG93WlgyUkt5ZEE3ampNbnhxTkpTS21QZTJVZDRYVHVyQzFFYkdJSE5CRkhYX0ZNU0t6S1YyVWhXQTZYWXc?oc=5",
+    "outlets": 1,
+    "match": "headline names \"innorenew\""
+   },
+   {
     "title": "V Izoli uspešna izvedba Mednarodne konference InnoRenew CoE 2026",
     "source": "Primorske novice",
     "date": "2026-11-07T08:00:00.000Z",
@@ -140,7 +148,7 @@
     "source": "24ur.com",
     "date": "2027-01-01T06:54:14.000Z",
     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZE56WmlsbExINkwxRzdKMzJVQ0FRTkw2RS16T202VzktS0l2cjBycmw0LUZRWm43bWNXaVE2M1Fxd3M4cnoxcXNEd1p2SUdJVEFJa3BHV1hvMkRQOG5pNUZsYUxhRjRzOENUMjBjTnVpV1Rhc1EyUTRNaV8wTTdDNlpuOU5LaEZQZGpGaG1yV3ZLQ1BrVVE?oc=5",
-    "outlets": 3,
+    "outlets": 2,
     "match": "headline names \"karavank\""
    },
    {
@@ -176,10 +184,10 @@
     "match": "headline names \"karavansk\""
    },
    {
-    "title": "Predor Karavanke ponovno odprt, na drugih cestah ostaja več težav",
-    "source": "N1 Slovenija",
+    "title": "Predor Karavanke proti Avstriji ponovno odprt",
+    "source": "Siol.net",
     "date": "2026-09-12T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRWlWX1hKZURJdThYZE9Rc0cxMU9Md2pic2NWZGlsbFJPS0NrSEdPSnlYbm5TSEZLbU1VWWtsMFEySzVDSnVpWWZwTU05MElQbjJrTG04RWN3T0JBUzdWMjBmbEdoemR3RmlJRG9QajJrVnQ3RnF0TVFjY0NuSllQbURORm9tbWw2OHJIZllmYTVJY25FdU1HWmNWYWFxQk9hYXhnZU1wWXg4aVJvV0RQUFhR?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWERjRlBFT1l0NXJYLVI4eTZ2R25EQ3p6c055NTlTWkVQSkhNZHgxbmstemJuS0xaMEN2akN0V0lGc1dVWjFoN2lIVXJNRVl1WHRWMU1zRGdNQkZSeHhHbExPbGo4amlyaXc1SktsM3I3NVB5dUhYcFhOcUtXMGw5Q3NBc0ZxTk90YUtXSzdVWm9uTkt1RHJDSW9Lb19hbkhvSmNV?oc=5",
     "outlets": 3,
     "match": "headline names \"karavank\""
    },
@@ -462,7 +470,7 @@
    {
     "title": "Tirna vzpenjača na Grad vozi že 20 let",
     "source": "Mestna občina Ljubljana",
-    "date": "2026-12-18T11:35:43.000Z",
+    "date": "2026-12-18T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNW9Wa0JxaDVMUmdLZ3Y5N3VSajVoVU9Lbkx4QjNmeXVocVctdjdiOTNQQVpFYXFhMWhfSEpZWEt1MEdHZDVPeXBPUG1WdzRGSEYxd0Vtcmd0RVMwRng4X1pnUThzb0g1ZWNNRUpib0YxajRyWHhVNm4tR1dBNDRfN0F2dDFZcV8xaWc?oc=5",
     "outlets": 4,
     "match": "headline names \"vzpenjac\""
