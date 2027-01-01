@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T14:27:32.896Z",
+ "updated": "2027-01-01T15:31:48.107Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -160,11 +160,11 @@
     "match": "headline names \"karavank\""
    },
    {
-    "title": "Spremembe cestnin s 1. januarjem 2027 - predor Karavanke",
-    "source": "Promet.si",
-    "date": "2026-12-18T07:35:55.000Z",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNWgwalFmX3hHa2pjd0k0NlAydXdISUdHMTZqbHBMTmNQZnhGeWd6cjBZUkFBazNmTWp2T3BBMG5FZks3dWhXaUl4Z0ZzMXgwZFNBUmNiSkxkUlFIQUotYms4R1NxZEQ0eUt4WmVnbGk4dWVabmNpTUlwQUpkclJtbW1hMnE?oc=5",
-    "outlets": 4,
+    "title": "Januarja višje cestnine za prehod skozi predor Karavanke",
+    "source": "https://tv3m.si/",
+    "date": "2026-12-17T13:44:41.000Z",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSkJQTjlUZlZMeEZPVTFzYm9PT3hzTzJ1OGdVRWtfeXRkRWE2dWVTZU42TllxZFNYUHRXQVdST1ViU1U2UnBCNW5qajhndVRQRVpOWl9yTXAtcWxHanFLSklPUVl2a3N5UTlfUDYzQjAyZ2lwM3BiUjdlNnFEVlh6OWVESnlCT2c?oc=5",
+    "outlets": 3,
     "match": "headline names \"karavank\""
    },
    {
@@ -470,7 +470,7 @@
    {
     "title": "Tirna vzpenjača na Grad vozi že 20 let",
     "source": "Mestna občina Ljubljana",
-    "date": "2026-12-18T08:00:00.000Z",
+    "date": "2026-12-18T11:35:43.000Z",
     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNW9Wa0JxaDVMUmdLZ3Y5N3VSajVoVU9Lbkx4QjNmeXVocVctdjdiOTNQQVpFYXFhMWhfSEpZWEt1MEdHZDVPeXBPUG1WdzRGSEYxd0Vtcmd0RVMwRng4X1pnUThzb0g1ZWNNRUpib0YxajRyWHhVNm4tR1dBNDRfN0F2dDFZcV8xaWc?oc=5",
     "outlets": 4,
     "match": "headline names \"vzpenjac\""
