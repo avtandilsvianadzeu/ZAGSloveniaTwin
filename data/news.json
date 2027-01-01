@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T23:55:37.361Z",
+ "updated": "2027-01-01T00:57:24.911Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -18,6 +18,14 @@
     "source": "SLO24",
     "date": "2026-12-27T09:09:48.000Z",
     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5jREFKa0hmaDVxWFZxVlhUVmp4OVMyQnpKTHVpMjh1ZTRQM2JPU3VUYzB6enBkMlN6NE5MU1JkVHhHMDdoZlhMb2J5cENLdG55ZUZ5Y2JqUDR2U1h2SUhoOFhYOTJYQi1yVmc?oc=5",
+    "outlets": 1,
+    "match": "headline names \"sitarjev\""
+   },
+   {
+    "title": "Nekdanji rudnik Sitarjevec bodo spremenili v nov tematski park",
+    "source": "Svet24",
+    "date": "2026-12-16T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONDBUNEdLVGZNWTVfR2NMQlJMNU1wNm5BS0ppUTluQ0JkVFlpbDNhbnR1aXR6TjAwWF85MFpUTFBWYVVDUHhSWnpTa3dvVkFDYzltQkZRZl9tQ2VPSTd6QkJfRlZERFV0OWNscXk4WXVNekFDc216RlZKTTFFWVRUSk1vT0FwT25ibFlQdGo3TEhDZ3pfblNGV1YzejlZdmdMN3BnTndDbGF5THZ6WTFBdg?oc=5",
     "outlets": 1,
     "match": "headline names \"sitarjev\""
    },
@@ -67,14 +75,6 @@
    }
   ],
   "innorenew": [
-   {
-    "title": "InnoRenew CoE, UP IAM izvedel izobraževanje o Novem evropskem Bauhausu v okviru mikrodokazil",
-    "source": "Primorske novice",
-    "date": "2026-12-15T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRlkteGNQSk5zYXNfc0ZkSVhVemlRVUVHa3BsR3JvXzVKcnVSNWcyNy1VME02QkNKczd4bWxaYWVVdXhaZ29YQ1k4WTBza29OdURmeG5iZkRfV0tOZFFnT3R5XzRQcG9uS2ljWWxYR2NqN2JBLVpkajdkMmJCSm5GYmFEXzRXUV9wQzVqbmdvQmI3dHRodG93WlgyUkt5ZEE3ampNbnhxTkpTS21QZTJVZDRYVHVyQzFFYkdJSE5CRkhYX0ZNU0t6S1YyVWhXQTZYWXc?oc=5",
-    "outlets": 1,
-    "match": "headline names \"innorenew\""
-   },
    {
     "title": "V Izoli uspešna izvedba Mednarodne konference InnoRenew CoE 2026",
     "source": "Primorske novice",
