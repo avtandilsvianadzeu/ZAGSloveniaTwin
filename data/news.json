@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T06:09:20.657Z",
+ "updated": "2027-01-01T07:11:26.479Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -76,14 +76,6 @@
   ],
   "innorenew": [
    {
-    "title": "InnoRenew CoE, UP IAM izvedel izobraževanje o Novem evropskem Bauhausu v okviru mikrodokazil",
-    "source": "Primorske novice",
-    "date": "2026-12-15T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRlkteGNQSk5zYXNfc0ZkSVhVemlRVUVHa3BsR3JvXzVKcnVSNWcyNy1VME02QkNKczd4bWxaYWVVdXhaZ29YQ1k4WTBza29OdURmeG5iZkRfV0tOZFFnT3R5XzRQcG9uS2ljWWxYR2NqN2JBLVpkajdkMmJCSm5GYmFEXzRXUV9wQzVqbmdvQmI3dHRodG93WlgyUkt5ZEE3ampNbnhxTkpTS21QZTJVZDRYVHVyQzFFYkdJSE5CRkhYX0ZNU0t6S1YyVWhXQTZYWXc?oc=5",
-    "outlets": 1,
-    "match": "headline names \"innorenew\""
-   },
-   {
     "title": "V Izoli uspešna izvedba Mednarodne konference InnoRenew CoE 2026",
     "source": "Primorske novice",
     "date": "2026-11-07T08:00:00.000Z",
@@ -144,6 +136,14 @@
   ],
   "karavanke_c": [
    {
+    "title": "Cestnina za predor Karavanke dražja za 30 centov",
+    "source": "24ur.com",
+    "date": "2027-01-01T06:54:14.000Z",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZE56WmlsbExINkwxRzdKMzJVQ0FRTkw2RS16T202VzktS0l2cjBycmw0LUZRWm43bWNXaVE2M1Fxd3M4cnoxcXNEd1p2SUdJVEFJa3BHV1hvMkRQOG5pNUZsYUxhRjRzOENUMjBjTnVpV1Rhc1EyUTRNaV8wTTdDNlpuOU5LaEZQZGpGaG1yV3ZLQ1BrVVE?oc=5",
+    "outlets": 3,
+    "match": "headline names \"karavank\""
+   },
+   {
     "title": "Popolna zapora predora Karavanke v obe smeri, težave tudi na štajerski avtocesti",
     "source": "Maribor24.si",
     "date": "2026-12-27T09:39:00.000Z",
@@ -152,11 +152,11 @@
     "match": "headline names \"karavank\""
    },
    {
-    "title": "Januarja višje cestnine za prehod skozi predor Karavanke",
-    "source": "https://tv3m.si/",
-    "date": "2026-12-17T13:44:41.000Z",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSkJQTjlUZlZMeEZPVTFzYm9PT3hzTzJ1OGdVRWtfeXRkRWE2dWVTZU42TllxZFNYUHRXQVdST1ViU1U2UnBCNW5qajhndVRQRVpOWl9yTXAtcWxHanFLSklPUVl2a3N5UTlfUDYzQjAyZ2lwM3BiUjdlNnFEVlh6OWVESnlCT2c?oc=5",
-    "outlets": 5,
+    "title": "Spremembe cestnin s 1. januarjem 2027 - predor Karavanke",
+    "source": "Promet.si",
+    "date": "2026-12-18T07:35:55.000Z",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNWgwalFmX3hHa2pjd0k0NlAydXdISUdHMTZqbHBMTmNQZnhGeWd6cjBZUkFBazNmTWp2T3BBMG5FZks3dWhXaUl4Z0ZzMXgwZFNBUmNiSkxkUlFIQUotYms4R1NxZEQ0eUt4WmVnbGk4dWVabmNpTUlwQUpkclJtbW1hMnE?oc=5",
+    "outlets": 4,
     "match": "headline names \"karavank\""
    },
    {
@@ -180,7 +180,7 @@
     "source": "N1 Slovenija",
     "date": "2026-09-12T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRWlWX1hKZURJdThYZE9Rc0cxMU9Md2pic2NWZGlsbFJPS0NrSEdPSnlYbm5TSEZLbU1VWWtsMFEySzVDSnVpWWZwTU05MElQbjJrTG04RWN3T0JBUzdWMjBmbEdoemR3RmlJRG9QajJrVnQ3RnF0TVFjY0NuSllQbURORm9tbWw2OHJIZllmYTVJY25FdU1HWmNWYWFxQk9hYXhnZU1wWXg4aVJvV0RQUFhR?oc=5",
-    "outlets": 4,
+    "outlets": 3,
     "match": "headline names \"karavank\""
    },
    {
@@ -196,14 +196,6 @@
     "source": "Delo.si",
     "date": "2026-08-15T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdURWdFlIRXZfMGlZSFM1cjVMWmZUVjR4WklsXzVScG04ZzN0N1FCaktWLVBrckNkSFRwajAxVm1KNkEzMllDeXRkT3QyRl85eHpXN1hnY2wtOHcyUmV2YklxT3dVbGZDTTZ0S0h2YmJyLTlZWjBkTlV5cm9CRmZoOEFxTQ?oc=5",
-    "outlets": 1,
-    "match": "headline names \"karavank\""
-   },
-   {
-    "title": "Predor Karavanke spet odprt, goreče vozilo zaprlo štajersko avtocesto",
-    "source": "Siol.net",
-    "date": "2026-08-10T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMEJoMjduLWZZYkd6MnJhVllYNWV0NFNfd0pMWG9sRUM4eVA4bTlQMDVwcTZLVGo0QkVwRGJ3c0IwUDgyY0ExRzIxTWpmU0hTelQ3R0NadEVEaGtSemlMdGdqUF85eTZLUk9RWWJ1c1NHbUxpYWppNVJvOURIbmEwM2ZMN01sWlVKT0JoeDVBMnRiMWs?oc=5",
     "outlets": 2,
     "match": "headline names \"karavank\""
    }
@@ -525,14 +517,6 @@
     "date": "2026-12-24T09:39:45.000Z",
     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcWJTY2FIWWFZXy1vQnQxS2cxVzdqTjZXdEtZTlZPVTdDVFFlMzc2R0l6THgzT1FxWmQ4MTFId2hXVnkyY1d5M2NhNXNEMkk0aHVUclFoeDNfZnVFV2tBM1poVkFuUUFVTmNaakR6eTdjckJaRVNpQ052Vi12b0VnUVBEclRhemNHc05mWFhFVXJRWlVpM3IwQWZfRW1uQ3IxZVVTSg?oc=5",
     "outlets": 2,
-    "match": "headline names \"cerkn\""
-   },
-   {
-    "title": "Smučarski center Cerkno bo za božič odprl vrata",
-    "source": "krizisce.si",
-    "date": "2026-12-24T08:42:39.000Z",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWWhuWGxSaC14X081bzlBV3pUNHc4VWdXSnpzek5oQ2ItNVA4VUNmV0NPSTk5anAwNXd4bkVBOE9aMjBHVXRGTEgzQlBQbWRodkZNUUhnTEZjY05QYWJYa043a2FyMzBoclJXcG81dkplUURmWEJIeXhVYnZ1NU1Ja3lSeG8tVHF0bXZiOW1XcHpPOTBoZ1E?oc=5",
-    "outlets": 1,
     "match": "headline names \"cerkn\""
    },
    {
