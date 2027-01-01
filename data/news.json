@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T04:05:19.487Z",
+ "updated": "2027-01-01T05:07:23.567Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -520,6 +520,14 @@
     "match": "headline names \"cerkn\""
    },
    {
+    "title": "Smučarski center Cerkno bo za božič odprl vrata",
+    "source": "krizisce.si",
+    "date": "2026-12-24T08:42:39.000Z",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWWhuWGxSaC14X081bzlBV3pUNHc4VWdXSnpzek5oQ2ItNVA4VUNmV0NPSTk5anAwNXd4bkVBOE9aMjBHVXRGTEgzQlBQbWRodkZNUUhnTEZjY05QYWJYa043a2FyMzBoclJXcG81dkplUURmWEJIeXhVYnZ1NU1Ja3lSeG8tVHF0bXZiOW1XcHpPOTBoZ1E?oc=5",
+    "outlets": 1,
+    "match": "headline names \"cerkn\""
+   },
+   {
     "title": "Na Smučišču Cerkno prve smučarje pričakujejo v drugi polovici decembra",
     "source": "www.primorski.eu",
     "date": "2026-10-28T07:00:00.000Z",
@@ -547,9 +555,9 @@
   "golte": [
    {
     "title": "Na Golteh pripravljeni na zimsko sezono",
-    "source": "Naš čas",
+    "source": "Svet24",
     "date": "2026-10-27T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQlFYamY3dzV4cExtbUJrVnJYRERjVXVyT0ZGZ05Pci1UN1NGaXp1NEpLdWpLZzczZlVDNUtUTlI0ZkFEWVNqZXl1Z21ndjkwaUdrWjE5bzhaWTZFWWE4eWx5Qmp4WjBsNXBOQWpVc3Rmb21XaDdPVDV2VG1TYV9ZMUFyZzRGQQ?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBmTjM2cW9kSHFYXzU5Q3R2MW9GQXZHY1M4WTdTT292QXpHTUlEbl9kZ0xKdzFTMV95d0VqQklQbHdIS3RJdWptQVVjVlI2LUdnZUdXa2JnQ0tqNjNTSG1oM2dWbVlqa21HSkFyMzJ2dy1aUXByR2tHWXFFN0w?oc=5",
     "outlets": 1,
     "match": "headline names \"golte\""
    },
