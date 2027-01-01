@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T08:14:03.152Z",
+ "updated": "2027-01-01T13:25:40.715Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -464,7 +464,7 @@
     "source": "Portal24",
     "date": "2026-12-28T15:48:40.000Z",
     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZUJwWDFsSkd4Y2RjQndSRGRjdG5MZXNXeWNpOTJ0SjhvR1k1TUxPTDFDamktWFhYLVhTZWNEa2liZEN0a0lYSXV0TlFvZnJKcHRmYzFkVHp6WnBabWZRalk4eUo0MkZ6ZFNLamVPVmhqRTRfRzBvYTNiRThuQjJpZlRTU1NYRERFUzdwYkxFa3RjU2NGTHZHRDVkbGlYbjNOZDllTGkyeUJ3OGZ1?oc=5",
-    "outlets": 4,
+    "outlets": 2,
     "match": "headline names \"vzpenjac\""
    },
    {
