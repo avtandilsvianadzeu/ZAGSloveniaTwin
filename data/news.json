@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T18:37:22.192Z",
+ "updated": "2027-01-01T19:39:11.567Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -144,11 +144,11 @@
   ],
   "karavanke_c": [
    {
-    "title": "Cestnina za predor Karavanke dražja za 30 centov",
-    "source": "24ur.com",
-    "date": "2027-01-01T06:54:14.000Z",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZE56WmlsbExINkwxRzdKMzJVQ0FRTkw2RS16T202VzktS0l2cjBycmw0LUZRWm43bWNXaVE2M1Fxd3M4cnoxcXNEd1p2SUdJVEFJa3BHV1hvMkRQOG5pNUZsYUxhRjRzOENUMjBjTnVpV1Rhc1EyUTRNaV8wTTdDNlpuOU5LaEZQZGpGaG1yV3ZLQ1BrVVE?oc=5",
-    "outlets": 2,
+    "title": "Od danes dražja vožnja skozi predor Karavanke",
+    "source": "Koroške Novice",
+    "date": "2027-01-01T16:31:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWVBPckxGckRUTE5VTTZJc1gyUTFjQ3BOSE4zajBlc2F2TWZSMWNaWGtnaDNuSV93Sjlwak1NdXZxdXBET3JiMmVkcHVITHpuUjM1V3JMbVRHdjJvVGhjZWxyZk1IV1dmNUZacjVQdWRIWndDYkZvblNBUUF5SUJkWGFTV0xjTWZtUFdjc1kwNHc?oc=5",
+    "outlets": 3,
     "match": "headline names \"karavank\""
    },
    {
@@ -160,11 +160,11 @@
     "match": "headline names \"karavank\""
    },
    {
-    "title": "Januarja višje cestnine za prehod skozi predor Karavanke",
-    "source": "https://tv3m.si/",
-    "date": "2026-12-17T13:44:41.000Z",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSkJQTjlUZlZMeEZPVTFzYm9PT3hzTzJ1OGdVRWtfeXRkRWE2dWVTZU42TllxZFNYUHRXQVdST1ViU1U2UnBCNW5qajhndVRQRVpOWl9yTXAtcWxHanFLSklPUVl2a3N5UTlfUDYzQjAyZ2lwM3BiUjdlNnFEVlh6OWVESnlCT2c?oc=5",
-    "outlets": 3,
+    "title": "Spremembe cestnin s 1. januarjem 2027 - predor Karavanke",
+    "source": "Promet.si",
+    "date": "2026-12-18T07:35:55.000Z",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNWgwalFmX3hHa2pjd0k0NlAydXdISUdHMTZqbHBMTmNQZnhGeWd6cjBZUkFBazNmTWp2T3BBMG5FZks3dWhXaUl4Z0ZzMXgwZFNBUmNiSkxkUlFIQUotYms4R1NxZEQ0eUt4WmVnbGk4dWVabmNpTUlwQUpkclJtbW1hMnE?oc=5",
+    "outlets": 4,
     "match": "headline names \"karavank\""
    },
    {
@@ -188,7 +188,7 @@
     "source": "Siol.net",
     "date": "2026-09-12T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWERjRlBFT1l0NXJYLVI4eTZ2R25EQ3p6c055NTlTWkVQSkhNZHgxbmstemJuS0xaMEN2akN0V0lGc1dVWjFoN2lIVXJNRVl1WHRWMU1zRGdNQkZSeHhHbExPbGo4amlyaXc1SktsM3I3NVB5dUhYcFhOcUtXMGw5Q3NBc0ZxTk90YUtXSzdVWm9uTkt1RHJDSW9Lb19hbkhvSmNV?oc=5",
-    "outlets": 3,
+    "outlets": 4,
     "match": "headline names \"karavank\""
    },
    {
@@ -734,14 +734,6 @@
     "source": "MojaObčina.si",
     "date": "2026-05-07T07:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdnh2VmpXd0RORGEzSmkxM3RTTF9vTF9tbWtiYms5NV9EUl82NlVLaUZQXzJac3RmVnBsczg5aWFYV0U0RXZkQzRUN3hUT0p5STk3VFpibzhuR3NGb2tqVS12UXRGSUpHWjF0R3NIay1zMWF6X0l6NDVqdF8tV05pd0R4UVZueDZnLWlKZDVRb3JhQlFKTXlXSmIycTVrTlly?oc=5",
-    "outlets": 1,
-    "match": "headline names \"potres\""
-   },
-   {
-    "title": "50 let pozneje: spomin na potres, ki je pretresel Furlanijo in Posočje",
-    "source": "24ur.com",
-    "date": "2026-05-06T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYkZMaVd1Y2U3T290NThUU1FDc19Vcmw0MjlYNHZuVzBJTllKMG91SHRMR1U0Uy1hVEhoUGZGVWl1TnV5VTczWHdpaVhhaXZxY2JFYURZTkNnWkxkeWk4TU9ma04zV3FkXzRYaE9tWV82TUExSi1uZXN3OGdxMmE4bWlEdEVQZk5FY3BsLXJ6TzRIemFXX294WlNvYWVJNHdrZ3BjTVJhV2hmVjQyTUtjVg?oc=5",
     "outlets": 1,
     "match": "headline names \"potres\""
    }
