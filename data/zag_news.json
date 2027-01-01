@@ -1,6 +1,6 @@
 {
  "source": "https://www.zag.si/",
- "updated": "2026-12-31T07:14:46.100Z",
+ "updated": "2027-01-01T07:31:28.268Z",
  "items": {
   "sl": [
    {
@@ -269,17 +269,6 @@
     "records": []
    },
    {
-    "title": "Zavod za gradbeništvo Slovenije odpira vrata laboratorijev: Kaj vse si boste lahko ogledali?",
-    "outlet": "Večer",
-    "domain": "vecer.com",
-    "kind": "news",
-    "reviewed": true,
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMlhiUk5DMU9IdmZzN0s1SFZzOHlYTm5rcHlobGttQ29uMjgzVERyM1VjLUdpTTIwNFQ0dDY3Yk9SeDZNTkNiaGQ5UVh1Uy1CRlk4YTZwdWNCZUJkcmVFWnVSNUlremJxQ2NObDNMbnBtdDF0V0tyeHgyWkZ4MkpiMmlxSExWN3ZLcmw5ZWd5d3Q4dGNnc0RhOU5KRVdDMXRWNTZzcFZDT2huU0xSZXRma2hmcDM?oc=5",
-    "date": "2026-10-08T07:00:00.000Z",
-    "match": "headline names Zavod za gradbeništvo Slovenije",
-    "records": []
-   },
-   {
     "title": "V zavodu za gradbeništvo predstavili rešitev za shranjevanje odvečne poletne toplote",
     "outlet": "Gorenjski glas",
     "domain": "gorenjskiglas.si",
@@ -294,8 +283,8 @@
  },
  "media_check": {
   "queries": 5,
-  "kept": 4,
-  "reviewed": 4,
+  "kept": 3,
+  "reviewed": 3,
   "dropped": 0
  }
 }
