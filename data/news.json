@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T18:32:56.006Z",
+ "updated": "2027-01-02T19:34:48.896Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -312,11 +312,11 @@
     "match": "headline names \"kastelec\""
    },
    {
-    "title": "Po večurni zapori je predor Kastelec znova prevozen",
-    "source": "OBALAplus",
+    "title": "Predor Kastelec na primorski avtocesti ponovno odprli",
+    "source": "Delo.si",
     "date": "2026-07-31T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBBT2VyT2kzbjlMS1ZuUWtENzJONDZCVVJlYXdVd2lnTjhxb0VRVFI3VGdpc05xRzY1ZEx0cWRXNEZudWY1SlZsOFVYdnVIZ1JIRVZBcEhjS0FkTy1pa3pWY25sOElFUFRTa253QkhnZnNIUUVDWmZkTExtMmRwZw?oc=5",
-    "outlets": 1,
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbmRsdXpVZk9QMUNxZGRvOXg1RzdqUWhtX2twcTIxLXlTZ2ZqSV9Gc2NOOHN0M3ZqLThzM2F1Rm5sVV9pMXdhOWVnZEF5VXRXV05BYTctUVJLME1NWEtkWmNLTHpDcXZUNnpPdVMyWE9KWkFXYTR3VTFlSC0zRVhhbmU2eUE0RVA5ZHRuU0REdm5EU2R6RlN1Uk9nak91bFVm?oc=5",
+    "outlets": 2,
     "match": "headline names \"kastelec\""
    }
   ],
