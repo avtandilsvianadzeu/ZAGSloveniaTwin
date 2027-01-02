@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T23:49:30.006Z",
+ "updated": "2027-01-02T00:51:21.740Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -20,6 +20,32 @@
     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5NRGEyelozdS1Zd085cjdzLWFRaTNjajhwV1N4MExLWEVrcEY3Z3VxeHZncG5hM3BDZ2dtWDAxWkFEY0FEOXRHSFBxN09lb29rSW9FNlE5VkRVSm5ZMGFaYndGblR0RndXd3BFNGg3VQ?oc=5",
     "outlets": 1,
     "match": "headline names \"verd\""
+   }
+  ],
+  "sitarjevec": [
+   {
+    "title": "Jaslice v rudniku Sitarjevec: brezplačen ogled le še do srede",
+    "source": "SLO24",
+    "date": "2026-12-27T09:09:48.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5jREFKa0hmaDVxWFZxVlhUVmp4OVMyQnpKTHVpMjh1ZTRQM2JPU3VUYzB6enBkMlN6NE5MU1JkVHhHMDdoZlhMb2J5cENLdG55ZUZ5Y2JqUDR2U1h2SUhoOFhYOTJYQi1yVmc?oc=5",
+    "outlets": 1,
+    "match": "headline names \"sitarjev\""
+   },
+   {
+    "title": "Nekdanji rudnik Sitarjevec bodo spremenili v nov tematski park",
+    "source": "Svet24",
+    "date": "2026-12-16T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONDBUNEdLVGZNWTVfR2NMQlJMNU1wNm5BS0ppUTluQ0JkVFlpbDNhbnR1aXR6TjAwWF85MFpUTFBWYVVDUHhSWnpTa3dvVkFDYzltQkZRZl9tQ2VPSTd6QkJfRlZERFV0OWNscXk4WXVNekFDc216RlZKTTFFWVRUSk1vT0FwT25ibFlQdGo3TEhDZ3pfblNGV1YzejlZdmdMN3BnTndDbGF5THZ6WTFBdg?oc=5",
+    "outlets": 1,
+    "match": "headline names \"sitarjev\""
+   },
+   {
+    "title": "Rudnik Sitarjevec v Litiji eno najbogatejših najdišč različnih mineralov v svetovnem merilu",
+    "source": "Val 202",
+    "date": "2026-04-26T06:40:38.000Z",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdW1JWUcxWnRkb09hcGJ3Q2YxRVVtVWhTalk1MTUwZG1iazFreUoyR1FkV1Juc1oyRE81SzM1WGRZQjNDWm5fY3NIZFVVNFdwVXFoSU5LYld1VTdjQlh6Vlhfbk9yN2N4dFZoMDltMmt5MmtNVWdTRmdkRlVCLVBINg?oc=5",
+    "outlets": 1,
+    "match": "headline names \"sitarjev\""
    }
   ],
   "zag": [
@@ -794,6 +820,14 @@
     "source": "Dnevnik",
     "date": "2026-03-03T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTDJ4eTh0V1p6bzdBSG0wS2lQdUtVQTF6Ym5oaWpIa3hmcXVtLUxRZHZvRmI2dmk4aGZ3UzA2ejI5V21hNEN0SzR0QjVZWENlc01uMDZHbWxqb3puckNVTWlqZUFaSHphbGQ4YW02Z05ZMDhTYXVLMl9RTExkX1pSUFhZNUdyTVNncGJJQzlkRkhYM1hWdHNEOVRGRzQ?oc=5",
+    "outlets": 1,
+    "match": "headline names \"nuk\""
+   },
+   {
+    "title": "Čitalnice v NUK odprte vse do 22.30",
+    "source": "Ljubljanainfo.com",
+    "date": "2026-01-05T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPR0dORFMwZG01X01xLUlPMWZyU0pLQjM4M19RN0ZLREJycTl2WVNBQ3RIMXh0UkRZSkw3WmdfcFBIbm91M2NIcFZMcm9BR2I1cjZ1MHB6ejNoNGw1M190bHNIazBIaXRmV0d6azFkNHI3NHI3UUxCbHZ5amJmUDNYWXFkN2phOU4zX1E?oc=5",
     "outlets": 1,
     "match": "headline names \"nuk\""
    }
