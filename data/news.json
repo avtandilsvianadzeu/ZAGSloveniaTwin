@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T14:22:53.172Z",
+ "updated": "2027-01-02T15:24:45.692Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -556,14 +556,6 @@
     "match": "headline names \"golte\""
    },
    {
-    "title": "First minute smučanje na Golteh: dopoldne na smučeh, popoldne v savni",
-    "source": "Vandraj",
-    "date": "2026-08-18T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA4VkF5MjNOdjhoNG85X2R1eWpCeWctejlaM2JfS1hiVXdhXzhoSXR4dlFlZlJBTGFYRWNJX2lKVFlhWkNrUnZoRXlkejVvZkZIbEFnZUY0M3R1UHhHVGxJNGM0RGpvSG1HYWFTdGFiMWs2eTlkZXZBQkxYZ0x1ajA?oc=5",
-    "outlets": 1,
-    "match": "headline names \"golte\""
-   },
-   {
     "title": "Smučišče Golte: kljub nižjim cenam vozovnic obiskovalcev toliko kot lani",
     "source": "Dnevnik",
     "date": "2026-03-31T07:00:00.000Z",
@@ -639,6 +631,14 @@
    }
   ],
   "livarna_crnomelj": [
+   {
+    "title": "Kaj se vali iz Livarja? Črni prah skrbi okoliške prebivalce",
+    "source": "Svet24",
+    "date": "2026-11-06T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQN1hWczJlb0FDSUYyMTNuWW1Vem01WkpzZ0EwUm9uRnVwSWhWY2NRU0VFb1ZOdHJpLThtZGhIU1FwQ3VZNlJHTE1scXZVS2FkOXZqZUxiMmtDOGpMakJMYmxEUGI2ZmNkemhFUzBwTlRHT1VWbDg0ZnBhbDBqTGF6NUwtaWo3QQ?oc=5",
+    "outlets": 1,
+    "match": "headline names \"livar\""
+   },
    {
     "title": "Novi posnetki: kljub opozorilom iz Livarja še naprej gost dim",
     "source": "Radio Odeon",
