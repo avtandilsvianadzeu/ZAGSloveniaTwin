@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T07:07:04.717Z",
+ "updated": "2027-01-02T08:08:58.637Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -552,14 +552,6 @@
     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOb0hkRDBscF9rQy1FRmgybDNCOEZWLTc2X0x1ZFl1Q0hoZWoyLVJyY0wxQXJZekYwSndUSUJHeldoUVJfeURSaUYtN0N5cllmRG9qR1FvZzkyRFVrSWdaN1gxMlIzVmJDODFLVl83SE10dFM0cF9IOFk3WDI1U3RyVG5tVFlicy1VeGZCRC16VFZnT1dVekRsdTRxWE5yYk80NzNIN2RUTF9vZFB6N1NPWHNGSklxRENOQ1o1QVU5NU9Za1lUV2h0Qg?oc=5",
     "outlets": 1,
     "match": "headline names \"cerkn\""
-   },
-   {
-    "title": "Smučišče Cerkno vabi na bele strmine: začenja se smučarska sezona 2025/26",
-    "source": "Izvozniki.si",
-    "date": "2026-01-02T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPT1dwbXhhOW84NjhCU3cxWkVOYVQ2eVRudFZZQXZ3OUlSdlV2cjN4dHRPQWpHSVYxMk5iV2RwVmZHakQ0MkFoVi1vSlBCU1gtR1dMQ2UtT2dBaUZ0MW94c1huX294ZjZfcms2cnE1VW1aRnNMMmZ2UXVLX0lqaHVwd0V0VGljenZ2b2E0QXJxbEpLM29lNWQtb05GNzd0Vl9ockI2SjduVVEzRld1ekg0dlBoNW0zY1lwR1VKdEx4VV9RNEZTX3lxZXRR?oc=5",
-    "outlets": 1,
-    "match": "headline names \"cerkn\""
    }
   ],
   "golte": [
@@ -820,14 +812,6 @@
     "source": "Dnevnik",
     "date": "2026-03-03T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTDJ4eTh0V1p6bzdBSG0wS2lQdUtVQTF6Ym5oaWpIa3hmcXVtLUxRZHZvRmI2dmk4aGZ3UzA2ejI5V21hNEN0SzR0QjVZWENlc01uMDZHbWxqb3puckNVTWlqZUFaSHphbGQ4YW02Z05ZMDhTYXVLMl9RTExkX1pSUFhZNUdyTVNncGJJQzlkRkhYM1hWdHNEOVRGRzQ?oc=5",
-    "outlets": 1,
-    "match": "headline names \"nuk\""
-   },
-   {
-    "title": "Čitalnice v NUK odprte vse do 22.30",
-    "source": "Ljubljanainfo.com",
-    "date": "2026-01-05T08:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPR0dORFMwZG01X01xLUlPMWZyU0pLQjM4M19RN0ZLREJycTl2WVNBQ3RIMXh0UkRZSkw3WmdfcFBIbm91M2NIcFZMcm9BR2I1cjZ1MHB6ejNoNGw1M190bHNIazBIaXRmV0d6azFkNHI3NHI3UUxCbHZ5amJmUDNYWXFkN2phOU4zX1E?oc=5",
     "outlets": 1,
     "match": "headline names \"nuk\""
    }
