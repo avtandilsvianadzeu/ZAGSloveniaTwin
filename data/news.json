@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T08:08:58.637Z",
+ "updated": "2027-01-02T09:10:51.602Z",
  "source": "Google News (sl-SI), headline match on Slovenian keywords",
  "items": {
   "ravbarkomanda": [
@@ -194,10 +194,10 @@
     "match": "headline names \"karavansk\""
    },
    {
-    "title": "Predor Karavanke ponovno odprt, na drugih cestah ostaja več težav",
-    "source": "N1 Slovenija",
+    "title": "Predor Karavanke proti Avstriji ponovno odprt",
+    "source": "Siol.net",
     "date": "2026-09-12T07:00:00.000Z",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRWlWX1hKZURJdThYZE9Rc0cxMU9Md2pic2NWZGlsbFJPS0NrSEdPSnlYbm5TSEZLbU1VWWtsMFEySzVDSnVpWWZwTU05MElQbjJrTG04RWN3T0JBUzdWMjBmbEdoemR3RmlJRG9QajJrVnQ3RnF0TVFjY0NuSllQbURORm9tbWw2OHJIZllmYTVJY25FdU1HWmNWYWFxQk9hYXhnZU1wWXg4aVJvV0RQUFhR?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWERjRlBFT1l0NXJYLVI4eTZ2R25EQ3p6c055NTlTWkVQSkhNZHgxbmstemJuS0xaMEN2akN0V0lGc1dVWjFoN2lIVXJNRVl1WHRWMU1zRGdNQkZSeHhHbExPbGo4amlyaXc1SktsM3I3NVB5dUhYcFhOcUtXMGw5Q3NBc0ZxTk90YUtXSzdVWm9uTkt1RHJDSW9Lb19hbkhvSmNV?oc=5",
     "outlets": 4,
     "match": "headline names \"karavank\""
    },
@@ -812,6 +812,14 @@
     "source": "Dnevnik",
     "date": "2026-03-03T08:00:00.000Z",
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTDJ4eTh0V1p6bzdBSG0wS2lQdUtVQTF6Ym5oaWpIa3hmcXVtLUxRZHZvRmI2dmk4aGZ3UzA2ejI5V21hNEN0SzR0QjVZWENlc01uMDZHbWxqb3puckNVTWlqZUFaSHphbGQ4YW02Z05ZMDhTYXVLMl9RTExkX1pSUFhZNUdyTVNncGJJQzlkRkhYM1hWdHNEOVRGRzQ?oc=5",
+    "outlets": 1,
+    "match": "headline names \"nuk\""
+   },
+   {
+    "title": "Čitalnice v NUK odprte vse do 22.30",
+    "source": "Ljubljanainfo.com",
+    "date": "2026-01-05T08:00:00.000Z",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPR0dORFMwZG01X01xLUlPMWZyU0pLQjM4M19RN0ZLREJycTl2WVNBQ3RIMXh0UkRZSkw3WmdfcFBIbm91M2NIcFZMcm9BR2I1cjZ1MHB6ejNoNGw1M190bHNIazBIaXRmV0d6azFkNHI3NHI3UUxCbHZ5amJmUDNYWXFkN2phOU4zX1E?oc=5",
     "outlets": 1,
     "match": "headline names \"nuk\""
    }
